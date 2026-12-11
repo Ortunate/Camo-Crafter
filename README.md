@@ -10,7 +10,7 @@ Use a .NET SDK with .NET Standard 2.1 support and a licensed Windows installatio
 dotnet build src/CsSkin.Mod/CsSkin.Mod.csproj -c Release -m:1 '-p:GameDir=C:\Games\Probably Stolen'
 ```
 
-`CsSkin.Mod.dll` and `CsSkin.Core.dll` appear under `src/CsSkin.Mod/bin/Release/netstandard2.1/`. The matching mod distribution provides the manifest, workshop textures and language files. The source snapshot targets game build 26525552 (Windows 100-REV13).
+`CsSkin.Mod.dll` and `CsSkin.Core.dll` appear under `src/CsSkin.Mod/bin/Release/netstandard2.1/`. The matching mod distribution provides the manifest, workshop textures and language files. The source snapshot targets Windows game version 1.0.1.5 (Steam build 27316719).
 
 ## Copyright
 

@@ -71,12 +71,17 @@ namespace CsSkin.Mod
         {
             var code=instructions.ToList();
             var local=original.GetMethodBody()!.LocalVariables.Single(v=>v.LocalType==typeof(GameItem));
-            var target=AccessTools.Method(typeof(GameItem),"ComposeStagedValue");
-            if(code.Count(c=>c.Calls(target))!=1) throw new InvalidOperationException("Unsupported refreshed-price method layout.");
+            // 1.0.1 composes the unit value through the per-item wrapper before
+            // applying the safety clamp and adding the next child to the total.
+            var legacy=AccessTools.Method(typeof(GameItem),"ComposeStagedValue");
+            var current=AccessTools.Method(typeof(GameItem),"ComposeItemValue");
+            bool IsUnitValue(CodeInstruction c) =>
+                legacy!=null && c.Calls(legacy) || current!=null && c.Calls(current);
+            if(code.Count(IsUnitValue)!=1) throw new InvalidOperationException("Unsupported refreshed-price method layout.");
             foreach(var instruction in code)
             {
                 yield return instruction;
-                if(instruction.Calls(target)) { yield return new CodeInstruction(OpCodes.Ldloc,local.LocalIndex); yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(Pricing),"Adjust")); }
+                if(IsUnitValue(instruction)) { yield return new CodeInstruction(OpCodes.Ldloc,local.LocalIndex); yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(Pricing),"Adjust")); }
             }
         }
     }
