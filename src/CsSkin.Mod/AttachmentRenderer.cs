@@ -48,12 +48,12 @@ namespace CsSkin.Mod
         {
             int id=source.GetInstanceID();
             if(identities.TryGetValue(id,out var found))return found;
-            foreach(var profile in AttachmentSurface.All)
+            foreach(var profile in AttachmentSurface.RuntimeProfiles)
             {
-                if(source.rect.width!=profile.Width || source.rect.height!=profile.Height)continue;
+                if(source.name!=profile.Name || source.rect.width!=profile.Width || source.rect.height!=profile.Height)continue;
                 // Verify atlas membership by object identity; source.name alone is
                 // unsafe because mods and atlases can contain colliding names.
-                if(RenderHandler.LoadFromAtlas(AttachmentSurface.Atlas,profile.Name)!=source)continue;
+                if(RenderHandler.LoadFromAtlas(profile.AtlasPath,profile.Name)!=source)continue;
                 identities[id]=profile;return profile;
             }
             return null;
@@ -72,7 +72,7 @@ namespace CsSkin.Mod
                 if(a==null || b==null || index<0 || index>=a.Count || index>=b.Count)return;
                 var first=a[index].image;var second=b[index].image;
                 if(first==null || second==null)return;
-                var context=new CoatingSurfaceContext(CoatingCategory.Firearm,CoatingSurfaceRole.MountedComponent,AttachmentSurface.Atlas,profile.Name,position.x,position.y,orientation,flip);
+                var context=new CoatingSurfaceContext(CoatingCategory.Firearm,CoatingSurfaceRole.MountedComponent,profile.AtlasPath,profile.Name,position.x,position.y,orientation,flip);
                 var painted=SpriteRenderer.ApplyComponent(host,original,context,out string key);
                 if(painted==original)return;
                 // Native code already set sizes, transforms, tint, mask and order.

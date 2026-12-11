@@ -1,13 +1,15 @@
 using System;
+using System.Linq;
 
 namespace CsSkin.Core
 {
     public sealed class AttachmentSurface
     {
         public const string Atlas="Items/items_mod";
+        public readonly string AtlasPath;
         public readonly string Name;
         public readonly int Width,Height;
-        private AttachmentSurface(string name,int w,int h){Name=name;Width=w;Height=h;}
+        private AttachmentSurface(string name,int w,int h,string atlas=Atlas){Name=name;Width=w;Height=h;AtlasPath=atlas;}
         public static readonly AttachmentSurface[] All={
             new AttachmentSurface("10mm_mag_ext_view",16,26),new AttachmentSurface("10mm_mag_smg_box_item",32,32),
             new AttachmentSurface("10mm_mag_smg_high_view",32,32),new AttachmentSurface("10mm_mag_smg_view",17,32),
@@ -19,8 +21,17 @@ namespace CsSkin.Core
             new AttachmentSurface("short_stock_view",32,32),new AttachmentSurface("silencer2_view",48,16),
             new AttachmentSurface("silencer_view",32,16),new AttachmentSurface("stock_view",48,32)
         };
+        // Native 1.0.1 placements select these views for existing magazines
+        // and sights. Retain the original views for code-defined placements.
+        public static readonly AttachmentSurface[] RuntimeProfiles=All.Concat(new[]{
+            new AttachmentSurface("10mm_mag_smg_box_view",16,32),
+            new AttachmentSurface("22_mag_item",16,32),new AttachmentSurface("22_mag_high_item",16,32),
+            new AttachmentSurface("22_mag_ext_item",16,48),
+            new AttachmentSurface("rds_view",16,16,"Items/items_mod2"),
+            new AttachmentSurface("makeshift_rds_view",16,16,"Items/items_mod2")
+        }).ToArray();
         public static AttachmentSurface? Find(string? atlas,string? name,int w,int h)
-        {if(atlas!=Atlas)return null;foreach(var p in All)if(p.Name==name && p.Width==w && p.Height==h)return p;return null;}
+        {foreach(var p in RuntimeProfiles)if(p.AtlasPath==atlas && p.Name==name && p.Width==w && p.Height==h)return p;return null;}
         private static CosmeticPixel RGB(int r,int g,int b)=>new CosmeticPixel(r/255f,g/255f,b/255f);
         private static readonly CosmeticPixel[] Steel={RGB(36,38,46),RGB(45,50,59),RGB(61,70,81),RGB(87,101,112),RGB(123,141,151),RGB(164,180,185)};
         private static readonly CosmeticPixel[] Polymer={RGB(35,36,42),RGB(43,44,51),RGB(53,55,63),RGB(72,76,84),RGB(94,101,108),RGB(123,132,138)};
@@ -51,7 +62,7 @@ namespace CsSkin.Core
             {
                 case "laser_view":case "laser_toy_view":return warm;
                 case "laser2_view":return blue;
-                case "rds_view2":case "rds_makeshift_view":return warm;
+                case "rds_view2":case "rds_makeshift_view":case "rds_view":case "makeshift_rds_view":return warm;
                 case "gl_view":return x>=7 && x<=15 && y>=15 && y<=21;
                 case "grip_view":return x>=4 && x<=13 && y>=3 && y<=10;
                 case "bipod_view":return x>=13 && x<=25 && y>=8 && y<=12;
@@ -88,7 +99,7 @@ namespace CsSkin.Core
         private static float Hash(uint seed,int x,int y){unchecked{uint n=seed^(uint)x*73856093u^(uint)y*19349663u;n^=n>>16;n*=0x7feb352du;n^=n>>15;return (n&65535)/65535f;}}
         public CosmeticPixel[] Render(CosmeticPixel[] source,ItemSkinState state,CoatingSurfaceContext context,CosmeticPixel? solid=null)
         {
-            if(context.Role!=CoatingSurfaceRole.MountedComponent || context.Category!=CoatingCategory.Firearm || context.Atlas!=Atlas || context.Name!=Name || SkinCatalog.Find(state.SkinId)?.Pool!=Pool.Firearm)return (CosmeticPixel[])source.Clone();
+            if(context.Role!=CoatingSurfaceRole.MountedComponent || context.Category!=CoatingCategory.Firearm || context.Atlas!=AtlasPath || context.Name!=Name || SkinCatalog.Find(state.SkinId)?.Pool!=Pool.Firearm)return (CosmeticPixel[])source.Clone();
             return Render(Prepare(source),state,context,solid);
         }
         public CosmeticPixel[] Render(Surface surface,ItemSkinState state,CoatingSurfaceContext context,CosmeticPixel? solid=null)
