@@ -1,0 +1,1 @@
+<Project><PropertyGroup><LangVersion>latest</LangVersion><Nullable>enable</Nullable><GameDir Condition="'$(GameDir)' == ''">D:\steam\steamapps\common\Probably Stolen</GameDir><GameManaged>$(GameDir)\Probably Stolen_Data\Managed</GameManaged><Deterministic>true</Deterministic></PropertyGroup></Project>
