@@ -1,0 +1,746 @@
+finish,塗装：{0}
+none,なし
+no_wear,摩耗：対象外
+wear,摩耗：{0}（{1}）
+tier_0,新品
+tier_1,わずかな摩耗
+tier_2,実戦使用済み
+tier_3,かなり摩耗
+tier_4,傷だらけ
+skin_rust,錆びつき
+skin_fade,フェード
+skin_sapphire,ドップラー・サファイア
+skin_mesh,サファリメッシュ
+skin_elite,エリートビルド
+skin_redline,レッドライン
+skin_sand,砂丘
+skin_navy,ネイビーアルマイト
+skin_nitro,ニトロ
+cfg_chance,塗装品の出現率（%）
+cfg_new_only,新たに生成される品に適用。既存の塗装はそのままです。
+cfg_logging,塗装の抽選ログを有効化
+cfg_logging_help,抽選結果と適用されなかった理由を記録します（起動ごとに最大200件）。
+cfg_details,ツールチップに塗装の内部状態を表示
+cfg_details_help,未抽選、抽選済みの無塗装、不正な保存値を区別します。品物は変更しません。
+cfg_fixed,新しい塗装の摩耗度を固定
+cfg_wear,固定摩耗度（0～10000。1234で0.1234）
+market_title,塗装相場
+market_scope,変動するのは塗装の評価額のみです。取引中の見積もりには提示時の相場が適用されます。
+market_unavailable,相場情報を取得できません。MODのログを確認してください。
+market_summary,対象：{0}\n塗装の評価額：{1}\n残り日数：{2}
+market_broad_supply,塗装価格が変動しています。客の持ち込みは通常どおりです。
+market_focused_supply,この塗装の持ち込みが増えています。
+heat_pool_rise,業者間で{0}の買取値が上昇
+heat_pool_fall,業者が{0}の買取値を引き下げ
+heat_finish_rise,収集家の間で{0}が人気
+heat_finish_fall,「{0}」が供給過剰に
+heat_calendar,{0} {1}
+heat_terms,{2}日目から{3}日目まで、{0}の塗装加算額が{1}変動します。
+heat_supply,この塗装の持ち込みが増えています。
+workshop_title,塗装工房
+pool_0,近接武器の塗装
+pool_1,銃器の塗装
+pool_2,その他の武器の塗装
+close,閉じる
+cfg_base_share,未塗装品の価値の比率（%）
+cfg_next_trade,次の取引から適用。高くすると塗装による価格差が小さくなります。
+cfg_market_key,工房設定のキー
+cfg_market_key_help,工房設定：{0}。「設定」の「キー割り当て」で変更・無効化できます。
+cfg_market_key_enabled,工房設定のキーを有効化
+cfg_market_key_toggle_help,オフにして適用すると、キー割り当てを残したままショートカットを停止します。オンにして適用すると再開します。
+cfg_market_key_off,オフ
+key_upgrade,以前の設定キー：{0}。現在：{1}。
+key_use,{0}を使う
+key_restore,{0}に戻す
+cfg_skin,生成時の塗装を指定
+cfg_skin_help,開発用。対応する武器種にのみ指定の塗装を適用します。「ランダム」で通常の抽選になります。
+cfg_fixed_seed,模様のシードを固定
+cfg_seed,模様のシード
+dialog_seller_0,この{0}、よく見てくれよ。
+dialog_seller_1,武器も塗装も込みの値段だよ。
+dialog_seller_2,こいつは塗装が気に入って取っておいたんだ。
+dialog_seller_3,値を付ける前に擦れ具合も見てくれ。
+dialog_buyer_0,{0}を塗った品はあるかい？
+dialog_buyer_1,その塗装、いいね。
+dialog_buyer_2,まず塗装を見せてくれ。
+dialog_buyer_3,これはコレクションに加えよう。
+dialog_new,新品か！ いいじゃないか。
+dialog_scarred,だいぶ塗装が剥げてるな。
+dialog_hot,最近はみんな{0}を探してるね。
+dialog_cold,最近は{0}をよく見かけるね。
+cfg_dialogue,塗装について話す確率（%）
+cfg_dialogue_help,通常の武器商との取引1回につき最大1回。会話中には割り込みません。
+cfg_cache,画像キャッシュの目安（MiB）
+cfg_cache_help,生成画像の上限は128 MiB。未使用の画像から解放し、空きがない場合は元画像を使います。一時領域は別枠です。
+cfg_cycle_days,相場の更新間隔（日）
+cfg_broad,武器種全体の相場が動く確率（%）
+cfg_positive,値上がりの確率（%）
+cfg_next_cycle,次の相場更新から有効です。現在の相場は変わりません。
+cfg_weight,{0}の抽選比率
+cfg_weights_help,比率は0以上。武器種別・摩耗別の合計は0より大きくしてください。新規品に適用します。
+cfg_multiplier,{0}の倍率（%）
+cfg_discount,{0}の摩耗割引上限（%）
+cfg_discounts_help,摩耗が進むほど割引を同じか大きくしてください。新品は割引なし。次の取引から適用します。
+cfg_invalid,設定値が無効なため前回値を使用します。比率の合計と摩耗割引の順序を確認してください。
+rarity_0,一般向け
+rarity_1,工業規格
+rarity_2,軍用規格
+rarity_3,制限品
+rarity_4,機密品
+rarity_5,極秘品
+skin_harbor_teal,港の青緑
+kit_title,携帯塗装トレイ
+kit_full,柄全体
+kit_stripe,元の柄の帯
+kit_hint,トレイで品物を塗装できます。工房設定：{0}。
+kit_stock,お試し塗料 · 残り{0}/8目盛り
+kit_choose,見本を素のカッターナイフに重ねるか、カッターを選んで仕上がりを確認。
+kit_target,店の在庫からカッターを1本選択。
+kit_empty,素のカッターを1本、ばらして店の在庫に置いてください。
+kit_before,塗装前
+kit_clip,マスキング留め具で元の橙帯を残す
+kit_cost,4目盛り · 今日の作業枠1回 · 摩耗0.2000 · 下見無料
+kit_apply,この仕上げを適用
+kit_cancel,下見を閉じる
+kit_invalid,トレイを開き直してください
+kit_unavailable,塗料4目盛りと今日の空き作業枠が必要です。
+kit_changed,下見の内容が変わりました。トレイを開き直して品物を確認してください。
+kit_receipt,仕上げ：{0} · 4目盛り使用 · 残り{1} · 作業枠使用済み
+jobs_title,客の依頼票
+jobs_owner,港の作業員 · 持ち込みカッターの塗装
+jobs_buyer,露店主 · 店のカッターを購入
+jobs_intro,営業日に作業枠が空いていれば持ち込みを受けられます。客を選ぶと条件を確認できます。
+jobs_service_offer,私のカッターと港の青緑を6目盛り持ってきたよ。道具も貸すよ。青緑に塗れば{0}、元の橙帯を残せばさらに{1}。消耗品代は報酬から引いてね。
+jobs_stock_offer,このカッターを港の青緑に塗ったら合計{0}で買うよ。わずかな摩耗なら{1}上乗せだ。塗料は店持ち、消耗品は先払いで。
+jobs_options,1回塗りは4目盛りと4クレジットで{0}日目渡し。2回塗りは6目盛りと8クレジットで{1}日目渡し。1回につき作業枠1日分。
+jobs_accept,この依頼を受ける
+jobs_signed,{0}日目の契約。依頼票をカッターに重ねるか、カッターを選んで下見できます。
+jobs_swatch,港の青緑の依頼票
+jobs_cutter,カッターナイフ · 仕上げを下見
+jobs_withdraw,未着手の依頼を返す
+jobs_abandon,辞退する · 報酬なし、使用済みの店の資材は戻りません
+jobs_wait,{0}日目の開店時に引き取り。調合済み{1}目盛り。消耗品代：{2}。
+jobs_returned,未払いで終了。カッターは持ち主へ。売れなかった店の品は在庫に残ります。
+jobs_recover,依頼票を開き直して、内容と材料を確認してください。
+jobs_no_stock,店の品を売るには、譲渡できる未塗装のカッターをばらして1本置いてください。
+jobs_next,次回以降の開店時に新しい依頼が届きます。
+jobs_closed,予約を受けるにはシャッターを開けてください。
+jobs_quote,約定額{0}＋チップ{1}－消耗品{2}＝手取り{3}
+jobs_inputs_service,客の塗料{0}目盛り · 作業{1}回 · 摩耗{2} · {3}日目渡し。立替不要。
+jobs_inputs_stock,店の塗料{0}目盛り · 作業{1}回 · 摩耗{2} · {3}日目渡し。引き渡しまで店内に保管。
+jobs_unclip,柄全体を塗る
+jobs_second,明日もう一度塗る
+jobs_single,今日は1回塗り
+jobs_confirm,作業と引き渡し予約を確定
+jobs_paid,領収書 · 約定額{0}＋チップ{1}－消耗品{2}－手数料{3}＝手取り{4}
+jobs_service_return,客が自分のカッターを引き取りました。持ち込み塗料{0}目盛り、作業{1}回。{2}日目支払済み。
+jobs_stock_sold,客が店のカッターを引き取りました。店の塗料{0}目盛り、作業{1}回。{2}日目支払済み。
+jobs_unavailable,営業時間、作業枠、消耗品を確認してください
+jobs_balances,開始時の店の現金{0} · 引き渡し後{1}
+jobs_stock_today,素のカッター{0} · 今払う額{1} · 今日受け取る額{2}
+jobs_stock_tomorrow,素のカッター{0} · 今払う額{1} · 明日受け取る額{2}。2回塗りは差額{3}、追加で2目盛りと明日の作業枠を使用。
+jobs_need_advance,自店の品の加工には最低4の現金が必要。港の作業員はカッターと塗料を持参します。
+jobs_pickup_missing,引き渡し待ち。閉店までに契約したカッターを店内に戻し、取引中なら見積もりを取り下げてください。
+jobs_pickup_loading,在庫を読み込み中です。引き渡しまでお待ちください。
+jobs_retry,引き渡しを再試行
+jobs_legacy_unverified,入金を確認できません。現在の残高を保ったまま依頼を保管すると、次の期から予約できます。
+jobs_archive,未決の依頼を保管
+jobs_archived,古い依頼を保管しました。現金と在庫はそのままです。
+sample_book,見本帳
+sample_reference,成約見本 · {0}日目
+sample_empty,最初の依頼を完了すると、ここに見本が載ります。
+sample_page,見本{0}/{1} · 契約は{2}日目
+sample_recipe,{0} · 摩耗{1} · シード{2}
+sample_older,前の見本
+sample_newer,次の見本
+return_worker,港の作業員の再訪 · バールもおそろいに
+return_signed,{0}日目の依頼票。バールに重ねるか、バールを選んで下見できます。
+return_crowbar,バール · 私のカッターと比較
+return_band,元の塗装帯
+return_full,軸全体を塗る
+return_clip,留め具で赤帯を残す
+return_terms,バールと港の青緑を12目盛り持ってきたよ。{0}日目のカッター、覚えてる？ 見本は「{1}」。青緑で{2}、同じ仕上げならさらに{3}。消耗品代は報酬から引いてね。
+return_options,1回塗りは8目盛りと4クレジットで{0}日目渡し。2回塗りは12目盛りと8クレジットで{1}日目渡し。1回につき作業枠1日分。
+return_collected,作業員がバールを回収。客の塗料{0}目盛り、作業{1}回。{2}日目支払済み。
+return_withdrawn,作業員がバールを持ち帰りました。支払いはありません。
+restore_owner,露店主 · 古い塗装を残して
+restore_piece,私の使い込んだフェードのバール
+restore_terms,港の作業員に聞いたんだ。このフェードのバールと青緑12目盛りを使って。軸の塗装に{0}、鉤のそばの擦れた部分を残せば追加で{1}。一色でも基本料は払うよ。消耗品代は引き渡し時に引いて。
+restore_before,持ち込み時 · 擦れたフェード
+restore_patch,留め具で古いフェードを保護
+restore_uniform,軸全体を塗り直す
+restore_collected,露店主がバールを回収。客の塗料{0}目盛り、作業{1}回。{2}日目支払済み。
+restore_withdrawn,露店主がバールを持ち帰りました。支払いはありません。
+palette_title,引退した塗装職人 · 調色パレット
+palette_intro,このパレットと2缶の残り塗料で試してみな。割合を選んで、混ぜる前にレシーバーで色を見ておくれ。残り塗料は1店舗につき1回の贈り物だよ。
+palette_bid,客はどちらの色も買いますが、暗いメッシュが好みです。調色に作業枠1日分。塗る日の依頼簿で客の予算と報酬を確認できます。
+daily_walkin,飛び込み客 · カッターを塗って
+daily_supplied_owner,品物と塗料は客が持参します。消耗品代は報酬から差し引きます。
+daily_palette_owner,客のレシーバーを店の調合済み塗料で仕上げます。
+daily_shop_owner,店のカッターと塗料を使い、消耗品代は着手時に払います。
+daily_offer,1回塗りで{1}。「{0}」なら{2}。依頼上限{3}。
+daily_today,作業枠1日分。{0}日目に引き取り。
+daily_extended,2回塗りも可。作業枠2日分、引き取りは{0}日目。最高支払額{1}。
+daily_service_cash,依頼上限{0} · 支払額{1} · 控除する消耗品代{2} · 入金{3}
+daily_stock_cash,依頼上限{0} · 支払額{1} · 今日の立替{2} · 引き渡し時の入金{3}
+daily_margin,在庫評価{0}＋塗料補充費{1}＋消耗品{2}。営業利益{3}。
+pair_daily_terms,依頼上限{0} · 一組{1}＋柄の上乗せ{2}＝{4}日目に{3}。摩耗等級が違えば＋18。契約済みの対照見本を再現するとさらに＋18。調達窓口は別予算。
+pair_daily_margin,現状の在庫価値{0}＋塗料補充費{1}＋消耗品{2}。治具代を引く前の利益{3}、1回借りた場合は{4}。
+palette_lots,在庫 · サファリメッシュ{0}目盛り（不純度0.1000） · エリートビルド{1}目盛り（0.3800）
+palette_dark,暗いメッシュ · 4＋4
+palette_light,明るいメッシュ · 6＋2
+palette_recipe,{0} · メッシュ{1}＋エリート{2}→6目盛り · 不純度{3} · 1回塗りの摩耗{4}
+palette_piece,グロックのレシーバー
+palette_mix,6目盛り調合 · {0}日目の枠を使用 · 無料
+palette_busy,営業中の空き作業枠が必要です。現在の依頼を完了または辞退してください。
+palette_jar,調合缶 · {0} · 残り{1}目盛り
+palette_owner,引退した塗装職人 · レシーバー塗装
+palette_terms,レシーバーは私が持ってきた。そちらの{0}を使ってくれ。報酬は{1}、この色なら追加で{2}。引き取り時に消耗品代を引いて、残りの塗料は取っておきな。
+palette_signed,{0}日目の予約。調合色をレシーバーに重ねるか、品物を選んで下見できます。
+palette_inputs,調合缶から{0}目盛り · 作業{1}回 · 摩耗{2} · {3}日目渡し。立替不要。
+palette_collected,職人がレシーバーを回収。調合色{0}目盛り、作業{1}回。{2}日目支払済み。
+palette_withdrawn,職人がレシーバーを持ち帰りました。支払いはありません。
+jig_title,引退した塗装職人 · 位置決め治具
+jig_pick,店の素のカッターを選んで、おそろいの1本目を下見します。
+jig_pattern,二本線 · 太線と細線
+jig_proof,{0}日目 · 港の青緑4目盛り＋インク・消耗品{1}クレジット · 作業枠1回。カッターは店に残ります。
+jig_terms,{0}日目まで借りるか、この店で買い取れます。受け取り時に支払い。印刷は別途選びます。
+jig_rent,借りる · {0}クレジット
+jig_buy,買い取る · {0}クレジット
+jig_owned,この治具は店の備品です。
+jig_until,{0}日目までレンタル料支払済み。
+jig_balance,店の現金{0} · 港の青緑{1}目盛り
+jig_apply,このカッターに二本線を刷る
+jig_done,{0}日目に印刷 · 店の現金{1} · 青緑残り{2}目盛り
+pair_title,収集家 · 一組を予約
+pair_pick_cutter,店のカッターを選択。素なら作業枠1回。「二本線」の完成品はそのまま渡せます。
+pair_pick_knife,組み合わせる包丁を選択。柄の鋲3個と刃は塗りません。
+pair_empty,該当する店の品がありません。在庫と取引中の品を確認してください。
+pair_cutter,カッター #{0} · 摩耗{1}
+pair_knife,包丁 #{0} · 摩耗{1}
+pair_terms,客の予算{0} · 一組{1}＋摩耗差の加算{2}＝{4}日目に{3}。調達窓口とは別財布です。
+pair_inputs,必要な作業枠{0}日分、青緑{1}目盛り。消耗品{2}を今支払い。素の品の評価額は{3}と{4}。
+pair_keep,引き取りまでは #{0}・#{1} ともに店の品。収集家は両方を一括で購入。引き渡せなければ売上も使用済みの材料も戻りません。
+pair_polish,包丁を均一に仕上げる
+pair_rub,包丁を擦り、摩耗に差を付ける
+pair_short_lease,2回目の作業前に治具の期限が切れます。完成品を選ぶか、後の期に予約してください。
+pair_short,作業枠、治具の期限、現金と青緑の残量を確認してください。
+pair_confirm,一組を予約し、順に加工
+pair_paid,収集家が{0}を一括払い · 予算残り{1} · カッター #{2} と包丁 #{3} を引き取り済み。
+pair_returned,未払いで終了。引き渡しなし。#{0} と #{1} の取り置きを解除しました。
+pair_pending,{0}日目予約 · 一組で{1}。#{2} と #{3} を保管してください。辞退すると今期の予約を失います。
+pair_book,組み見本
+wilde_name,塗装職人
+wilde_terms,依頼簿、展示用の看板、携帯塗装トレイは店の奥のカウンターに届きます。新品のトレイには港の青緑が8目盛り。開くと残量を確認できます。
+wilde_open,ワイルドに連絡 · 塗装職人の免許
+licence_subtitle,工房の営業免許
+licence_gate,塗装済みの品は通常のカウンターで売買できます。依頼や工房道具、塗料の仕入れにはワイルドの塗装職人免許が必要です。
+licence_sign,塗装工房の看板
+licence_sign_desc,登録職人の電飾看板。ショーケースに置いて資格を掲示できます。
+licence_kit,携帯塗装トレイ
+licence_kit_desc,トレイを開くと港の青緑の残量が分かります。新規店は8目盛りから。
+licence_claim_sign,工房の看板を受け取る
+licence_claim_kit,携帯道具を受け取る
+sign_delivered,工房の看板を店の在庫に届けました。
+kit_delivered,塗装用具を店の在庫に届けました。
+licence_owned,この備品は店の在庫かショーケースにあります。
+licence_full,備品は文具窓口でお預かりしています。看板には4×2、道具には4×3の空きが必要です。
+licence_records,店の記録を開く
+licence_news,工房の免許はワイルドにお問い合わせください。
+window_title,店頭展示
+window_queue,現在の列でこの品に合う客は{1}人中{0}人。今日の展示中に来店した客が対象です。
+window_repeat_terms,{0}日目の見本「{1}」を見たよ。バールと青緑12目盛りを持ってきた。報酬{2}、見本どおりなら追加で{3}。
+pair_broker,別の予約 · 今日 #{0} を仲買人に{1}で売る
+window_choice,開店前に成約見本を飾ると次の期の依頼を誘えます。仲買人への販売と在庫の展示には展示枠と予約枠の両方が必要です。
+window_pin_terms,今期の展示枠はこの見本が使います。仲買人への販売と在庫展示は次回以降。予約枠が空いていれば持ち込みや収集家の依頼を受けられます。
+window_undo,開店前に見本を外す
+window_referral,店頭の見本を見た客が来ました。
+window_piece,展示在庫 #{0}
+window_terms,通常評価{0}。仲買人の最低保証{1}。{3}日目より前に展示条件を満たして渡せば{2}。
+window_broker,上乗せは展示当日に該当客が到着し、品物を渡せた場合のみ。翌日渡しは最低保証額です。開店後に撤回しても予約枠は戻りません。
+window_reserve_floor,{0}で予約 · 開店後の引き渡し時に入金
+window_now,今すぐ仲買人に売る · {0}
+window_wait,この品の展示を予約
+window_withdraw,この品を取り下げる
+window_empty,今回展示できる塗装品または空き予約枠がありません。
+window_free,次回の展示予約は{0}日目から。
+window_pin,この見本を飾る · {0}日目から紹介受付
+window_pinned,今期の展示枠は見本が使用中。通常取引と空き枠での受注は可能です。紹介客は{0}日目から。
+window_receipt,品物 #{0} · {1} · 金額{2} · 仲買人の残金{3}
+window_step_0,展示中
+window_step_1,最低保証額で合意済み
+window_step_2,当日渡しの上乗せ待ち
+window_step_3,引き渡し・入金済み
+window_step_4,未払いで解除
+pair_asis,今日の現状評価：カッター{0}、相方{1}。残り作業枠{2}。
+dealer_title,塗料売場と剥離トレイ
+dealer_absent,今は塗料商がいません。剥離トレイと回収瓶は利用できます。
+dealer_supplier,引退職人が来店中 · 青緑{0}目盛り · 試作色在庫{1}目盛り · 本日の受取額{2}。封入り青緑は店のカウンターで購入できます。
+dealer_customer,塗料商が来店中 · 残金{0} · 今期の量り売りはあと{1}目盛りまで · 今回の購入{2}目盛り
+dealer_terms,{0}日目まで · 規格品{1}目盛り · 塗料商はあと{2}目盛りを単価2で購入
+dealer_balance,現金{0} · 港の青緑{1}/8 · 試作色{2}/6
+dealer_jar,回収瓶{0}/4 · {1} · 不純度{2}
+dealer_Buy,カウンターで港の青緑4目盛りを見る
+dealer_Sell,青緑4目盛りを売る · 入金8
+dealer_BuyBlend,試作色4目盛りを買う · 支払い12
+dealer_BorrowJar,4目盛りの回収瓶を借りる · 保証金2
+dealer_ReturnJar,空瓶を返す · 保証金2を受け取る
+dealer_SellReclaim,回収塗料を売る · 引取1目盛りにつき2
+dealer_Refine,回収した青緑2目盛りを規格品1目盛りと交換
+dealer_done,取引完了。残高は下記のとおりです。
+dealer_unavailable,取引できません。現金と瓶の空きを確認するか、次回の入荷・空き枠をお待ちください。
+tray_title,剥離トレイ · 店の品を選択
+tray_empty,ばらの塗装済みカッター、バール、包丁、試作用レシーバーがありません。
+tray_before,現在の塗装
+tray_bare,剥離後
+tray_terms,{0}日目 · 作業枠1回 · 支払い4。75%で{1}目盛り回収、失敗時は0。瓶の空き{2}。
+tray_quote,塗装を剥がすと現状評価額{0}でも売れなくなります。
+tray_full,同じ色を全量収められる貸出済みの回収瓶が必要です。
+tray_disposal,廃棄を選択中。回収可能な最大{0}目盛りを失います。
+tray_keep,塗料を回収する
+tray_discard,回収塗料をすべて捨てる
+tray_strip,剥離を確定
+tray_done,#{0} を素の状態で返却。回収{1}目盛り。現金{2}。
+series_title,調達窓口
+series_candidate,{0} #{1} · 評価{2}\n摩耗{3} · {4}
+series_knife,包丁
+series_cutter,カッターナイフ
+series_no_replacement,この棚に他の候補はありません。
+series_custody,一括引き取りまで{0}は店の所有です。
+series_capacity,この窓口の残枠は{1}個中{0}個。各枠は予約から{2}日後に補充。成熟店の最初の4枠は加工料満額、後の4枠は新規印刷1本36。訪問収集家と補給所は別予算です。
+depot_title,補給所契約 · 材料支給
+depot_cutters,補給所のカッター2本 · 成約見本
+depot_knife,補給所の包丁1本 · 成約見本
+depot_terms,{0}日目の見本を再現。素の品3本と塗料12目盛りは補給所が支給。{1}～{2}日目は毎日ラック1枠使用。買い手が{3}を確保し、最終日の就寝時に一括払い。
+depot_shift,基本加工料{0}に専用運転1日につき{2}を加算。その日に増圧を使うと加算{2}は失効。他の生産は続けられます。手数料前の上限{1}。
+depot_power,契約時にブースター #{0} の蓄電45を使用。契約の3日間も充電でき、引き渡し後は他の作業を増圧できます。他のブースターは使用可能です。
+depot_charge,店のハイパーテック・ターボブースターを45まで充電し、店内か店内の機械に取り付けてください。
+depot_busy,3日周期の初日に、空き予約枠と空きラックが必要です。
+depot_no_contrast,摩耗等級の異なる一組の成約見本が必要です。
+depot_contrast,摩耗差のある依頼を選ぶ
+depot_standard,通常の依頼を選ぶ
+depot_confirm,3本すべてを載せて署名
+depot_receipt,完成{0}/3 · 客の塗料残り{1}/12 · 店の受取額{2} · 補給所の残金{3}
+series_demand,この数量が次に発注できるのは{0}日目。他の客の予約は可能です。
+series_stale,選んだ品が変わりました。自動選択に戻して再見積もりしてください。
+dealer_luxury,サファイア回収塗料 · 高級品
+series_collector,収集家の使い込んだ一組
+series_sample,{0}日目の「二本線」成約見本。棚のばらの品で、1本の評価額は{1}以下。
+series_sample_wear,カッター摩耗{0} · 包丁{1}。既存の二本線は摩耗差0.0200まで可。
+series_piece,#{0} · 通常評価{1} · 摩耗{2} · {3}
+series_print,1回印刷
+series_ready_fee,各品の評価額に加算 · 既存の柄なら{0}、新規印刷なら{1}。
+series_use,既存の塗装を使用
+series_skip,#{0} の代替品を選ぶ
+series_terms,買い手予算{0}。{2}日目に一括で{1}を支払います。必要な新規作業枠{3}。
+series_cost,塗料：ラック{0}目盛り＋缶{1}＋単価3の配達{2}。金具{3}、消耗品{4}。今払う額{5}。
+series_hold,確定すると選んだ品を取り置き、棚と供給の設定を保存します。一括引き取りです。取消時は印刷済みの品と未使用の支払済み消耗品・塗料が店に残ります。
+series_busy,開店中で、今期の予約枠に空きが必要です。
+series_stock,対象品があと{0}個必要。数量・評価上限を変えるか仕入れてください。
+series_schedule,今期残りの作業枠では間に合いません。
+series_paint,青緑があと{0}目盛り必要。定量配達を許可するか缶に補充してください。
+series_cash,立替金があと{0}足りません。
+series_bid,#{0} の別案 · この予約で仲買人が{1}を確保し、今回の営業中に引き取り。
+series_qty,発注数{0} · 変更
+series_limit,棚の評価上限{0} · 変更
+series_feed,塗料の供給元 · {0}
+series_feed_0,ラック、缶、有料の補充
+series_feed_1,ラックと缶のみ
+series_feed_2,ラックと有料配達 · 缶は温存
+series_card,別の成約見本を選ぶ
+series_lease,貸出・レンタル · 初回無料、以降9
+series_buy,共用金具を45で購入 · 有料レンタル5回分
+series_reset,評価額の低い品から自動選択
+series_confirm,署名して一括加工を予約
+series_summary,店の品番号{0}。印刷{1}/{2}。引き取りは{3}日目。
+series_state_0,契約総額{0}。買い手は{1}を確保。自動加工と引き取りに備え、品物を店に置いてください。
+series_state_1,引き取り済み · 一括入金{0}。買い手の残金{1}。
+series_state_2,提示額{0}の契約は未払いで終了。買い手に{1}が残り、品物は店に残ります。
+book_name,塗装依頼ファイル
+book_desc,店の依頼や領収書を確認できます。紛失時は文具窓口で無料再交付。
+book_counter,文具窓口
+book_claim,依頼ファイルを無料で受け取る
+book_collect_hint,初回の備品は店の奥のカウンターに届きます。受取後の紛失は文具窓口へ。
+book_owned,依頼ファイルは交付済みです。店の在庫と容器を確認してください。
+book_delivered,依頼ファイルを在庫に届けました。青緑のファイルを開くと依頼を読めます。
+book_full,依頼ファイルをお預かりしています。2×3の空きを作ってお受け取りください。
+book_wait,品物を動かし終え、店の在庫が使える状態になってからお越しください。
+book_newspaper_hint,現在の塗装相場は新聞で確認できます。
+book_wait_notice,無料の依頼ファイルをお預かりしています。2×3の空きを作り、閉店後に文具窓口でお受け取りください。
+visits_title,ショーケースと来店客
+visits_display,塗装品{0} · 塗料{1}。看板{2}。普通客の空席がある日の問い合わせ率{3}%。
+visits_shown,展示中
+visits_stored,収納中
+visits_next_open,引退職人は次の開店時に来訪予定。仕入れの訪問は専用予約枠を使います。
+visits_next,引退職人は{0}日目に来訪予定。仕入れの訪問は専用予約枠を使います。
+visits_wallet,来店時の予算{0} · 残金{1}
+visits_artisan,引退した塗装職人
+visits_artisan_talk,港の青緑を4目盛り持ってきたよ。カウンターで見ておくれ。3日ごとに来るよ。
+visits_merchant,塗料商
+visits_merchant_talk,封入りの港の青緑を買うよ。缶の中身や回収塗料を売るなら、塗料売場を開いてね。
+visits_collector,塗装品の収集家
+visits_collector_talk,塗装品を見せてくれないか。何を売ってるんだい？
+visits_refill,港の青緑の補充缶
+visits_refill_desc,4目盛り入り。封をしたまま展示・売却できます。店の在庫から使うとトレイに4目盛りすべてを移します。保証金なし。
+visits_today,引退職人は今日の仕入れ客名簿に載っています。
+crew_title,整備班の発注書
+crew_name,整備班の買い付け係
+crew_talk,頼んだ工具を取りに来たよ。依頼簿で品を確認しよう。代わりの品でもいい。
+crew_collector_talk,塗装品を買いに来たんだ。整備班も工具を探してる。依頼簿を開けば予算と注文が分かるよ。
+crew_include,{0} #{1} を含める · 通常買取{2}
+crew_exclude,{0} #{1} を取り置く · 通常買取{2}
+crew_empty,店の棚に渡せる工具がありません。
+crew_brief,修理班用に工具が2本欲しい。店の完成品は1本{0}、支給カッターの加工は{1}。2本とも{3}なら{2}%上乗せ。
+crew_terms,カッターと塗料4目盛りは客の所有。引き渡しまで客の予算から4を預かります。作業枠1日分と店の現金4を使用。加工料と付加価値の手数料は{0}%。代替品は通常買取価格です。
+crew_sapphire,サファイア
+crew_cool,寒色（港の青緑またはサファイア）
+crew_available,目の前の客の残金：{0}
+crew_now,今署名 · 今日（{0}日目）渡し
+crew_later,今署名 · 明日（{0}日目）渡し
+crew_letter,書面で受注 · {0}日目に一括渡し
+crew_refuse,依頼を断り、似た工具を見せる
+crew_waiting,書面の依頼は3日ごと。来店した収集家とは当日も交渉できます。
+crew_signed,契約{0}日目 · 引取{1}日目 · 使用可能額{2}＋預り金{3} · 客の工具：{4} · 消耗品支出{5}
+crew_prepare,客のカッターを塗る · 費用4、作業枠1回
+crew_client_piece,客のカッター
+crew_quote,{0} · 総額{1} · 手数料{2} · 入金{3}
+crew_deliver,{0}を引き渡す
+crew_fallback,支給品を返して代替品を提案
+crew_receipt,客の支払い{0}－手数料{1}＝入金{2}。消耗品支出{3}。
+crew_alternative,類似品 #{0} · 通常の買取額{1}
+crew_slot_full,明日の引き取り枠は予約済みです。
+crew_bare,未塗装のカッター
+crew_coated_cutter,港の青緑に塗ったカッター
+crew_native_receipt,店頭で別途購入 · 客の支払額{0}
+crew_returned,客が自分の{0}と未使用の塗料{1}目盛りを持ち帰りました。
+crew_returned_used,客が自分の{0}を持ち帰りました。客の塗料は使い切りました。
+crew_full,一式 · {0}
+crew_partial,一部引き渡し · {0}
+crew_sub,代替品 · {0}
+crew_tomorrow_terms,明日の一式渡しは{1}で揃えれば{0}%上乗せ。
+crew_other,工房の他の依頼
+crew_settled_days,契約{0}日目 · 引き取り予定{1}日目
+crew_article,この相場の期間中に本物のサファイアの工具2本を納めると、整備班が一式に{0}%上乗せします。
+attended_offer,{0}日目の来店客 · 引取{1}日目 · 財布{2}。受注時に総額を確保。翌日渡しは再訪枠を予約します。
+attended_wait,{0}日目の問い合わせ · 引取{1}日目 · 在席客の予算{2}。受注には予算のある塗装客の来店と空き引取日が必要です。
+attended_pickup,頼んでおいた品を取りに来たよ。依頼簿を開いてくれ。
+attended_receipt,来店{0}日目 · 引取{1}日目 · 確保中{2} · 客の支払額{3} · 残金{4}
+attended_alternative,この客の残金は{0}。同じ用途の品をカウンターで通常価格で売れます。
+attended_purchase,直近の代替品 #{0} · 代替品への支払累計{1} · 客の残金{2}
+enamel_title,港の青緑の調色台
+enamel_market,通常買取は合格品1目盛り{0}、売買手数料{1}%。量り売りの需要は3日間で計4目盛り。
+enamel_transferred,直近の作業缶への移し替え：{0}目盛り、顔料・結合剤の原価{1}。現金の移動なし。
+enamel_missing_kit,顔料の加工やふるいの取り付けには交付済みのトレイが必要です。紛失時は文具窓口へ。
+enamel_supply_hint,引退職人は1回につき乾燥顔料4回分を持参。2回分で3。
+enamel_name,規格品の港の青緑
+enamel_buyer,来店中の塗料商 · 残金{0} · 量り売りの残り需要{1} · 規格品{2}目盛り購入、支払額{3}
+enamel_stores,乾燥原料{0}/4回分 · 規格塗料{1}/{2}目盛り · 瓶の中身の原価{3} · 店の現金{4}
+enamel_basic,手ふるい · 1枠2回分。4回分ごとに粗い1回分を失います。結合剤は2回分で2。
+enamel_meter,定量ふるい装着済み · 1枠最大4回分。粗粒も回収。結合剤は2回分で1。
+enamel_source,在席中の引退職人の顔料：{0}回分。2回分で3。保証金付き空瓶の容量は4目盛り。
+enamel_buy,顔料{0}回分を{1}で買う
+enamel_sold_out,今回の顔料は売り切れました。
+enamel_feed_full,乾燥原料の収納部が満杯です。
+enamel_feed_funds,顔料2回分は3。現金が足りません。
+enamel_install,定量ふるいを{0}で常設
+enamel_incompatible,貸出瓶に回収塗料が入っています。売却または精製してから、新しい塗料を詰めてください。
+enamel_full,今回の仕上がりを収める空きがありません。売却するか、トレイの作業缶に移してください。
+enamel_recipe,今回：乾燥原料{0}回分、結合剤{1}クレジット。合格品{2}目盛りを瓶詰めし、粗粒{3}回分を失います。手動のため電力不要。
+enamel_mix,ふるって瓶に詰める
+enamel_bid,商人の残金{0}。{1}目盛りの総額{2} · 手数料{3}（総額の{7}%） · 入金{4} · 製造原価{5} · 利益{6}
+enamel_sell,規格品{0}目盛りを売る
+enamel_hold,塗料は瓶に残ります。来店した塗料商は残金と需要の範囲で購入します。封入り補充缶を展示すると客を呼べます。
+enamel_pour,作業缶に{0}目盛り移す
+enamel_receipt,前回販売：{0}目盛り · 支払額{1} · 手数料{2} · 顔料・結合剤{3} · 営業利益{4}。設備費と返還可能な保証金は別です。
+shelf_name,港の青緑の製品缶
+shelf_desc,自家製の規格塗料。ショーケースに置くと塗料商を呼べます。缶を開いて中身と保証金を確認。
+shelf_contents,缶 #{0} · 規格品{1}/4目盛り · 製造原価{2} · 返却時の保証金{3}
+shelf_hint,規格塗料を展示・販売用に詰めます。展示缶は店の所有。見本で別途最大4目盛りの注文を誘えます。商人は棚の缶番号順に買います。
+shelf_stock,店の棚 · 規格品{0}目盛り · 原価{1} · 缶の保証金{2}。空缶は次の充填で再利用。
+shelf_pack,棚に{0}目盛り詰める · 保証金{1}
+shelf_quote,客の財布{0} · {1}目盛りで{2} · 手数料{3} · 原価{4} · 利益{5} · 棚の残り{6}。缶は店に残ります。
+shelf_sell,棚の{1}缶から{0}目盛り売る
+shelf_displayed,売却、移し替え、空缶の返却にはこの缶を店の棚に移してください。
+shelf_manage,作業台の瓶に戻せば、そこから使用・売却できます。空缶を返すと保証金が戻ります。
+shelf_unpack,作業台の瓶に{0}目盛り戻す
+shelf_return,空缶を返して{0}を受け取る
+enamel_screen_compare,ふるいの改良 · 1枠の処理量2→4 · 4回分の合格量3→4 · 結合剤代4→2
+shelf_no_room,店の棚に缶の空きを作ってください。塗料と保証金は作業台に残っています。
+mixer_name,循環式調色モジュール
+mixer_desc,トレイに取り付け、規格品の青緑の満缶から配合を記憶。来店した引退職人から顔料を買い、棚の缶2個に充填できます。
+mixer_tray,ハイパーテックの密輸屋 · 塗装用品
+mixer_offer,循環式モジュール1個{0}。店の現金{1}。閉じると通常の売場へ。この訪問中は依頼簿から開き直せます。
+mixer_buy,調色モジュールを買う
+mixer_sold,今回は売約済み
+mixer_delivered,店の棚に届きました。モジュールを使ってトレイに取り付けてください。
+mixer_unavailable,代金とモジュールを置く空きが必要です。
+mixer_fit,トレイに取り付ける
+mixer_reference_hint,棚か展示中の自家製満缶から青緑の配合を記憶します。4目盛りは缶に残ります。
+mixer_save,缶 #{0} から青緑の配合を記憶
+mixer_terms,見本 #{0} · 2缶分。職人の来店時に顔料4回分を{1}、動力を{3}で購入し、結合剤{2}と作業枠1回を使用。空缶を再利用、なければ保証金{4}。1缶は規格品4目盛り。展示品はそのままです。
+mixer_status,予約残り{0}缶 · 前回の作業は{1}日目。
+mixer_not_started,予約残り{0}缶 · まだ作業していません。
+mixer_queue,2缶の自動充填を許可
+mixer_cancel,残りの充填を取り消す
+mixer_retry,今回の仕入れを再試行
+mixer_wait,予約は保留中です。トレイ、職人の顔料4回分、現金、空き作業枠、缶の置き場が必要です。
+case_name,港の青緑の通い箱
+case_desc,返却できる塗料箱。通常缶4個、定量ヘッド使用時は濃縮小缶を最大12個収納。販売条件を指定するか、見本として展示できます。
+case_display_space,初期の7×5のショーケースでは看板をしまい、6×4の見本箱だけを展示。ショーケース拡張 I（基本価格200）は8×6で、4×2の看板と同時展示できます。看板は来店率を上げ、見本は卸客の予算を決めます。
+case_concentrate,工業用・港の青緑濃縮塗料
+case_concentrate_lot,箱 #{0} · {1} · 小缶{2}/12 · {4} · {6} · 在庫原価{3} · 保証金{5}
+case_line_offer,引退職人が{0}で定量ヘッドと3列の詰め具を取り付けます。1枠で濃縮小缶を最大12個充填可能。商用品の販売実績が必要です。
+case_line_fit,定量ヘッドと取り付け費を払う
+case_line_unlock,配合を記憶した調色機で商用規格の卸売を成立させると、引退職人から定量ヘッドを購入できます。
+case_line_hint,原料在庫{0}束。販売箱で等級と継続条件を設定。まず濃縮見本を1箱作り、その箱の許可を撤回して展示します。別の販売箱を許可すると、見本を目当てに定期便の買い手が普通客の空席に来ます。
+case_line_shell,空の通い箱を借りる · 保証金{0}
+case_line_grade,{0}の定期充填を設定
+case_line_terms,箱 #{0} · {1}。1缶に4回分入り原料{2}束（単価6）、結合剤{3}、動力{4}を使用。通常の買取総額は1缶{5}。最低総額と補充目標を選択。充填1回で作業枠1回。職人の来店時に最大3枠分を仕入れます。手数料率は買い手の予約時に固定。展示品と未出品の在庫は店に残ります。
+case_line_authorize,この補充目標を許可 · {0}
+case_line_active,箱 #{0} の継続注文 · {1} · 最低総額{2} · 目標{3}缶 · 原料在庫{4}束
+case_line_reserved,この箱は継続契約中です。中身を確保するか空箱の保証金を回収するには、先に許可を撤回してください。
+case_line_cancel,箱 #{0} の許可を撤回
+case_line_retry,この枠の生産を再試行
+case_line_bid,今日の定期便は濃縮小缶を単価{0}で最大{1}缶、買い手の残金{2}。指定箱がないか撤回済みなら、同じ等級の別の出品箱を提案できます。
+case_line_greeting,指定箱から濃縮塗料を最大{0}缶予約したよ。その箱がなければ、出品中の同じ等級の箱でもいい。
+case_substitute,この客に箱 #{0} を提案 · {1}缶で総額{2}
+case_line_spend,目標1缶あたり、来店時に3枠分の原料代を最大{0}、充填時に加工費{1}を許可します。見本が満箱でなければ受注数も減ります。
+case_title,塗料の卸売台
+case_buyer,塗料問屋
+case_buyer_talk,展示品と同じものを4缶まで買うよ。値段が折り合って、手持ちで足りればね。
+case_unlock,規格品を8目盛り売ると卸売を開始できます。販売済み{0}/8。
+case_standard,標準品・港の青緑
+case_commercial,商用品・港の青緑
+case_lot,箱 #{0} · {1} · {2}/4缶 · {4} · {6} · 在庫原価{3} · 返却時の保証金{5}
+case_single_floor,単発の下限{0}/缶
+case_single_off,単発出品なし
+case_repeat_floor,継続の下限{0}/缶
+case_repeat_off,継続契約なし
+case_supply,店の乾燥原料{0}/16回分。来店中の供給量{1}回分。1袋{2}。
+case_buy,16回分入りを1袋買う
+case_equipment,まとめ仕込みには循環式調色機を装着し、港の青緑の満缶から配合を記憶してください。
+case_recipe,{0} · 共用作業枠1回で原料16回分を4目盛り缶4個に。結合剤{1} · 動力前払い{2} · 通常買取1缶{3}から · 新箱の保証金{4}
+case_pack,調合して箱詰め：{0}
+case_wait,記憶した配合と棚の空きを確認してください。箱詰めまでは原料は店に残ります。
+case_instruction,見本を展示し、1缶の最低総額を設定。通常客は箱番号順に予算内で最大4缶を購入。定期便の買い手は開店時の予約数まで指定箱から引き取ります。手数料率は予約時に確定。展示品は残り、空箱を返せば保証金が戻ります。
+case_receipt,{0}日目 · {1} · {2}缶 · 客の支払額{3} · 手数料{4} · 製造原価{5} · 確定利益{6} · 客の残金{7}
+case_sample,展示品は保護されています。出品・撤回するには店の棚に移してください。設定済みの最低価格は棚に戻すと再び有効になります。
+case_list,この箱を出品 · 1缶の下限{0}
+case_unlist,この箱の出品を取り消す
+case_refund,空箱を返して{0}を受け取る
+case_paid,問屋が{0}缶を引き取り、{1}を支払いました。手数料差引後の入金{2}。
+case_wallet,在席中の客の現金{0}。開店時に注文した等級に限り、標準品は1缶{1}、商用品は{2}で購入。
+case_custom_hint,1缶あたりの最低総額（正の整数）
+case_custom_list,入力した最低価格でこの箱を出品
+rank_sign_desc,銀の二本線の銘板。展示すると業界の客が来やすくなります。収納しても熟練の手数料率は維持されます。
+rank_registered,登録
+rank_skilled,熟練
+rank_paid,達成
+rank_pending,未達成
+rank_progress,{0} · 新規契約の手数料{1}%｜利益が出た営業日{2}/3 · 規格塗料の販売または客が認めた加工品：{3}。熟練になると職人の持参顔料が8回分になります。
+rank_fees,総額{0} · 対象額{1}×{2}%＝手数料{3} · 店の入金{4} · 営業利益{5}
+rank_master,達人
+rank_master_progress,{0} · 新規契約の手数料{1}%｜達人の条件：利益が出た営業日{2}/8、そのうち規格塗料の販売または加工品の引き渡しを達成した日{3}/2。達人の看板と品物を展示すると、少額の問い合わせに代わり常連が来ることがあります。
+master_sign_desc,金の冠の銘板。塗装見本と展示すると資金のある常連を呼べます。収納しても達人の手数料率は維持されます。
+master_paint_regular,なじみの塗料商
+master_craft_regular,工房の常連
+master_paint_greeting,いつもの塗料を頼むよ。今日は多めに持ってきた。
+master_craft_greeting,展示してる品みたいな塗装品が欲しくてね。今日は奮発するよ。
+depot_energy_margin,総額・手数料の対象額{0} · {1}%の手数料{2} · {8} {3}。契約時の現金支出0、蓄電消費{4}。1点を{5}クレジットとすると見込利益は{6}。{7}
+depot_day_counts,この利益で入金されると、利益を出した営業日に数えられます。
+depot_day_excluded,この利益額では、利益を出した営業日に数えられません。
+depot_shared_estimate,3日とも枠を共用すると総額{0}、入金{1}。蓄電分を含む見込利益{2}。
+depot_cash_quote,支払予定額
+depot_cash_received,実際の入金
+gift_wait,残りの備品を受け取るため、奥のカウンターに空きを作ってください。
+gift_delivered,店の奥のカウンターにお届け：{0}。
+slip_see,依頼を見る
+slip_greeting,今日の依頼。カッターと青緑の塗料は持参したよ。橙色の帯を残してほしい。
+slip_stock,在庫を見せる
+slip_stock_hint,近接武器を通常のカウンターで取引。
+slip_stock_scope,近接武器を買うよ。残金は{0}。品物をカウンターに置いてくれ。
+slip_heading,{0} · 本日渡し · {1}日目
+slip_keep,橙帯を残す · 柄全体に変更
+slip_full,柄全体を選択中 · 帯を残す
+slip_money,支払額{0} · 消耗品{1} · 手数料{2} · 手取り{3}
+slip_sign,依頼を受ける
+slip_decline,断って在庫を見せる
+slip_start,トレイで作業を始める
+slip_apply,1回塗る
+slip_deliver,渡して代金を受け取る
+slip_filed,客のカッター · {0}日目
+slip_paid,支払済み · 店の手取り{0}
+slip_records,予約・保管記録
+slip_empty,引き取り予約はありません
+slip_no_stock,棚に該当する在庫がありません。
+slip_bid,{0} · 現在の提示上限{1}
+slip_trade,取引カウンターへ戻る
+slip_settings,工房設定
+slip_worker,港の作業員
+slip_referral_greeting,友達に聞いて来たんだ。カッターも塗料もあるよ。この橙帯を残してくれる？
+slip_signature,店主署名
+slip_status,工房免許 · {0}
+slip_licensed,免許あり
+slip_unlicensed,免許なし
+slip_left,この客は退席しました。
+slip_ready,塗装完了。引き渡せます。
+form_unsigned,署名待ち
+form_signed,署名済み
+form_ready,引渡待ち
+form_paid,支払済み
+form_index,保管済み
+form_property,カッターと塗料は客の持ち込み。本日渡し。
+form_returned_goods,カッターを持ち主に返し、代金を受け取りました。
+form_quote,総額{0}－消耗品{1}－手数料{2}
+form_account,約定額{0}＋チップ{1}－消耗品{2}－手数料{3}
+form_net,手取り{0}
+form_received,入金{0}
+form_cancel,未着手の依頼を返す
+form_open_job,{0}日目 · 契約済みの依頼を開く
+form_archive_row,{0}日目 · カッター支払済み · 手取り{1}
+form_old_sample,{0}日目 · 保管見本 · 摩耗{1}
+form_appointments,客の予約
+bench_loaded,吹き付け準備完了
+bench_coated,塗装済み
+bench_handed,引き渡し済み
+bench_idle,トレイ待機中
+bench_cup_full,カップ · 客の青緑
+bench_cup_empty,カップ · 空
+bench_reserve,店の塗料 · {0}/8
+bench_clip,留め具装着 · 帯を残す
+bench_no_clip,留め具なし · 柄全体
+bench_collected,カッター引き取り済み
+bench_no_piece,作業する品がありません
+bench_handover,引き渡し票を開く
+bench_receipt,支払済み領収書を開く
+form_page,{0}/{1}ページ
+form_prev,前へ
+form_next,次へ
+form_signed_note,1回塗り · 未入金
+form_filed_note,店の現金{0}→{1}
+form_archive_tab,保管記録
+form_current_tab,現在の依頼
+form_no_files,保管済みの領収書はありません。
+wb_shelf,作業台の在庫
+wb_preview,試し塗り
+wb_office,依頼窓口
+wb_series,連作の調達
+wb_depot,補給所の契約
+wb_mix,塗料の調合
+wb_strip,塗料と剥離
+wb_palette,調色パレット
+wb_jig,位置決め治具
+desk_date,{0}日目
+agenda_0,今日
+agenda_1,今後
+agenda_2,精算済み
+agenda_no_future,今後の引き取り予約はありません。
+agenda_due,{0}日目 · {1}
+album_wear,摩耗{0}
+desk_units,発注数 · {0}点
+desk_budget,買い手の予算 · {0}
+desk_no_buyer,買い手は不在です
+desk_stock,棚の候補 · {0}点
+desk_display_value,展示評価 · 塗装品{0}／塗料{1}
+desk_forecast,空席がある日\n自然来店率{0}%
+desk_referral_pending,紹介の依頼があります。今日、席が空けば来店します。
+desk_referral_full,今日は満席です。紹介客は後日来店します。
+desk_referral_unavailable,今日は新しい依頼を受けられません。紹介は後日に。
+desk_seats,割り当て時の普通客の空席 · {0}
+desk_before_seats,今日の普通客の席はまだ決まっていません。
+desk_arrived,来店済み · {0}
+desk_queued,来店予定 · {0}
+desk_no_visit,今日の業界客の予定はありません。
+desk_pick,棚の品を選ぶ
+agenda_no_settled,精算済みの依頼記録はありません。
+desk_sign,免許看板 · {0}
+desk_request,工具の発注書
+desk_for_pickup,引き渡し待ち
+desk_substitution,店の在庫を検討中
+desk_receipted,精算の領収書
+proof_title,試し塗り
+proof_receipt,完成品
+proof_reserve,店の塗料 · {0}/{1}目盛り
+proof_cost,確定時：店の塗料{0}目盛り · 今日の作業枠1回 · 摩耗{1}
+proof_unmask,マスキング留め具を外す
+pair_due,引き取り · {0}日目
+pair_remit,一組の予定額{0}－手数料{1}＝予定入金{2}
+case_seal,箱 #{0}
+case_load,{0}/{1}缶
+case_standing,継続許可中
+case_listed,単発出品中
+case_held,店の取り置き
+case_price_tag,1缶の下限 · {0}
+case_no_floor,下限未設定
+pair_setup,今払う額{0} · 塗料{1}目盛り · 作業枠{2}回
+sheet_cash,店の現金 · {0}
+sheet_offer,客の依頼票
+sheet_range,提示{0}～{1} · 依頼上限{2}
+sheet_job,受注品の作業台
+sheet_work,{0}回塗り · 摩耗{1} · 予定総額{2}
+sheet_blend,選択中の配合 · {0}
+sheet_imprint,印刷記録
+sheet_pick_pair,収集家向けの在庫
+sheet_chosen,1本目 · #{0}
+sheet_pick_first,一組の1本目を選んでください。
+sheet_pair_record,一組の引き渡し記録
+sheet_paid,支払済み · {0}
+sheet_zero,返却 · 支払い0
+sheet_due,約定額{0} · {1}日目渡し
+sheet_display,展示予約
+sheet_broker,仲買人の提示
+sheet_bid_floor,最低保証{0} · 上乗せ時{1} · 最低保証での引取は{2}日目
+sheet_no_guest,塗料商は不在です
+sheet_strip,塗料回収トレイ
+sheet_strip_cost,費用{0} · 回収は最大{1}目盛り
+sheet_hand,手ふるい
+sheet_metered,定量ふるい
+sheet_yield,乾燥原料{2}回分 · 今回の出来高{0} · 結合剤{1}
+sheet_jar,缶 #{0} · {1}/{2}目盛り
+sheet_jar_cost,塗料原価{0} · 缶の保証金{1}
+sheet_fit,調色機の取り付け
+sheet_dispatch,販売箱{0} · 原料{1}束 · 店の現金{2}
+sheet_authority,継続補充の許可
+sheet_limit,最大{0}缶 · 通常の買取単価{1}
+sheet_preset,見本の契約は{0}日目 · {1}点
+sheet_series,立替{0} · 予定入金{1} · {2}日目渡し
+sheet_replace,棚の代替品
+sheet_bid,現在の評価 · {0}
+sheet_series_record,連作の引き渡し記録
+sheet_leaf,見本{0}/{1}
+sheet_signed,契約 · {0}日目
+sheet_pair_paid,一組の支払額{0} · 客の残金{1}
+sheet_estimate,評価 · {0}
+sheet_pair_tab,組み見本
+sheet_fill_net,通常買取での見込利益 · {0}
+sheet_shop_received,店の入金{0}
+sheet_depot_stock,見本は{0}日目 · {1}点 · 客の塗料{2}目盛り
+sheet_depot_due,{0}日目の閉店時 · 最大{1}
+sheet_unpaid,客の支払い0 · 手数料0 · 店の入金0。
+jig_resources,青緑{0}目盛り · {1}クレジット · 作業枠1回
+jobs_blocked,作業できません
+stock_tools,工具か近接武器を買うよ。残金は{0}だ。
+stock_firearms,銃器を買うよ。残金は{0}。カウンターに置いてくれ。
+crew_walkin_budget,修理の依頼を見送るなら、工具か近接武器を買うよ。予算は{0}だ。
+crew_native_counter,店頭で代替品を検討
+crew_index,整備班の依頼 · 契約{0}日目 · 引取{1}日目
+crew_buyer_left,買い手の残金{0}
+crew_deposit_applied,預り金{0}は依頼の支払額に充当しました。
+crew_deposit_released,預り金{0}を客の予算に戻しました。
+crew_attended,客は{0}日目に来店しました。
+crew_no_ready_lot,予算内で渡せる品がありません
+crew_client_estimate,塗装後：総額{0} · 入金{1}
+crew_lot_estimate,在庫{0}点 · 提示額{1} · 入金{2}
+section_market,相場
+section_weights,塗装の抽選比率
+section_pricing,価格設定
+section_wear,摩耗
+section_development,診断
+debug_pool_rise,武器種全体の塗装相場を上げる
+debug_pool_fall,武器種全体の塗装相場を下げる
+debug_finish_rise,個別の塗装相場を上げる
+debug_finish_fall,個別の塗装相場を下げる
+mod_description,塗装品を売買できます。ワイルドから工房の免許を買うと受注でき、店の奥のカウンターで道具と看板を受け取れます。依頼と領収書はファイルで、塗装相場は新聞とカレンダーで確認できます。
+cfg_invalid_short,設定を確認
+cfg_random,ランダム
+bench_workshop,工房

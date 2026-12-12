@@ -1,0 +1,747 @@
+finish,涂装：{0}
+none,无
+no_wear,磨损程度：不适用
+wear,磨损程度：{0}（{1}）
+tier_0,崭新出厂
+tier_1,略有磨损
+tier_2,久经沙场
+tier_3,破损不堪
+tier_4,战痕累累
+skin_rust,外表生锈
+skin_fade,渐变之色
+skin_sapphire,多普勒·蓝宝石
+skin_mesh,狩猎网格
+skin_elite,精英之作
+skin_redline,红线
+skin_sand,沙丘
+skin_navy,海军电镀
+skin_nitro,氮化处理
+cfg_chance,有涂装概率（%）
+cfg_new_only,应用后对新生成的物品生效，已有物品的涂装保持不变。
+cfg_logging,启用涂装分配日志
+cfg_logging_help,记录抽取结果与跳过原因，每次启动最多200条。
+cfg_details,在描述中显示外观调试状态
+cfg_details_help,UNASSIGNED表示尚未分配，ROLLED_NONE表示已抽中无涂装；仅显示信息，不改变物品。
+cfg_fixed,新涂装使用固定磨损
+cfg_wear,固定磨损值（0-10000；1234表示0.1234）
+market_title,涂装行情
+market_scope,涨跌作用于涂装估值，并非整件物品价格。进行中的交易保留开始报价时的行情。
+market_unavailable,行情数据不可用，请检查 Mod 日志。
+market_summary,目标：{0}\n涂装估值：{1}\n剩余天数：{2}
+market_broad_supply,这期行情影响涂装价格，顾客供货照常。
+market_focused_supply,近期顾客带来的这种涂装多了。
+heat_pool_rise,商贩抬高{0}的收价
+heat_pool_fall,商贩调低{0}的收价
+heat_finish_rise,收藏家争购「{0}」
+heat_finish_fall,「{0}」到货过多，行情走低
+heat_calendar,{0} {1}
+heat_terms,第 {2} 至 {3} 天，{0}的涂装溢价较平时变动 {1}。
+heat_supply,近期顾客带来的这种涂装多了。
+workshop_title,涂装工坊
+pool_0,近战涂装
+pool_1,枪械涂装
+pool_2,其他武器涂装
+close,关闭
+cfg_base_share,无涂装估值占比（%）
+cfg_next_trade,下一笔交易生效；数值越高，涂装对价格的影响越小。
+cfg_market_key,工坊设置快捷键
+cfg_market_key_help,工坊设置快捷键：{0}。可在「选项 → 按键绑定」中改键或关闭快捷键。
+cfg_market_key_enabled,启用工坊设置快捷键
+cfg_market_key_toggle_help,关闭并应用后保留已选按键，按下它不会打开工坊设置。重新开启并应用即可恢复。
+cfg_market_key_off,已关闭
+key_upgrade,旧设置键为 {0}。当前快捷键：{1}。
+key_use,使用 {0}
+key_restore,恢复 {0}
+cfg_skin,固定新皮肤的涂装
+cfg_skin_help,仅供开发：只有对应池使用指定涂装；random 保持随机。
+cfg_fixed_seed,使用固定图案种子
+cfg_seed,图案种子
+dialog_seller_0,这款{0}涂装，值得你仔细看看。
+dialog_seller_1,你买的不只是武器，还有这身皮肤。
+dialog_seller_2,我留下它，就是看中了这款涂装。
+dialog_seller_3,先看看磨损，再开价吧。
+dialog_buyer_0,你这里有{0}涂装的货吗？
+dialog_buyer_1,那款皮肤挺吸引我。
+dialog_buyer_2,先让我看看涂装。
+dialog_buyer_3,这件我要收进收藏里。
+dialog_new,崭新出厂？这下有得聊了。
+dialog_scarred,这层漆可没少受罪。
+dialog_hot,最近大家好像都想要{0}。
+dialog_cold,最近市场上{0}的货可不少。
+cfg_dialogue,涂装相关对话概率（%）
+cfg_dialogue_help,每位普通武器商来访最多一次，不打断正在进行的对话。
+cfg_cache,贴图缓存软预算（MiB）
+cfg_cache_help,生成纹理像素预算（最多128 MiB）。优先回收闲置贴图，满额时暂用原图。临时分配另计。
+cfg_cycle_days,行情周期（天）
+cfg_broad,整池事件概率（%）
+cfg_positive,上涨事件概率（%）
+cfg_next_cycle,下一周期生效，当前事件不变。
+cfg_weight,{0}：相对权重
+cfg_weights_help,权重不得为负，每个涂装池或磨损分布总和须大于零；只影响新物品。
+cfg_multiplier,{0}：估值倍率（%）
+cfg_discount,{0}：磨损区间上限折扣（%）
+cfg_discounts_help,折扣须按磨损等级递增或相等，崭新出厂固定为零；下一笔交易生效。
+cfg_invalid,平衡配置无效，已保留上次有效配置。请检查各组权重总和大于零，且磨损折扣按等级递增或相等。
+rarity_0,消费级
+rarity_1,工业级
+rarity_2,军规级
+rarity_3,受限
+rarity_4,保密
+rarity_5,隐秘
+skin_harbor_teal,港湾青
+kit_title,便携涂装盘
+kit_full,整柄涂装
+kit_stripe,保留原柄色带
+kit_hint,使用便携涂装盘加工物品。工坊设置键为 {0}。
+kit_stock,入门漆罐 · 余量 {0}/8 格
+kit_choose,把色样拖到素面美工刀上，或点击刀具预览。
+kit_target,选择店铺库存里的一把美工刀。
+kit_empty,请在店铺库存中放入一把单独的素面美工刀。
+kit_before,处理前
+kit_clip,使用遮蔽夹 · 保留橙色带
+kit_cost,用漆 4 格 · 占用今日 1 次工时 · 磨损 0.2000 · 预览免费
+kit_apply,确认上色
+kit_cancel,取消预览
+kit_invalid,请重新打开涂装盘
+kit_unavailable,需要 4 格涂料和今日空闲工时。
+kit_changed,这次预览已失效。请重新打开涂装盘核对工件。
+kit_receipt,已完成：{0} · 消耗 4 格 · 剩余 {1} 格 · 今日工时已用
+jobs_title,顾客工单
+jobs_owner,码头工人 · 给我的美工刀上色
+jobs_buyer,摊主 · 收购店里的美工刀
+jobs_intro,营业日只要工位空闲，就有来件可接。选一位顾客查看条件。
+jobs_service_offer,我带了美工刀和六格港湾青。便携涂装盘借你用。涂成青色付 {0}，留一条原来的橙色再加 {1}。耗材从工钱里扣。
+jobs_stock_offer,这把刀涂成港湾青，我出总价 {0}。做到略有磨损可再加 {1}。用店里的漆，开工时自付耗材费。
+jobs_options,一遍用四格漆、4 元耗材，第 {0} 天取件；两遍用六格漆、8 元耗材，第 {1} 天取件。每遍占一天工位。
+jobs_accept,接下工单
+jobs_signed,第 {0} 天已签单。把工单拖到美工刀上，或点击美工刀预览。
+jobs_swatch,港湾青工单
+jobs_cutter,美工刀 · 预览上色
+jobs_withdraw,退回未开工的工单
+jobs_abandon,撤单 · 放弃报酬和已投入的店内耗材
+jobs_wait,第 {0} 天开门取件。已调漆 {1} 格，本单耗材费 {2}。
+jobs_returned,工单已退回，未付款。来件归原主；店内未售的刀仍归店铺。
+jobs_recover,请重新打开工单，核对订单、库存和工位。
+jobs_no_stock,自营售卖需要把自有的素面美工刀放入库存。买家只收单件可自由出售的刀。
+jobs_next,后续开门营业时会有新工单。
+jobs_closed,开门营业后可接单。
+jobs_quote,约定款 {0} + 小费 {1} − 耗材 {2} = 净收 {3}
+jobs_inputs_service,顾客供漆 {0} 格 · 占 {1} 天工位 · 磨损 {2} · 第 {3} 天取件。无需垫款。
+jobs_inputs_stock,店内供漆 {0} 格 · 占 {1} 天工位 · 磨损 {2} · 第 {3} 天取件。取件前将这把刀留在店铺库存。
+jobs_unclip,改为整柄上色
+jobs_second,加涂一遍 · 占用明天工位
+jobs_single,改为今天只涂一遍
+jobs_confirm,确认开工并约定取件
+jobs_paid,收据 · 约定款 {0} + 小费 {1} − 耗材 {2} − 手续费 {3} = 实收 {4}
+jobs_service_return,顾客已取回自己的刀。用去来料 {0} 格、工位 {1} 天。第 {2} 天结清。
+jobs_stock_sold,买家已取走店里的刀。用去店内涂料 {0} 格、工位 {1} 天。第 {2} 天结清。
+jobs_unavailable,请核对营业时间、工位和可用耗材
+jobs_balances,开工时店铺现金 {0} · 取件后店铺现金 {1}
+jobs_stock_today,裸刀参考价 {0} · 现在付 {1} · 今天收 {2}
+jobs_stock_tomorrow,裸刀参考价 {0} · 今天付 {1}，明天收 {2}。比一遍净现金 {3}，多用两格漆和明天的工位。
+jobs_need_advance,自营单至少需垫付 4 元。可退回选择码头工人的来件，她自带刀和漆。
+jobs_pickup_missing,待取件。请在打烊前将签约的美工刀放回店铺库存，并结束该物品的报价。
+jobs_pickup_loading,店铺库存加载后可继续取件。
+jobs_retry,重试取件
+jobs_legacy_unverified,这笔款项无法核实。归档后店款保持不变，下个预约周期可接新单。
+jobs_archive,归档这张未核销的旧单
+jobs_archived,旧单已归档，店内现金和存货按现状保留。
+sample_book,涂装样册
+sample_reference,第 {0} 天的成交样卡
+sample_empty,完成第一笔订单后，样卡会记在这里。
+sample_page,样卡 {0}/{1} · 第 {2} 天签单
+sample_recipe,{0} · 磨损 {1} · 种子 {2}
+sample_older,上一个样卡
+sample_newer,下一个样卡
+return_worker,码头工人回访 · 给撬棍配色
+return_signed,第 {0} 天的工单。拖到撬棍上，或点击撬棍预览。
+return_crowbar,撬棍 · 与我的美工刀对照
+return_band,原漆色带
+return_full,整段杆身上色
+return_clip,装上遮蔽夹 · 保留红色原漆
+return_terms,这次带了班组的撬棍和十二格港湾青。还记得第 {0} 天的美工刀吗？样卡上是「{1}」。涂青色给 {2}，跟上次做得配套再加 {3}。耗材从工钱扣。
+return_options,一遍用八格漆、4 元耗材，第 {0} 天取件；两遍用十二格漆、8 元耗材，第 {1} 天取件。每遍占一天工位。
+return_collected,工人已取回自己的撬棍 · 用去来料 {0} 格、工位 {1} 天 · 第 {2} 天结清。
+return_withdrawn,工人保留自己的撬棍，本次工单未付款。
+restore_owner,摊主 · 请留一块旧漆
+restore_piece,我的渐变旧漆撬棍
+restore_terms,码头工人介绍我来的。这根撬棍以前刷过渐变漆，我还带了十二格港湾青。杆身刷青色给 {0} 元，能留下弯钩旁那块磨旧的漆，再加 {1} 元。整杆重涂也行，按基础工钱算。取件时从工钱里扣耗材。
+restore_before,来件原貌 · 磨旧的渐变漆
+restore_patch,夹住旧漆补片
+restore_uniform,整杆重涂
+restore_collected,摊主已取回撬棍 · 用去来料 {0} 格、工位 {1} 天 · 第 {2} 天结清。
+restore_withdrawn,摊主收回自己的撬棍，本单未付款。
+palette_title,退休涂装匠 · 调色盘
+palette_intro,借你试试我的调色盘，再送你两罐余漆。先选配比，看看机匣的效果再调。每局店铺只送一份余漆。
+palette_bid,顾客接受两种配色，偏爱深色网格。调漆占一天工位。上色日的买家预算和报价可在工单夹查看。
+daily_walkin,街坊来件 · 给我的美工刀上色
+daily_supplied_owner,顾客提供来件和涂料，耗材费从报酬中扣除。
+daily_palette_owner,顾客提供机匣，由店铺从调色罐供漆。
+daily_shop_owner,出售店里的美工刀并使用店里的漆，开工时先付耗材费。
+daily_offer,一遍付 {1} 元。做到“{0}”付 {2} 元。本单报价上限 {3} 元。
+daily_today,占一天工位，第 {0} 天取件。
+daily_extended,顾客也预订了第二遍。选两遍占两天工位，第 {0} 天取件，最高付 {1} 元。
+daily_service_cash,本单报价上限 {0} 元，支付 {1} 元，其中扣耗材 {2} 元，店款到账 {3} 元。
+daily_stock_cash,本单报价上限 {0} 元，支付 {1} 元。今天垫付 {2} 元，取件时到账 {3} 元。
+daily_margin,底材作价 {0} 元，漆料补货 {1} 元，耗材 {2} 元，经营净利 {3} 元。
+pair_daily_terms,本单报价上限 {0} 元，第 {4} 天付基础价 {1} + 图案加价 {2} = {3} 元。两件磨损分档不同加 18 元，精确复刻已成交的对比样卡再加 18 元。采购台另有预算。
+pair_daily_margin,两件现售估价合计 {0} 元，漆料补货 {1} 元，耗材 {2} 元。扣夹具成本前净赚 {3} 元，若专为这单租一次则净赚 {4} 元。
+palette_lots,手头余漆 · 狩猎网格 {0} 格，杂质 0.1000 · 精英之作 {1} 格，杂质 0.3800
+palette_dark,深色网格 · 4 + 4
+palette_light,浅色网格 · 6 + 2
+palette_recipe,{0} · {1} 格网格 + {2} 格精英 → 6 格成漆 · 杂质 {3} · 一遍磨损 {4}
+palette_piece,格洛克机匣
+palette_mix,调出六格漆 · 占第 {0} 天工位 · 免费
+palette_busy,请在营业时使用空闲工位。调漆前先完成或退回手里的订单。
+palette_jar,成漆罐 · {0} · 还剩 {1} 格
+palette_owner,退休涂装匠 · 给我的机匣上色
+palette_terms,机匣我带来了，就用你调的{0}。工钱 {1} 元，这个配色另给 {2} 元。耗材从取件款里扣，剩漆归你。
+palette_signed,第 {0} 天的工单。把调好的漆拖到机匣上，或点机匣预览。
+palette_inputs,从成漆罐取 {0} 格 · 占 {1} 天工位 · 磨损 {2} · 第 {3} 天取件。无需垫款。
+palette_collected,涂装匠已取走机匣 · 用去成漆 {0} 格、工位 {1} 天 · 第 {2} 天结清。
+palette_withdrawn,涂装匠保留自己的机匣，本单未付款。
+jig_title,退休涂装匠 · 定位夹具
+jig_pick,从店内库存选一把素面美工刀，预览配对图案的第一件。
+jig_pattern,双杠 · 一宽一窄
+jig_proof,第 {0} 天 · 港湾青 4 格，模板油墨及耗材 {1} 元，占一天工位。成品留在店里。
+jig_terms,可租到第 {0} 天打烊，也可买下供本局使用。取夹具时立即付费，上色另行确认。
+jig_rent,租用 · {0} 元
+jig_buy,买下 · {0} 元
+jig_owned,这套夹具已归店铺所有。
+jig_until,夹具租金已付，可用到第 {0} 天打烊。
+jig_balance,店款 {0} 元 · 港湾青 {1} 格
+jig_apply,在这把刀上印双杠
+jig_done,第 {0} 天印制完成 · 店款 {1} 元 · 港湾青剩 {2} 格
+pair_title,收藏家 · 预订一对
+pair_pick_cutter,先选店里的一把美工刀。素刀占一天工位，已有双杠的成品可直接配对。
+pair_pick_knife,再选一把厨房刀配套。柄上三颗铆钉和刀刃保留原貌。
+pair_empty,店里暂时没有这一半的合适库存。请核对店铺格子和正在议价的物品。
+pair_cutter,美工刀 #{0} · 磨损 {1}
+pair_knife,厨房刀 #{0} · 磨损 {1}
+pair_terms,收藏家预算共 {0} 元 · 两件总价 {1} + 磨损对比小费 {2} = 第 {4} 天收 {3} 元。这位上门收藏家的预算独立于采购台名额。
+pair_inputs,本次加工占 {0} 天工位、用 {1} 格港湾青，现在付耗材 {2} 元。两件素品参考价分别为 {3}、{4} 元。
+pair_keep,取件前 #{0}、#{1} 都归店铺。收藏家同时收走两件，一次付清。错过取件就失去这笔买卖，已用的漆和耗材照扣。
+pair_polish,厨房刀保留均匀的新漆
+pair_rub,擦磨厨房刀，做出深浅不同的磨痕
+pair_short_lease,夹具租期覆盖不到第二遍工位。可改用一件现货，或另选周期预订。
+pair_short,请核对空闲工位、夹具租期、店款和港湾青余量。
+pair_confirm,预订整对并按顺序开工
+pair_paid,收藏家一次付清 {0} 元，本单报价额度剩余 {1} 元，美工刀 #{2} 和厨房刀 #{3} 均已取走。
+pair_returned,本单未成交，收藏家未取走这对物品。订单已解除对 #{0} 和 #{1} 的预订。
+pair_pending,第 {0} 天取件，两件共收 {1} 元。请让 #{2} 和 #{3} 保持可取。退单将放弃本周期的预约名额。
+pair_book,配对样册
+wilde_name,涂装匠
+wilde_terms,办理许可后，王尔德会将工单夹、执业灯牌和便携涂装盘放到店内后柜台。新店的套件内有八格港湾青，打开套件可看余量。
+wilde_open,前往王尔德处 · 涂装匠许可
+licence_subtitle,涂装工坊执业许可
+licence_gate,已上色物品可直接在店里买卖。到王尔德处购买涂装匠许可，即可接新工单、使用工坊工具和购买行业涂料。
+licence_sign,涂装匠执业灯牌
+licence_sign_desc,初级执业灯牌。可放入展柜，展示本店的涂装匠资格。
+licence_kit,便携涂装盘
+licence_kit_desc,打开涂装盘可查看港湾青余量。新店起始为八格。
+licence_claim_sign,领取执业灯牌
+licence_claim_kit,领取便携涂装盘
+sign_delivered,涂装匠执业灯牌已放入店内库存。
+kit_delivered,涂装便携涂装盘已放入店内库存。
+licence_owned,这件装备已在店内库存或展柜中。
+licence_full,工坊装备暂存于文具柜台。为灯牌腾出 4 × 2、为套件腾出 4 × 3 的空间后可前往领取。
+licence_records,查看已有工单与收据
+licence_news,涂装匠执业许可可向王尔德购买。
+window_title,店铺橱窗
+window_queue,当前队列有 {1} 位顾客，其中 {0} 位收这种货。只有今天展出后实际进店的才算。
+window_repeat_terms,我看过你第 {0} 天那张样卡，做的是「{1}」。撬棍和十二格港湾青我带来了，工钱 {2}，照样卡处理再加 {3}。
+pair_broker,另一种预约 · 今天卖给经纪人：实物 #{0} 可收 {1}
+window_choice,开门前可挂成交样卡招揽下周期订单。经纪人直收和实物展售都需要橱窗与本期预约位同时空闲。
+window_pin_terms,挂样将占用本周期的橱窗，期间不能让经纪人直收或展售实物。工单预约位若空闲，仍可接来件或当期的收藏家订单。
+window_undo,开门前撤下这张样卡
+window_referral,有顾客循着橱窗里的样式来预约了。
+window_piece,橱窗实物 #{0}
+window_terms,普通成交估价 {0}，经纪人保底 {1}。在第 {3} 天前达成展售条件并交货可收 {2}。
+window_broker,展售当天有匹配买家到店且实物当天交出，才按高价付款。次日才交货则按保底价。开门后撤展仍占用本期预约位。
+window_reserve_floor,预约保底价 {0} · 开门交货时收款
+window_now,现在卖给经纪人 · {0}
+window_wait,预留此件实物展售
+window_withdraw,撤回实物
+window_empty,本次营业没有可同时用于展售的涂装实物和空闲预约位。
+window_free,下次实物展售预约在第 {0} 天开放。
+window_pin,挂这张样卡 · 从第 {0} 天起接同系列订单
+window_pinned,样卡占用本期橱窗。店内实物仍可正常买卖，空闲的预约位仍可接单。第 {0} 天起有同系列预约。
+window_receipt,实物 #{0} · {1} · 金额 {2} · 经纪人余款 {3}
+window_step_0,展售中
+window_step_1,保底价待收件
+window_step_2,当天交货可收高价
+window_step_3,已收件付款
+window_step_4,已释放，未付款
+pair_asis,按现状普通成交估价：美工刀 {0}、厨房刀 {1}。本单还需 {2} 个工位日。
+dealer_title,漆料柜台与剥漆盘
+dealer_absent,当前没有漆料客商在场。仍可使用剥漆盘、领取或退还回收罐。
+dealer_supplier,退休涂装匠在场 · 港湾青 {0} 格 · 已试配配色现货 {1} 格 · 今日已收 {2} 元。封装港湾青在店铺柜台付款。
+dealer_customer,漆料商人在场 · 钱包余额 {0} 元 · 本期还收散漆 {1} 格 · 本次已买 {2} 格。
+dealer_terms,截至第 {0} 天：可购成漆 {1} 格；收漆人还收 {2} 格，每格 2 元。
+dealer_balance,店款 {0} · 港湾青 {1}/8 · 试配漆 {2}/6
+dealer_jar,回收罐 {0}/4 · {1} · 杂质 {2}
+dealer_Buy,去店铺柜台看四格港湾青现货
+dealer_Sell,卖 4 格港湾青 · 收 8
+dealer_BuyBlend,补购 4 格已试配的配色 · 付 12
+dealer_BorrowJar,领 4 格回收罐 · 押金 2
+dealer_ReturnJar,退还空罐 · 取回 2
+dealer_SellReclaim,卖回收漆 · 每收 1 格付 2
+dealer_Refine,用 2 格回收港湾青换 1 格标准漆
+dealer_done,交易已结清，余款与余漆见下方。
+dealer_unavailable,未成交。请核对店款、罐内余量和收购额度，或等当前工单结清。
+tray_title,剥漆盘 · 选择店内实物
+tray_empty,店内没有可用的涂装美工刀、撬棍、厨房刀或试配机匣。
+tray_before,现有涂装
+tray_bare,剥漆后
+tray_terms,第 {0} 天 · 用 1 个工位日 · 付 4。75% 概率回收 {1} 格，否则为零。罐内空位 {2} 格。
+tray_quote,剥去现有涂装也将放弃当前外观；按现状普通成交估价为 {0}。
+tray_full,回收须有已领用的罐，并为同种漆留足最大产量的空间。
+tray_disposal,已选弃漆，本来最多可回收的 {0} 格将全部丢弃。
+tray_keep,改为回收漆料
+tray_discard,改为丢弃全部回收漆
+tray_strip,确认剥漆
+tray_done,实物 #{0} 已还原，回收 {1} 格。店款 {2}。
+series_title,系列采购单
+series_candidate,{0} #{1} · 估价 {2}\n磨损 {3} · {4}
+series_knife,厨房刀
+series_cutter,美工刀
+series_no_replacement,当前货架没有其他符合条件的替换件。
+series_custody,取件前 {0} 均归店铺，交货时才整批转给买家。
+series_capacity,采购台还有 {0}/{1} 个收货名额，已交货的名额在签单后第 {2} 天恢复。成熟商店前四个名额给全额加工费，后四个每件新印付 36 元。上门收藏家和托料客户各有独立预算。
+depot_title,工业托料长单
+depot_cutters,客户的两把美工刀 · 成交样式
+depot_knife,客户的一把厨房刀 · 成交样式
+depot_terms,沿用第 {0} 天的成交样卡。三件素品归客户，客户供十二格漆。第 {1} 至 {2} 天每天占一班排架。客户备款 {3} 元，最后一天睡觉时一次结清。
+depot_shift,保底加工费 {0} 元，每个专班日另加 {2} 元。当天使用增压就领不到这一天的 {2} 元专班费。其它生产照常，扣费前最多可收 {1} 元。
+depot_power,签单用掉增压器 #{0} 的 45 点储能。这台设备专供排架三天，期间可充电，取件日结束后可再次增压。其它增压器照常使用。
+depot_charge,请准备一台至少存有 45 点电量的自有超科技增压器。可以放在店铺货架上，也可以装在货架上的机器里。
+depot_busy,请在三天周期的首日开门后接单，并留空预约和排架。
+depot_no_contrast,这份加价单需要两件磨损等级不同的已成交配对样卡。
+depot_contrast,改接磨损对比加价单
+depot_standard,改接常规托料单
+depot_confirm,整批装架并签单
+depot_receipt,已完工 {0}/3 件 · 客户余漆 {1}/12 格 · 店铺已收 {2} 元 · 客户余款 {3} 元
+series_demand,到第 {0} 天才有足够名额接这批货，期间可接其他顾客。
+series_stale,所选批次已变动。请恢复自动选货，重新报价。
+dealer_luxury,回收蓝宝石涂料 · 奢侈品级
+series_collector,收藏家的磨损配对单
+series_sample,采用第 {0} 天成交的双杠样卡。只取店内散件，单件估价上限 {1}。
+series_sample_wear,美工刀磨损 {0}，厨房刀 {1}。已有双杠涂装允许相差 0.0200。
+series_piece,#{0} · 普通成交估价 {1} · 磨损 {2} · {3}
+series_print,印一遍
+series_ready_fee,每件在估价上加收：沿用旧印收 {0} 元，本单新印收 {1} 元。
+series_use,沿用现有涂装
+series_skip,为 #{0} 指定替换件
+series_terms,买方预算 {0}。第 {2} 天整批交货一次收 {1} 元。需新增工位日 {3}。
+series_cost,供漆：架内 {0} 格、漆罐 {1} 格、另订 {2} 格（每格 3 元）。设备 {3} 元，耗材 {4} 元。现在共付 {5} 元。
+series_hold,确认后锁定所列实物，保存选货与供漆规则。到期买家整批取走。撤单时成品留店，未用耗材款退回，余漆存入供漆架。
+series_busy,请在开店且本周期预约空闲时接单。
+series_stock,还缺 {0} 件合格散件。可改数量、调整估价上限或补货。
+series_schedule,本周期剩余工位日不足以完成这批货。
+series_paint,还缺 {0} 格港湾青。可按缺量订漆，或补充漆罐。
+series_cash,支付上述垫款还缺 {0} 元。
+series_bid,若把本次预约留给经纪人，#{0} 可在本次营业时交货，实收 {1} 元。
+series_qty,批量 {0} · 更改
+series_limit,库存估价上限 {0} · 更改
+series_feed,供漆来源 · {0}
+series_feed_0,架内余漆、漆罐和付费补足
+series_feed_1,仅架内余漆与漆罐
+series_feed_2,架内余漆与付费订漆 · 保留漆罐
+series_card,切换成交样卡
+series_lease,改用借租 · 首单免费，之后每单 9
+series_buy,买断整套设备 45 元 · 相当于五次付费租用
+series_reset,恢复按估价从低到高选货
+series_confirm,签单并整批排架
+series_summary,店内编号 {0}。已印 {1}/{2} 件。第 {3} 天取货。
+series_state_0,签约总额 {0}，买方持款 {1}。库存已预留，开店时自动加工交货。
+series_state_1,已整批取件并一次付款 {0}。买方余款 {1}。
+series_state_2,报价 {0} 的工单已关闭，无付款。买方保留 {1}，货物留店。
+book_name,涂装工单夹
+book_desc,使用后可直接查看店铺工单和收据。遗失后可到文具柜台免费补领。
+book_counter,文具柜台
+book_claim,免费领取涂装工单夹
+book_collect_hint,首次赠品请到店内后柜台取走。已发放的装备遗失后可在此补办。
+book_owned,店铺已有一本工单夹，请查看库存和容器。
+book_delivered,工单夹已放入库存。使用青绿色线圈本即可查看工单。
+book_full,工单夹仍在柜台为你保留。腾出 2 × 3 格后即可领取。
+book_wait,请先放下手中物品，等店铺库存就绪后再来领取。
+book_newspaper_hint,打开报纸可查看当期涂装行情。
+book_wait_notice,你的免费涂装工单夹已到。请腾出 2 × 3 格空间，夜间可到文具柜台领取。
+visits_title,展柜与来客
+visits_display,成品涂装吸引力 {0}，散装漆 {1}。执业灯牌{2}。普通客位有空时，每日行业询价概率为 {3}%。
+visits_shown,已展出
+visits_stored,已收起
+visits_next_open,退休涂装匠将在下次开门时到访。进货来访使用独立预约名额。
+visits_next,退休涂装匠下次预约在第 {0} 天。进货来访使用独立预约名额。
+visits_wallet,本次预算 {0} 元 · 剩余 {1} 元
+visits_artisan,退休涂装匠
+visits_artisan_talk,带了四格港湾青，放柜台上给你看看。我每三天来一趟。
+visits_merchant,漆料商人
+visits_merchant_talk,整罐港湾青可以拿到柜台卖我。要卖便携涂装盘里的散漆或回收漆，就打开漆料柜台。
+visits_collector,涂装藏家
+visits_collector_talk,想看看你这里带涂装的成品，有什么愿意出手的？
+visits_refill,港湾青补充漆
+visits_refill_desc,内含四格可用漆料，整罐可展出、出售。在店铺库存中使用即可将四格全部倒入便携涂装盘。容器无押金。
+visits_today,退休涂装匠已列入今天的进货来访名单。
+crew_title,维修队工单
+crew_name,维修队采购员
+crew_talk,我来取那批工具，打开工单夹就能验货，也可以给我看看替代品。
+crew_collector_talk,我收带涂装的成品。维修队也需要手工具，打开工单夹可以看我的预算和需求。
+crew_include,选入 {0} #{1} · 普通报价 {2}
+crew_exclude,保留 {0} #{1} · 普通报价 {2}
+crew_empty,店内暂无可选手工具。
+crew_brief,维修班需要两件已涂装手工具。店铺成品每件 {0}，加工来件收 {1}。交齐两件且均为{3}另加 {2}%。
+crew_terms,素刀和四格漆归客人。钱包预留 4 元，交付时抵款，放弃时退回。开工占一天工位，店铺花 4 元。服务费与涂装增值收取 {0}% 行业费，替代品按普通报价成交。
+crew_sapphire,蓝宝石
+crew_cool,冷色涂装（港湾青或蓝宝石）
+crew_available,当前客人钱包余额 {0}。
+crew_now,今天签，今天交（第 {0} 天）
+crew_later,今天签，明天交（第 {0} 天）
+crew_letter,接受书面询价 · 仅预约第 {0} 天取货
+crew_refuse,拒绝工单，改看相近货品
+crew_waiting,每三天收到一次书面询价。藏家在场时也能当面议单。
+crew_signed,第 {0} 天签订 · 第 {1} 天取货 · 可用预算 {2}＋预留押金 {3} · 客供来件：{4} · 店铺已花耗材 {5}
+crew_prepare,给来件上漆 · 花 4 元和一天工位
+crew_client_piece,客户来件
+crew_quote,{0} · 买方支付 {1} · 行业费 {2} · 实收 {3}
+crew_deliver,交付 {0}
+crew_fallback,退还来料，改售相近物品
+crew_receipt,工单实付 {0} − 手续费 {1} ＝ 到账 {2} 元。已付耗材 {3} 元。
+crew_alternative,相近库存 #{0} · 普通替代报价 {1}
+crew_slot_full,明天的取货客位已被预约。
+crew_bare,素美工刀
+crew_coated_cutter,涂成港湾青的美工刀
+crew_native_receipt,柜台另购 · 客人实付 {0} 元
+crew_returned,客人取回了自己的{0}和剩余的 {1} 格客漆。
+crew_returned_used,客人取回了{0}。随刀带来的漆已用完。
+crew_full,按约交齐 · {0}
+crew_partial,部分交付 · {0}
+crew_sub,替代成交 · {0}
+crew_tomorrow_terms,明天交齐且均为{1}，加付 {0}%。
+crew_other,其他工单与收据
+crew_settled_days,第 {0} 天签单 · 约定第 {1} 天取件
+crew_article,本轮行情内到期的维修队工单若交齐两件蓝宝石真漆工具，整套加付 {0}%。
+attended_offer,第 {0} 天到柜顾客 · 第 {1} 天取件 · 钱包 {2} 元。开工时留足货款，跨日加工另占一次回访预约。
+attended_wait,第 {0} 天询单 · 第 {1} 天取件 · 当前到柜买家可用 {2} 元。签单需要有足够预算的涂装买家到柜，并留有取件名额。
+attended_pickup,我来取之前说好的涂装订单了。请翻开工单夹。
+attended_receipt,第 {0} 天到柜 · 第 {1} 天取件 · 尚预留 {2} 元 · 买家已付 {3} 元 · 买家余款 {4} 元。
+attended_alternative,这位买家还有 {0} 元。可以在柜台向对方按普通价格出售相近货品。
+attended_purchase,最近购入的替代品 #{0} · 替代品共花 {1} 元 · 买家余 {2} 元。
+enamel_title,港湾青调漆台
+enamel_market,漆商平时报价每格合格漆 {0} 元，成交手续费为总价的 {1}%。各类散漆每三天合用四格收购额度。
+enamel_transferred,上次转入工作漆盒 {0} 格，颜料与黏结剂成本合计 {1} 元，本次转存没有收款。
+enamel_missing_kit,加工或加装定量筛需要店里有持证领取的便携涂装盘。套件丢失后可在文具柜台补领。
+enamel_supply_hint,退休涂装匠每次到访带四份干颜料，每两份 3 元。
+enamel_name,合格港湾青漆
+enamel_buyer,到柜漆商余额 {0} 元 · 散漆剩余需求 {1} 格 · 已购合格漆 {2} 格，共付 {3} 元。
+enamel_stores,干颜料 {0}/4 份 · 罐内合格漆 {1}/{2} 格 · 罐内漆成本 {3} 元 · 店款 {4} 元。
+enamel_basic,手筛每班处理两份，每四份筛掉一份粗料。每两份耗用 2 元黏结剂。
+enamel_meter,定量筛已装好。每班最多处理四份，粗料也能回收。每两份耗用 1 元黏结剂。
+enamel_source,到柜退休涂装匠现有 {0} 份干颜料，每两份 3 元。押金罐能装四格漆。
+enamel_buy,花 {1} 元买 {0} 份干颜料
+enamel_sold_out,本次来访带来的干颜料已售罄。
+enamel_feed_full,调漆盘的干料格已满。
+enamel_feed_funds,每两份干颜料需 3 元，店款不足。
+enamel_install,花 {0} 元永久加装定量筛
+enamel_incompatible,押金罐里还有回收漆。先卖掉或精炼旧漆，再装新漆。
+enamel_full,这一班的合格漆装不下。可以先卖漆，或倒一些进便携涂装盘的工作漆盒。
+enamel_recipe,本班用 {0} 份干颜料和 {1} 元黏结剂，装罐 {2} 格合格漆，损失 {3} 份粗料。手动操作，无电耗。
+enamel_mix,过筛并装罐
+enamel_bid,漆商有 {0} 元，收 {1} 格。总价 {2} 元 · 手续费 {3} 元（总价的 {7}%）· 到账 {4} 元 · 制漆成本 {5} 元 · 净赚 {6} 元。
+enamel_sell,卖出 {0} 格合格漆
+enamel_hold,漆仍在你的罐里。漆商到店后按钱包余额和剩余需求收购。展出密封补充漆罐可以吸引漆商。
+enamel_pour,倒 {0} 格进工作漆盒
+enamel_receipt,上笔成交 {0} 格 · 买家实付 {1} 元 · 手续费 {2} 元 · 颜料与黏结剂 {3} 元 · 营业净利 {4} 元。设备费用和可退押金另计。
+shelf_name,港湾青成品漆罐
+shelf_desc,店内调制的合格漆。摆入展柜可吸引漆商，使用漆罐可查看余量和押金。
+shelf_contents,{0} 号罐 · 合格漆 {1}/4 格 · 生产成本 {2} · 可退空罐押金 {3}。
+shelf_hint,把台上的合格漆装罐后即可陈列或出售。展柜里的样罐会保留，并能引来最多加订四格成品漆的顾客。漆商按货架上的罐号从小到大取漆。
+shelf_stock,货架上有 {0} 格合格漆，成本 {1}，罐押金合计 {2}。下次装罐优先使用架上空罐。
+shelf_pack,装 {0} 格漆上架 · 本次押金 {1}
+shelf_quote,漆商有 {0} 元，收 {1} 格付 {2}。手续费 {3}，生产成本 {4}，净赚 {5}。货架余 {6} 格，漆罐留店。
+shelf_sell,一次卖出 {1} 罐中的 {0} 格漆
+shelf_displayed,将这只罐移回店内货架，即可出售、倒回漆料或退空罐。
+shelf_manage,倒回工作台的漆可以自用或出售。空罐可退还押金。
+shelf_unpack,倒回工作台 {0} 格漆
+shelf_return,退还这只空罐，取回 {0} 元
+enamel_screen_compare,升级定量筛：每班处理 2 → 4 份，每四份出合格漆 3 → 4 格，黏结剂开销 4 → 2 元。
+shelf_no_room,店内货架需要腾出放罐的空间，漆和押金均已保留。
+mixer_name,闭环调色模组
+mixer_desc,将模组装入便携涂装盘。使用一罐装满的自产合格港湾青保存配方，即可委托模组向来店的退休涂装匠补料，连续加工并装满两罐。
+mixer_tray,超科技走私贩 · 涂装专柜
+mixer_offer,本次到货一件闭环调色模组，售价 {0}，店款 {1}。关闭后可挑选主柜商品，本次来访期间可用工单夹再开专柜。
+mixer_buy,购买闭环调色模组
+mixer_sold,本次已售罄
+mixer_delivered,模组已放入店内货架。使用模组即可安装到便携涂装盘。
+mixer_unavailable,请检查店款，并腾出能放下模组的货架空间。
+mixer_fit,安装到便携涂装盘
+mixer_reference_hint,使用货架或展柜上一只装满的自产漆罐，保存港湾青配方。罐里四格漆都保留。
+mixer_save,从 {0} 号罐保存港湾青配方
+mixer_terms,样罐 {0} 号，每单装两罐。退休涂装匠到店且货量充足时，花 {1} 买四份干料、{3} 买一份电能，再用 {2} 元黏结剂和一班工位。优先用空罐，新罐押金 {4}。每罐四格合格漆，展品留店。
+mixer_status,待加工 {0} 罐 · 上次开工：第 {1} 天。
+mixer_not_started,待加工 {0} 罐 · 尚未开工。
+mixer_queue,授权连续加工两罐
+mixer_cancel,取消余下批次
+mixer_retry,重试本次到货
+mixer_wait,订单已保留。请检查套件、供货的四份干料、店款、空闲工位和货架空间。
+case_name,港湾青周转箱
+case_desc,港湾青周转箱可装四罐常规漆，安装定量头后最多可装十二小罐浓缩漆。使用可设置出售条件，摆入展柜可留样招客。
+case_display_space,初始展柜为 7 × 5 格。收起执业灯牌即可单摆 6 × 4 格的样箱。展柜升级 I 的基础价为 200，升级后的 8 × 6 格可同时摆下样箱和 4 × 2 格的灯牌。灯牌提高到访率，批发客预算由样箱决定。
+case_concentrate,工业级港湾青浓缩漆
+case_concentrate_lot,{0} 号箱 · {1} · {2}/12 小罐 · {4} · {6} · 余货成本 {3} · 押金 {5}
+case_line_offer,退休涂装匠可收取 {0}，为调色模组安装定量头和三列装罐导轨。一班最多装十二小罐浓缩漆。完成过商用级成交的店铺可购置。
+case_line_fit,付款并安装定量头
+case_line_unlock,保存调色模组配方并完成一笔商用级批发成交后，即可向退休涂装匠购置定量头。
+case_line_hint,库存干料 {0} 捆。使用待售箱可选品级并长期授权。先用一箱制作浓缩漆样品，撤回该箱授权并将它移入展柜，再授权另一箱出售。浓缩漆样箱能吸引有普通空位可用的线路批发客。
+case_line_shell,付押金 {0} 借一个空周转箱
+case_line_grade,设置{0}的连续装罐
+case_line_terms,{0} 号箱 · {1}。每罐用 {2} 捆干料（每捆四份，单价 6）、黏结剂 {3} 元、电费 {4} 元。常规单罐毛报价 {5}。填写单罐底价，再选补至几罐。每次补罐占一班；供货人到场时最多购足三班原料，每位买家预约时锁定费率。样箱与其他未挂牌的库存归你。
+case_line_authorize,授权本箱连续补至 {0} 罐
+case_line_active,{0} 号箱连续授权 · {1} · 单罐底价 {2} · 补至 {3} 罐 · 店内干料 {4} 捆
+case_line_reserved,本箱按连续授权供货。撤回后可留货自用，空箱可退押金。
+case_line_cancel,撤回 {0} 号箱的连续授权
+case_line_retry,重新尝试本班生产
+case_line_bid,本次线路预约最多收 {1} 小罐浓缩漆，每罐报价 {0}，买方余款 {2}。指定箱离架或撤回授权后，可向这位买方推荐另一只同品级挂牌箱。
+case_line_greeting,这趟我订了指定箱里的浓缩漆，最多 {0} 小罐。要是那箱交不了，你可以给我看看别的同品级挂牌箱。
+case_substitute,向这位买家改报 {0} 号箱 · {1} 罐，成交毛款 {2}
+case_line_spend,目标每增加一罐，就授权供货人每次到店最多收 {0} 元备三班干料，每实际装一罐再花 {1} 元加工。样箱未装满时，买方订量也会相应减少。
+case_title,漆料批发台
+case_buyer,漆料批发商
+case_buyer_talk,我想收橱窗里那种漆，最多四罐。价钱谈得拢、钱也够，我就拿。
+case_unlock,实际卖出八格自产合格漆即可开通批发台。已成交 {0}/8 格。
+case_standard,普通级港湾青
+case_commercial,商用级港湾青
+case_lot,{0} 号箱 · {1} · {2}/4 罐 · {4} · {6} · 余货成本 {3} · 可退押金 {5}
+case_single_floor,单次底价 {0}/罐
+case_single_off,单次未挂牌
+case_repeat_floor,长期底价 {0}/罐
+case_repeat_off,无长期授权
+case_supply,店内散装干料 {0}/16 份，本次柜台批量供货 {1} 份。整袋售价 {2}。
+case_buy,购入一袋 16 份干料
+case_equipment,安装闭环调色模组，并从满罐港湾青保存配方，即可加工整袋干料。
+case_recipe,{0} · 一班工位加工 16 份干料，出四罐，每罐四格。黏结剂 {1}，预付电费 {2}，单罐常规报价 {3} 起，新箱押金 {4}。
+case_pack,调色并整箱包装：{0}
+case_wait,请检查配方并在货架上腾出空间；装箱前干料仍归店铺。
+case_instruction,摆好样箱，再为待售箱设置单罐底价。普通批发客按箱号顺序收货，每趟最多四罐。线路买家按开门时约定的数量从指定箱提货。每位买家预约时锁定费率，展品留店，空箱可退押金。
+case_receipt,第 {0} 天：{1}，共 {2} 罐。买方实付 {3}，手续费 {4}，生产成本 {5}，实得利润 {6}，买方余款 {7}。
+case_sample,展柜中的货物保留。移回店内货架后可以挂牌或撤回；此前设好的底价会重新生效。
+case_list,寄售本箱 · 单罐底价 {0}
+case_unlist,撤回本箱寄售
+case_refund,退空箱，取回 {0} 元
+case_paid,批发商收走 {0} 罐，实付 {1}。扣除手续费后店铺入账 {2}。
+case_wallet,到店批发商余额 {0}，普通级每罐报价 {1}、商用级 {2}，只收开门时订下的品级。
+case_custom_hint,自订单罐税前底价（请输入正整数）
+case_custom_list,按填写的底价寄售本箱
+
+rank_sign_desc,双杠银铭牌。放入展柜可招徕行业客人；收起灯牌后，店铺仍享熟练费率。
+rank_registered,登记
+rank_skilled,熟练
+rank_paid,已取得
+rank_pending,待取得
+rank_progress,{0} · 新报价费率 {1}%｜已盈利营业日 {2}/3 · 合格漆实收或来件验收凭据：{3}。熟练后供应商每次带八份颜料。
+rank_fees,毛收 {0} · 计费基数 {1} × {2}% = {3} · 店铺到账 {4} · 经营净利 {5}。
+rank_master,大师
+rank_master_progress,{0} · 新报价费率 {1}%｜大师资格：盈利营业日 {2}/8，其中有合格漆实收或成品获认可的日期 {3}/2。大师店同时陈列灯牌和涂装货品时，部分低预算询价会换成预算更高的熟客。
+master_sign_desc,金冠铭牌。灯牌和涂装样品同摆，有机会引来预算更高的回头客。收起灯牌仍享大师费率。
+master_paint_regular,熟客漆商
+master_craft_regular,工坊老主顾
+master_paint_greeting,老样子，我来收漆。这趟带的钱多些。
+master_craft_greeting,你展柜里那种涂装货合我心意，这趟我多带了些钱。
+depot_energy_margin,毛收及计费基数 {0} · 费率 {1}% · 手续费 {2} · {8} {3}。签约花费现金 0 元，消耗增压器储能 {4} 点。按每点 {5} 元估算，经营净利 {6} 元。{7}
+depot_day_counts,结算后可计一个盈利营业日。
+depot_day_excluded,按此估值，本次结算不计盈利营业日。
+depot_shared_estimate,三天均共享时，买方付 {0} 元；扣费后到账 {1} 元，计入储能估值后净利 {2} 元。
+depot_cash_quote,预计到账
+depot_cash_received,实收现金
+gift_wait,请在后柜腾出空间，余下的装备会送到那里。
+gift_delivered,已送到店内后柜台：{0}。
+slip_see,看来件
+slip_greeting,今天取件 · 美工刀和港湾青我带来了，想留这道橙带。
+slip_stock,给他看现货
+slip_stock_hint,拿近战武器到柜台议价。
+slip_stock_scope,我收近战武器，还能出 {0}。有合适的就放柜台上。
+slip_heading,{0} · 当日取件 · 第 {1} 天
+slip_keep,已选留带 · 切换为整柄涂装
+slip_full,已选整柄涂装 · 切换为保留橙带
+slip_money,顾客付 {0} · 耗材 {1} · 手续费 {2} · 净赚 {3}
+slip_sign,接这单
+slip_decline,婉拒 · 看现货
+slip_start,用涂装盘开工
+slip_apply,涂一遍
+slip_deliver,交货收款
+slip_filed,顾客的美工刀 · 第 {0} 天
+slip_paid,已结清 · 店铺实收 {0}
+slip_records,预约与归档记录
+slip_empty,暂无预约取件
+slip_no_stock,货架上暂无合适现货。
+slip_bid,{0} · 当前可出价至 {1}
+slip_trade,回柜台交易
+slip_settings,工坊设置
+slip_worker,码头工人
+slip_referral_greeting,朋友介绍我来的。刀和漆都带了，能帮我留着这道橙带吗？
+slip_signature,店主签字
+slip_status,执业资格 · {0}
+slip_licensed,已取得执业许可
+slip_unlicensed,尚未取得执业许可
+slip_left,这位顾客已离开柜台。
+slip_ready,涂装完毕。顾客的美工刀可以交付了。
+form_unsigned,待签
+form_signed,已签
+form_ready,待取
+form_paid,已付
+form_index,归档
+form_property,美工刀和漆均由顾客提供，当日取件。
+form_returned_goods,美工刀已归还顾客，款项已收。
+form_quote,顾客付 {0}  −  耗材 {1}  −  手续费 {2}
+form_account,约定款 {0} + 小费 {1} − 耗材 {2} − 手续费 {3}
+form_net,净得 {0}
+form_received,实收 {0}
+form_cancel,退回未开工单
+form_open_job,第 {0} 天 · 查看已签工单
+form_archive_row,第 {0} 天 · 美工刀收据 · 实收 {1}
+form_old_sample,第 {0} 天 · 已归档色样 · 磨损 {1}
+form_appointments,顾客预约
+bench_loaded,准备喷涂
+bench_coated,涂装完毕
+bench_handed,交付完毕
+bench_idle,涂装盘就绪
+bench_cup_full,漆杯 · 顾客的港湾青
+bench_cup_empty,漆杯 · 空
+bench_reserve,店内存漆 · {0}/8 格
+bench_clip,已装遮蔽夹 · 保留橙带
+bench_no_clip,已卸遮蔽夹 · 整柄上色
+bench_collected,顾客已取走美工刀
+bench_no_piece,尚未装入工件
+bench_handover,查看取件单
+bench_receipt,查看收据
+form_page,第 {0} / {1} 页
+form_prev,上一页
+form_next,下一页
+form_signed_note,涂一遍 · 签单时未收款
+form_filed_note,店款 {0} → {1}
+form_archive_tab,归档
+form_current_tab,当前工单
+form_no_files,尚无已归档的收据。
+wb_shelf,台上工件
+wb_preview,预览涂装
+wb_office,接单台
+wb_series,系列采购
+wb_depot,工业托料
+wb_mix,调制漆料
+wb_strip,漆料与剥漆
+wb_palette,调色盘
+wb_jig,定位夹具
+desk_date,第 {0} 天
+agenda_0,今天
+agenda_1,之后
+agenda_2,已结
+agenda_no_future,之后暂无预约取件。
+agenda_due,第 {0} 天 · {1}
+album_wear,磨损 {0}
+desk_units,采购数量 · {0} 件
+desk_budget,买方可用款 · {0}
+desk_no_buyer,买方尚未到柜
+desk_stock,可交库存 · {0} 件
+desk_display_value,展柜估值 · 涂装成品 {0}／散漆 {1}
+desk_forecast,有空席时\n自然询价率 {0}%
+desk_referral_pending,熟客介绍了一桩活，今天有空席就能排上。
+desk_referral_full,今天客满，引荐的来件改日再排。
+desk_referral_unavailable,今天接不了新来件，引荐改日再排。
+desk_seats,排客时的普通空席 · {0}
+desk_before_seats,今天还没有普通客位分配记录。
+desk_arrived,已到访 · {0}
+desk_queued,已排队 · {0}
+desk_no_visit,今天尚未排入涂装买家。
+desk_pick,挑选库存
+agenda_no_settled,暂时没有已结工单。
+desk_sign,执业灯牌 · {0}
+desk_request,工具采购
+desk_for_pickup,等待交付
+desk_substitution,改购现货
+desk_receipted,结算回执
+proof_title,工件试涂
+proof_receipt,工件完工记录
+proof_reserve,自有漆 · {0}/{1} 格
+proof_cost,确认后消耗 {0} 格自有漆，占用今天一班，磨损 {1}
+proof_unmask,移除遮蔽夹
+pair_due,取件 · 第 {0} 天
+pair_remit,整对预计付 {0} − 手续费 {1} ＝ 预计入账 {2}
+case_seal,周转箱 #{0}
+case_load,{0} / {1} 罐
+case_standing,长期授权中
+case_listed,本箱已挂牌
+case_held,店内自留
+case_price_tag,单罐底价 · {0}
+case_no_floor,尚未设定单罐底价
+pair_setup,现付 {0} 元 · 用漆 {1} 格 · 占 {2} 班
+sheet_cash,店款 · {0} 元
+sheet_offer,顾客加工报价单
+sheet_range,报价 {0}–{1} 元 · 本单上限 {2} 元
+sheet_job,工单加工台
+sheet_work,{0} 遍 · 磨损 {1} · 预计毛收 {2} 元
+sheet_blend,所选配色 · {0}
+sheet_imprint,落印记录
+sheet_pick_pair,收藏家配对选货
+sheet_chosen,已选第一件 · #{0}
+sheet_pick_first,先从架上挑选第一件。
+sheet_pair_record,配对取件记录
+sheet_paid,已付 · {0} 元
+sheet_zero,已退回 · 实付 0 元
+sheet_due,约定 {0} 元 · 第 {1} 天取件
+sheet_display,橱窗展售登记
+sheet_broker,经纪人报价单
+sheet_bid_floor,保底 {0} 元 · 高价 {1} 元 · 第 {2} 天按保底价取货
+sheet_no_guest,漆商尚未到柜
+sheet_strip,剥漆回收盘
+sheet_strip_cost,加工费 {0} 元 · 最多回收 {1} 格
+sheet_hand,手筛
+sheet_metered,定量筛
+sheet_yield,干料 {2} 份 · 本班产量 {0} 格 · 黏结剂 {1}
+sheet_jar,漆罐 #{0} · {1}/{2} 格
+sheet_jar_cost,余漆成本 {0} 元 · 空罐押金 {1} 元
+sheet_fit,调色模组安装台
+sheet_dispatch,可售箱 {0} 个 · 原料 {1} 捆 · 店款 {2} 元
+sheet_authority,长期补货授权书
+sheet_limit,最多 {0} 罐 · 常规进价每罐 {1} 元
+sheet_preset,样卡签于第 {0} 天 · {1} 件
+sheet_series,垫付 {0} 元 · 预计入账 {1} 元 · 第 {2} 天取件
+sheet_replace,库存替换清单
+sheet_bid,本件估价 · {0} 元
+sheet_series_record,系列单取件记录
+sheet_leaf,样卡 {0} / {1}
+sheet_signed,签于第 {0} 天
+sheet_pair_paid,整对实付 {0} 元 · 买方余 {1} 元
+sheet_estimate,预计 · {0}
+sheet_pair_tab,配对样册
+sheet_fill_net,按常规出价预计净利 · {0} 元
+sheet_shop_received,店铺实收 {0} 元
+sheet_depot_stock,第 {0} 天样卡 · {1} 件工件 · 客供漆 {2} 格
+sheet_depot_due,第 {0} 天打烊结算 · 最高 {1} 元
+sheet_unpaid,顾客实付 0 元 · 手续费 0 元 · 店铺实收 0 元。
+jig_resources,港湾青 {0} 格 · {1} 元 · 1 班
+jobs_blocked,暂时无法开工
+stock_tools,我收工具或近战武器，还能出 {0}。
+stock_firearms,我收枪械，还能出 {0}。有合适的就放柜台上。
+crew_walkin_budget,维修单不接也行，我收工具或近战武器。手头有 {0}。
+crew_native_counter,愿看柜台现货
+crew_index,维修队工单 · 第 {0} 天签 · 第 {1} 天取
+crew_buyer_left,客人余款 {0} 元
+crew_deposit_applied,押金 {0} 元已抵入工单款。
+crew_deposit_released,押金 {0} 元已退回客人钱包。
+crew_attended,客人第 {0} 天到店。
+crew_no_ready_lot,暂无预算内的交付方案
+crew_client_estimate,来件加工后 · 报价 {0} · 到账 {1}
+crew_lot_estimate,现货 {0} 件 · 报价 {1} · 到账 {2}
+section_market,行情
+section_weights,涂装抽取权重
+section_pricing,估价
+section_wear,磨损
+section_development,诊断
+debug_pool_rise,触发一类武器的涂装涨价
+debug_pool_fall,触发一类武器的涂装跌价
+debug_finish_rise,触发一种涂装涨价
+debug_finish_fall,触发一种涂装跌价
+mod_description,自由买卖涂装成品，也可向王尔德购买执业许可接单。工具和灯牌在店内后柜台领取。用工单夹查订单和收据，从报纸和日历了解涂装行情。
+cfg_invalid_short,检查平衡设置
+cfg_random,随机
+bench_workshop,涂装工坊

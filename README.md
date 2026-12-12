@@ -12,6 +12,10 @@ dotnet build src/CsSkin.Mod/CsSkin.Mod.csproj -c Release -m:1 '-p:GameDir=C:\Gam
 
 `CsSkin.Mod.dll` and `CsSkin.Core.dll` appear under `src/CsSkin.Mod/bin/Release/netstandard2.1/`. The matching mod distribution provides the manifest, workshop textures and language files. The source snapshot targets Windows game version 1.0.1.5 (Steam build 27316719).
 
+## Localization
+
+The [localization sources](package/Localization) contain the French, Japanese and Simplified Chinese tables corrected in `0.2.0-alpha.locale101` for the game's space station setting. The [Workshop distribution](https://steamcommunity.com/sharedfiles/filedetails/?id=3854741107) includes all eight languages.
+
 ## Copyright
 
 Copyright © 2026 Camo Crafter contributors. The project name identifies this community mod. Probably Stolen, its game assets, and the third-party libraries used at build time belong to their respective owners.
