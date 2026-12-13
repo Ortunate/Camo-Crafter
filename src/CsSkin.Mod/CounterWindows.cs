@@ -11,6 +11,8 @@ namespace CsSkin.Mod
         private static readonly PaperSurface collectorQuote=new PaperSurface("cs_skin.collector_quote",40);
         private static readonly PaperSurface caseLabel=new PaperSurface("cs_skin.case_label",90);
         private static readonly PaperSurface appointments=new PaperSurface("cs_skin.appointments",-114);
+        internal static bool StationeryRecordsOpen=>appointments.Handle?.IsVisible==true ||
+            purchase.Handle?.IsVisible==true || BusinessWindow(35)?.IsVisible==true;
         private static readonly PaperSurface album=new PaperSurface("cs_skin.sample_album",92);
         private static readonly PaperSurface attendance=new PaperSurface("cs_skin.attendance",112);
         internal static CustomUIBuilder CrewSheet()=>purchase.Open("crew_title",550,418,passiveRefresh);

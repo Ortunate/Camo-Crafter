@@ -7,6 +7,10 @@ namespace CsSkin.Mod
     internal static class WorkshopOrderBook
     {
         internal const string Id="cs_skin_workshop_order_book";
+        private const string Stationery="cs_skin_stationery";
+        private static CustomUIWindow? stationeryPanel;
+        private static System.Action? resumeStationery;
+        private static void ForgetStationery(){stationeryPanel=null;resumeStationery=null;}
         internal const string Atlas="Items/items_misc", Sprite="manual1";
         internal const string FolderSprite="work_order_folder", TraySprite="portable_coating_tray";
         private const string Issued="order_book_issued_v1";
@@ -39,8 +43,8 @@ namespace CsSkin.Mod
             ModHook.OnModItemDirectoryInit+=Register;
             var existing=UnityEngine.Object.FindObjectOfType<ModItemDirectory>();
             if(existing!=null && existing.factoryDictionary!=null)Register(existing);
-            ModHelper.AddAfterhourLocation(ModEntry.Id,"cs_skin_stationery",()=>MarketPanel.L("book_counter"),
-                buildPanel:BuildCounter,isDiscovered:()=>true,isAvailable:()=>true);
+            ModHelper.AddAfterhourLocation(ModEntry.Id,Stationery,()=>MarketPanel.L("book_counter"),
+                buildPanel:BuildCounter,imageKey:ModEntry.Id+":coating_workshop_sign",isDiscovered:()=>true,isAvailable:()=>true);
         }
         internal static void Disable()
         {
@@ -51,6 +55,7 @@ namespace CsSkin.Mod
             directory?.Remove(ShelfJar.Id);
             directory?.Remove(LoopMixer.Id);
             directory?.Remove(TradeCase.Id);
+            ForgetStationery();
             ClearWaitingGifts();directory=null;pending=false;retryScheduled=false;
             ModHelper.RemoveAfterhourLocations(ModEntry.Id);
         }
@@ -156,13 +161,14 @@ namespace CsSkin.Mod
             EmporiumEntry.Instance!=null && WorkshopInventory.Main!=null &&
             (ItemMouseDragHandler.current==null || !ItemMouseDragHandler.current.IsDraggingItem);
 
-        private static void BeginLoad(){ClearWaitingGifts();pending=false;retryScheduled=false;observedLicence=false;displayedRate=0;}
+        private static void BeginLoad(){ForgetStationery();ClearWaitingGifts();pending=false;retryScheduled=false;observedLicence=false;displayedRate=0;}
         internal static void ResetDelivery(string _){ClearWaitingGifts();RetryDelivery();}
         internal static void RetryDelivery(){retryScheduled=false;pending=true;}
         internal static void LicencePurchased(){RetryDelivery();Tick();}
         internal static void Tick()
         {
             if(!HeatRuntime.Ready || !PlayerStore.HasInstance)return;
+            resumeStationery?.Invoke();
             bool licensed=HandKit.ArtisanOpen;
             if(!pending && licensed==observedLicence && displayedRate==PlateRate)return;
             if(retryScheduled && unchecked(System.Environment.TickCount-retryAfter)<0)return;
@@ -263,18 +269,53 @@ namespace CsSkin.Mod
         }
         private static void BuildCounter(CustomUIBuilder builder)
         {
-            if(!HandKit.ArtisanOpen)builder.AddLabel(MarketPanel.L("licence_gate")).AddButton(MarketPanel.L("wilde_open"),()=>{
-                builder.Handle?.Close();HandKit.OpenWilde();
-            });
+            // MapUIManager adds its Return button to this very panel after BuildPanel.
+            // Destroying it leaves the player outside with no way to go home.
+            var panel=stationeryPanel=builder.Handle;
+            resumeStationery=null;
+            bool licensed=HandKit.ArtisanOpen;
+            bool claims=Ready && (MayClaimBook || Present(Id));
+            bool Here()=>panel==stationeryPanel && panel.IsAlive && ModHelper.GetCurrentAfterhourLocationId()==Stationery;
+            void Visit(System.Action open,System.Func<bool> visible)
+            {
+                if(!Here() || !panel.IsVisible)return;
+                open();
+                if(!visible())return;
+                resumeStationery=()=>{
+                    if(!Here()){ForgetStationery();return;}
+                    if(visible())return;
+                    resumeStationery=null;
+                    if(!licensed && HandKit.ArtisanOpen)
+                    {
+                        panel.Get("wilde_open")?.SetVisible(false);
+                        var gate=panel.Get("licence_gate");
+                        if(claims)gate?.SetVisible(false);
+                        else gate?.SetText(MarketPanel.L("book_collect_hint"));
+                    }
+                    panel.Show();
+                };
+                panel.Hide();
+            }
+            builder.SetCloseOnEscape(false).OnClose(()=>{if(panel==stationeryPanel)ForgetStationery();});
+            var close=panel.frame?.closeButton;
+            if(close!=null)
+            {
+                close.onClick.RemoveListener(panel.Close);
+                close.onClick.AddListener(()=>{if(Here() && panel.IsVisible)ModHelper.ReturnFromAfterhour(true);});
+            }
+            if(!licensed)builder.AddLabel(MarketPanel.L("licence_gate"),"licence_gate").AddButton(MarketPanel.L("wilde_open"),()=>{
+                if(!HandKit.ArtisanOpen)Visit(ModHelper.OpenWildNetwork,()=>WildNetworkUI.IsOpen);
+            },"wilde_open");
             if(HandKit.HasOrderHistory && HealthData.CanRead())builder.AddButton(MarketPanel.L("licence_records"),()=>{
-                if(HealthData.CanRead()){builder.Handle?.Close();HandKit.OpenBookPage();}
+                if(HealthData.CanRead())Visit(HandKit.OpenBookPage,()=>HandKit.StationeryRecordsOpen || WildNetworkUI.IsOpen);
             });
-            if(!Ready || (!MayClaimBook && !Present(Id)))return;
+            if(!claims)return;
             builder.AddLabel(MarketPanel.L("book_collect_hint"),"claim_status");
             foreach(string id in Bundle)
             {
                 if(!PreviouslyIssued(id) || (id!=Id && !HandKit.ArtisanOpen) || Present(id))continue;
                 builder.AddButton(MarketPanel.L(id==Id?"book_claim":id==Sign?"licence_claim_sign":"licence_claim_kit"),()=>{
+                    if(!Here() || !panel.IsVisible)return;
                     string message=MarketPanel.L(Claim(id));
                     var status=builder.Handle?.Get("claim_status");
                     if(status!=null)status.SetText(message);
