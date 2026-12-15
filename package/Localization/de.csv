@@ -90,22 +90,22 @@ rarity_4,Klassifiziert
 rarity_5,Verdeckt
 skin_harbor_teal,Hafentürkis
 kit_title,Tragbare Lackierwanne
-kit_full,Ganzer Griff
-kit_stripe,Originaler Griffstreifen
+kit_full,Voll lackiert
+kit_stripe,Originalstreifen
 kit_hint,Bearbeite ein Stück in der Lackierwanne. Werkstattoptionen: {0}.
 kit_stock,Startdose · noch {0}/8 Portionen
-kit_choose,Zieh die Farbprobe auf ein unlackiertes Teppichmesser oder wähle eines zur Vorschau.
-kit_target,Ein Teppichmesser aus dem Ladenbestand wählen.
+kit_choose,Zieh das Farbmuster oder klick für die Vorschau.
+kit_target,Wähle ein unlackiertes Stück im Hauptinventar.
 kit_empty,Lege ein einzelnes unlackiertes Teppichmesser ins Ladeninventar.
 kit_before,Original
-kit_clip,Abklemmlehre nutzen · orangefarbenen Streifen erhalten
-kit_cost,"4 Portionen · heute 1 Schicht · Abnutzung 0,2000 · Vorschau gratis"
+kit_clip,Streifen abdecken
+kit_cost,Vorschau gratis · 4 oder 8 Portionen · eine Schicht heute
 kit_apply,Lackierung auftragen
 kit_cancel,Schließen
 kit_invalid,Wanne erneut öffnen
-kit_unavailable,Du brauchst vier Portionen und heute eine freie Schicht.
+kit_unavailable,Du brauchst {0} Portionen Lack und heute eine freie Schicht.
 kit_changed,Diese Vorschau ist abgelaufen. Öffne die Wanne und prüfe das Werkstück erneut.
-kit_receipt,Aufgetragen: {0} · 4 Portionen verbraucht · {1} übrig · Schicht belegt
+kit_receipt,{0} · {2} verbraucht · {1} übrig · Schicht belegt
 jobs_title,Kundenaufträge
 jobs_owner,Hafenarbeiterin · eigenes Teppichmesser lackieren lassen
 jobs_buyer,Standbetreiber · Teppichmesser aus dem Laden kaufen
@@ -622,6 +622,7 @@ form_filed_note,Kasse {0} → {1}
 form_archive_tab,Archiv
 form_current_tab,Aktueller Auftrag
 form_no_files,Noch keine Quittungen archiviert.
+wb_empty,"Unlackiert: Teppichmesser, Küchenmesser, Brechstange oder Rohr."
 wb_shelf,Werkstück auf der Werkbank
 wb_preview,Lackierung ansehen
 wb_office,Auftragsstelle
@@ -755,7 +756,7 @@ guide_body_3,"„Kundentermine“ → „Schaufenster und Besucher“: Der Lacki
 guide_title_4,Lack mischen
 guide_body_4,"Ist der Lackierer da? In der Wanne „Mischplatz für Hafentürkis“ oder „Lackierwerkstatt“ → „Lack mischen“ wählen.\n\nPigment kaufen, Pfanddose holen. Zeit und Binder einplanen. „Sieben und Dose füllen“.\n\nZum Lackieren „… Portionen in die Arbeitsdose füllen“. Das Dosiersieb schafft 4 Portionen je Schicht."
 guide_title_5,Eigene Ware lackieren
-guide_body_5,Leg ein blankes Teppichmesser ins Hauptinventar. Öffne in der Wanne die „Lackierwerkstatt“. Wähle das Messer und „Lackierung ansehen“.\n\nGanzer Griff oder die Klemme für den orangen Streifen? Die Vorschau ist gratis. Bestätigen kostet 4 Portionen und die heutige Schicht.\n\nVerkauf das Messer oder stell es aus.
+guide_body_5,"Leg ein unlackiertes Stück aus dem Laden einzeln ins Hauptinventar. Öffne die Werkstatt über die Wanne. Wähle das Stück mit den Pfeilen und dann „Lackierung ansehen“.\n\nGanz in Hafentürkis oder einen Streifen abdecken? Teppichmesser und Küchenmesser brauchen je 4 Portionen, Brechstange und Rohr je 8.\n\nDie Vorschau ist gratis. Erst beim Bestätigen verbrauchst du Lack und die heutige Schicht. Verkaufe das Stück oder stell es aus."
 guide_title_6,Von der Dose zur Kiste
 guide_body_6,"Bau das Kreislauf-Mischmodul vom Schmuggler in die Wanne ein. Sichere das Rezept einer vollen Dose eigenen geprüften Lacks. Behalte die Dose.\n\nErlaube Nachschub. Für den Besuch des Lackierers Geld, Zeit und Platz einplanen.\n\nStell ein Muster aus. Biete eine andere Kiste zum Mindestpreis je Dose an. Käufer bleiben im Budget."
 note_read,Klick auf den Zettel für das Handbuch.
@@ -768,7 +769,7 @@ note_case,Stell ein Muster aus. Biete eine andere Kiste aus dem Hauptinventar an
 note_line,"Wähle Güte, Mindestpreis je Dose und Nachfüllmenge. Der Dauerauftrag gilt nur für diese Kiste."
 note_visits,Stell das Schild vor Ladenöffnung aus. Lackkunden brauchen einen freien regulären Platz. Der Lackierer hat einen eigenen Termin.
 note_empty,Nachschub beim Lackierer / 8848.\nIm Hauptinventar doppelklicken.
-note_stock,Blankes Teppichmesser ins Hauptinventar legen. Vorschau gratis. Beim Bestätigen verbrauchst du 4 Portionen und die heutige Schicht.
+note_stock,"Blank im Hauptinventar: Teppichmesser oder Küchenmesser je 4 Portionen, Brechstange oder Rohr je 8. Vorschau gratis. Bestätigen belegt die heutige Schicht."
 paint_phone_card,Karte des Lacklieferanten
 paint_phone_desc,Für Hafentürkis 8848 wählen. Ein Anruf speichert die Nummer. Dose am hinteren Tresen abholen und im Hauptinventar doppelklicken.
 paint_phone_name,Lacklieferant

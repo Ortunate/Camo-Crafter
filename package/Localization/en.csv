@@ -90,22 +90,22 @@ rarity_4,Classified
 rarity_5,Covert
 skin_harbor_teal,Harbor Teal
 kit_title,Portable coating tray
-kit_full,Full handle
-kit_stripe,Original handle stripe
+kit_full,Full coat
+kit_stripe,Original stripe
 kit_hint,Use your coating tray to work on an item. Workshop settings: {0}.
 kit_stock,Starter tin · {0}/8 marks remaining
-kit_choose,Drag the swatch onto a bare cutter or select a cutter to preview.
-kit_target,Choose one box cutter from shop storage.
+kit_choose,Drag the swatch or click to preview.
+kit_target,Choose a plain item in the main inventory.
 kit_empty,Place one bare unstacked box cutter in the shop inventory.
 kit_before,Original
-kit_clip,Use masking clip · keep the orange stripe
-kit_cost,4 marks · 1 session today · wear 0.2000 · free preview
+kit_clip,Mask a stripe
+kit_cost,Free preview · 4 or 8 marks · one shift today
 kit_apply,Apply selected treatment
 kit_cancel,Cancel preview
 kit_invalid,Reopen the tray to retry.
-kit_unavailable,Four marks and a free session today are required.
+kit_unavailable,Needs {0} marks of shop paint and a free shift today.
 kit_changed,This preview has expired. Reopen the coating tray to check the workpiece.
-kit_receipt,Applied: {0} · 4 marks spent · {1} left · session used
+kit_receipt,{0} · {2} marks used · {1} left · shift used
 jobs_title,Customer tickets
 jobs_owner,Dock worker · coat my box cutter
 jobs_buyer,Stallholder · buy a shop cutter
@@ -622,6 +622,7 @@ form_filed_note,Shop cash {0} → {1}
 form_archive_tab,Archive
 form_current_tab,Current order
 form_no_files,No filed receipts yet.
+wb_empty,"Main inventory: plain box cutter, kitchen knife, crowbar or pipe."
 wb_shelf,Stock on the bench
 wb_preview,Preview coating
 wb_office,Order desk
@@ -755,7 +756,7 @@ guide_body_3,"“Customer appointments” → “Showcase and visitors”: the r
 guide_title_4,Mixing paint
 guide_body_4,"With the retired crafter at the counter, open the tray’s “Harbor Teal enamel bench” or “Coating workshop” → “Mix enamel”.\n\nBuy dry pigment, pay the jar deposit and save a shift and binder money. “Sieve and fill the jar”.\n\n“Move … marks to the working tin” to paint. A metered sieve handles 4 doses per shift."
 guide_title_5,Painting your stock
-guide_body_5,"Put a plain box cutter in the main shop inventory. On the tray, open “Coating workshop”. Select the cutter and “Preview coating”.\n\nPaint the whole handle or mask the orange stripe with the clip. Previewing is free. Confirming takes 4 marks and today’s shift.\n\nSell your finished cutter or display it to attract buyers."
+guide_body_5,"Put an unpainted item from your shop in the main inventory, unstacked. Open the workshop from the tray. Use the arrows to pick an item and select “Preview coating”.\n\nApply Harbor Teal all over or mask a stripe. A box cutter or kitchen knife takes 4 marks, a crowbar or pipe takes 8.\n\nPreview for free. Confirm to spend paint and today’s shift. Sell or display the result."
 guide_title_6,From jar to case
 guide_body_6,"Fit the smuggler’s closed-loop mixer module to your tray. Save the recipe from a full jar of your own graded paint. Keep the jar.\n\nAllow restocking. Leave cash, time and space for the crafter’s visits.\n\nDisplay a sample. List another case at a minimum per jar. Buyers take what they can afford."
 note_read,Click the note to read the handbook.
@@ -768,7 +769,7 @@ note_case,Display a sample. List a separate case from the main inventory. The fl
 note_line,"Pick the grade, minimum per jar and refill quantity. A standing order covers only this case."
 note_visits,Display the sign before opening. Paint customers need a free regular slot. The retired crafter has a separate booking.
 note_empty,Retired crafter or 8848 for refills.\nDouble-click in main inventory.
-note_stock,Put a plain box cutter in the main inventory. Preview for free. Confirming uses 4 marks of shop paint and today’s shift.
+note_stock,"Plain stock in the main inventory: box cutter or kitchen knife, 4 marks each. Crowbar or pipe, 8. Preview for free. Confirm to use today’s shift."
 paint_phone_card,Paint supplier card
 paint_phone_desc,Dial 8848 for Harbor Teal. Call once to save the number. Collect at the back counter and double-click the refill in the main inventory.
 paint_phone_name,Paint supplier

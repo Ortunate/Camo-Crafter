@@ -16,29 +16,9 @@ namespace CsSkin.Mod
         private static string L(string key, params object[] args) => MarketPanel.L(key, args);
         private static string Ledger() => ModHelper.GetModData(ModEntry.Id, LedgerKey, "");
 
-        private sealed class Counter : IHandKitCounter
-        {
-            private readonly GameItem item;
-            internal Counter(GameItem item) { this.item = item; }
-            public int Day => StoreStation.GetDayCounter();
-            public bool Eligible => HandKit.Eligible(item);
-            public string ItemState { get => ModEntry.Raw(item); set => ModEntry.Write(item, value); }
-            public string Stock { get => Ledger(); set => ModHelper.SetModData(ModEntry.Id, LedgerKey, value); }
-        }
-
-        private static bool Eligible(GameItem item)
-        {
-            if (!ArtisanOpen || item == null || item.isDebugMenu ||
-                !GeneralHelper.IsItemOwned(item) || item.IsTag(GeneralHelper.DISPLAY_ONLY_TAG) || item.unitCount != 1 ||
-                item.spritePath != BoxCutterTreatment.SpriteName || item.spriteAtlasPath != BoxCutterTreatment.Atlas ||
-                WorkshopTicket.HoldsDailyBench(tickets) || Transactions.IsQuoted(item) || DisplayHold(item,false)) return false;
-            var grid = WorkshopInventory.Main;
-            if (grid == null || item.parentInventory != grid || !grid.childItems.Contains(item)) return false;
-            var pair=StationPair.Current(PlayerStore.Instance.ModData());
-            if(pair?.Step==PairStep.Booked && pair.Cutter==item.uniqueId) return false;
-            var raw = ModEntry.Raw(item);
-            return raw == "" || ItemSkinState.Decode(raw)?.SkinId == "";
-        }
+        // Self-funded contracts and the registration jig still require the original cutter.
+        private static bool Eligible(GameItem item) =>
+            item != null && item.spritePath == BoxCutterTreatment.SpriteName && FreeEligible(item);
 
         private static void Reset()
         {
@@ -82,13 +62,13 @@ namespace CsSkin.Mod
 
         private static void Select(GameItem item,bool stripe=false)
         {
-            if(!Eligible(item)){Open();return;}
+            if(!FreeEligible(item)){Open();return;}
             TreatmentPreview(item,stripe);
         }
 
         private static void TreatmentPreview(GameItem item,bool stripe)
         {
-            var session=new HandKitOrder(new Counter(item));
+            var session=FreeOrder(item);
             var b=treatment.Open("proof_title",512,344);
             var source=RenderHandler.LoadFromAtlas(item.spriteAtlasPath,item.spritePath);
             var state=session.Preview(stripe);
@@ -98,11 +78,16 @@ namespace CsSkin.Mod
                 .AddLabel(L("skin_harbor_teal"),"color")
                 .AddLabel(L("kit_before"),"before").AddLabel(L(stripe?"kit_stripe":"kit_full"),"after")
                 .AddLabel(stockValid?L("proof_reserve",stock.Marks,BoxCutterTreatment.TinCapacity):L("kit_invalid"),"reserve")
-                .AddLabel(L("proof_cost",BoxCutterTreatment.Dose,WearCalculator.Format(state.WearUnits)),"status");
+                .AddLabel(L("proof_cost",session.Dose,WearCalculator.Format(state.WearUnits)),"status");
             bool current()=>treatment.Handle==b.Handle && b.Handle.IsAlive && b.Handle.IsVisible;
             void change(){if(current())Select(item,!stripe);}
             b.AddButton(L(stripe?"proof_unmask":"kit_clip"),change,"mask");
-            void block(string key){b.Handle.Get("status")?.SetText(L(key));b.Handle.Get("apply")?.SetInteractable(false);}
+            void block(string key)
+            {
+                session.Cancel();
+                b.Handle.Get("status")?.SetText(key=="kit_unavailable"?L(key,session.Dose):L(key));
+                b.Handle.Get("apply")?.SetInteractable(false);
+            }
             void apply()
             {
                 if(!current())return;
@@ -117,12 +102,17 @@ namespace CsSkin.Mod
             b.AddButton(L("kit_apply"),apply,"apply").AddButton(L("kit_cancel"),b.Handle.Close,"cancel");
             FinishDesk(b,"proof");
             if(!visible || !stockValid)block("kit_invalid");
-            else if(!Eligible(item) || !stock.TryBook(tickets.Day,out _))block("kit_unavailable");
+            else if(!FreeEligible(item))block("kit_changed");
+            else if(!stock.TryReserve(tickets.Day,1,session.Dose,out _))block("kit_unavailable");
         }
 
         private static bool TreatmentImages(CustomUIBuilder b,GameItem item,Sprite source,ItemSkinState state)
         {
-            if(source==null || source.rect.width!=64 || source.rect.height!=16)return false;
+            if(source==null || !FreeCoating.Supports(item.spriteAtlasPath,item.spritePath))return false;
+            int width=(int)source.rect.width,height=(int)source.rect.height;
+            if(item.spritePath=="crowbar"
+                ? width!=CrowbarSurface.Width || height!=CrowbarSurface.Height
+                : MeleeSurface.Find(item.spritePath,item.spriteAtlasPath,width,height)==null)return false;
             b.AddImage(source,192,48,"original");
             var result=SpriteRenderer.Preview(item,source,state,out var key);
             if(key.Length==0)return false;
@@ -139,7 +129,7 @@ namespace CsSkin.Mod
             b.AddLabel(item.name+" #"+item.uniqueId,"piece").AddLabel(L("skin_harbor_teal"),"color")
                 .AddLabel(L("kit_before"),"before").AddLabel(L(saved.KeepStripe?"kit_stripe":"kit_full"),"after")
                 .AddLabel(L("proof_reserve",stock.Marks,BoxCutterTreatment.TinCapacity),"reserve")
-                .AddLabel(L("kit_receipt",L(saved.KeepStripe?"kit_stripe":"kit_full"),stock.Marks),"status")
+                .AddLabel(L("kit_receipt",L(saved.KeepStripe?"kit_stripe":"kit_full"),stock.Marks,FreeCoating.Dose(item.spritePath)),"status")
                 .AddButton(L("close"),b.Handle.Close,"cancel");
             FinishDesk(b,"proof");
         }

@@ -90,22 +90,22 @@ rarity_4,Clasificado
 rarity_5,Encubierto
 skin_harbor_teal,Turquesa del puerto
 kit_title,Bandeja de pintura portátil
-kit_full,Mango completo
-kit_stripe,Franja original del mango
+kit_full,Pintura completa
+kit_stripe,Franja original
 kit_hint,Usa la bandeja para pintar un objeto. Ajustes del taller: {0}.
 kit_stock,Bote de muestra · quedan {0}/8 dosis
-kit_choose,Arrastra la muestra a un cúter sin acabado o selecciona uno para ver el resultado.
-kit_target,Elige un cúter del inventario de la tienda.
+kit_choose,Arrastra la muestra o pulsa para ver el acabado.
+kit_target,Elige una pieza sin pintar del inventario principal.
 kit_empty,"Pon un solo cúter sin acabado, sin apilar, en el inventario de la tienda."
 kit_before,Original
-kit_clip,Usar la pinza para conservar la franja naranja
-kit_cost,"4 dosis · 1 turno hoy · desgaste 0,2000 · vista previa gratis"
+kit_clip,Cubrir una franja
+kit_cost,Vista previa gratis · 4 u 8 dosis · un turno hoy
 kit_apply,Aplicar el acabado elegido
 kit_cancel,Cerrar vista previa
 kit_invalid,Sin vista previa. Vuelve a abrir la bandeja.
-kit_unavailable,Necesitas cuatro dosis y un turno libre hoy.
+kit_unavailable,Necesitas {0} dosis de pintura y un turno libre hoy.
 kit_changed,Esta vista previa ha caducado. Abre de nuevo la bandeja para comprobar la pieza.
-kit_receipt,Acabado aplicado: {0} · 4 dosis usadas · quedan {1} · turno consumido
+kit_receipt,{0} · {2} dosis usadas · quedan {1} · turno usado
 jobs_title,Órdenes de trabajo
 jobs_owner,Estibadora · pinta mi cúter
 jobs_buyer,Vendedora · busca un cúter de la tienda
@@ -621,6 +621,7 @@ form_filed_note,Efectivo {0} → {1}
 form_archive_tab,Archivo
 form_current_tab,Encargo actual
 form_no_files,Aún no hay recibos archivados.
+wb_empty,"Sin pintar: cúter, cuchillo de cocina, palanca o tubo."
 wb_shelf,Piezas en el banco
 wb_preview,Vista previa del acabado
 wb_office,Mesa de encargos
@@ -754,7 +755,7 @@ guide_body_3,"«Citas con clientes» → «Expositor y clientela». El artesano 
 guide_title_4,Preparar pintura
 guide_body_4,Con el artesano presente abre «Banco de esmalte Turquesa del puerto» en la bandeja o «Taller de pintura» → «Mezclar esmalte».\n\nCompra pigmento y deja el depósito del bote. Reserva turno y aglutinante. «Tamizar y llenar el bote».\n\n«Pasar … dosis al bote de trabajo» para pintar. El tamiz dosificador admite 4 por turno.
 guide_title_5,Pintar mercancía propia
-guide_body_5,Pon un cúter sin pintar en el inventario principal. En la bandeja abre «Taller de pintura». Elige el cúter y «Vista previa del acabado».\n\nPinta el mango entero o conserva la franja naranja con la pinza. Probar es gratis. Confirmar consume 4 dosis y el turno de hoy.\n\nVéndelo o exponlo para atraer clientes.
+guide_body_5,"Pon una pieza sin pintar y sin apilar en el inventario principal. Abre el taller desde la bandeja. Usa las flechas para elegir la pieza y pulsa «Vista previa del acabado».\n\nPinta todo de turquesa del puerto o tapa una franja. Cada cúter o cuchillo de cocina usa 4 dosis, cada palanca o tubo, 8.\n\nLa vista previa es gratis. Confirmar consume pintura y el turno de hoy. Vende la pieza o exponla."
 guide_title_6,Del bote a la caja
 guide_body_6,"Monta el módulo mezclador de circuito cerrado del contrabandista en la bandeja. Guarda la receta de un bote lleno de pintura propia de calidad. Conserva el bote.\n\nAutoriza la reposición. Reserva dinero, turno y espacio para la visita del artesano.\n\nExpón una muestra. Ofrece otra caja con un mínimo por bote. Cada cliente compra lo que pueda pagar."
 note_read,Pulsa la nota para leer el manual.
@@ -767,7 +768,7 @@ note_case,Expón una muestra. Pon otra caja a la venta desde el inventario princ
 note_line,"Elige calidad, mínimo por bote y cantidad a reponer. La autorización permanente solo afecta a esta caja."
 note_visits,Expón el letrero antes de abrir. Los clientes de pintura necesitan una plaza ordinaria libre. El artesano tiene cita aparte.
 note_empty,Recarga del artesano o del 8848.\nDoble clic en inventario principal.
-note_stock,Pon un cúter sin pintar en el inventario principal. La vista previa es gratis. Confirmar gasta 4 dosis de la tienda y el turno de hoy.
+note_stock,"Sin pintar en el inventario principal: cúter o cuchillo de cocina, 4 dosis. Palanca o tubo, 8. Vista previa gratis. Confirmar usa el turno de hoy."
 paint_phone_card,Tarjeta del proveedor de pintura
 paint_phone_desc,Marca 8848 para pedir Turquesa del puerto. El número se guarda tras llamar. Recoge la lata en el mostrador del fondo y haz doble clic en el inventario principal.
 paint_phone_name,Proveedor de pintura

@@ -90,22 +90,22 @@ rarity_4,Poufne
 rarity_5,Tajne
 skin_harbor_teal,Portowy turkus
 kit_title,Przenośna taca malarska
-kit_full,Cała rękojeść
-kit_stripe,Oryginalny pas na rękojeści
+kit_full,Cała powierzchnia
+kit_stripe,Oryginalny pas
 kit_hint,"Użyj tacy, aby pomalować przedmiot. Ustawienia warsztatu: {0}."
 kit_stock,Puszka startowa · pozostało {0}/8 porcji
-kit_choose,Przeciągnij próbkę na niemalowany nożyk lub wybierz go do podglądu.
-kit_target,Wybierz nożyk z zapasów sklepu.
+kit_choose,"Przeciągnij próbkę lub kliknij, by zobaczyć podgląd."
+kit_target,Wybierz niepomalowany przedmiot z głównego ekwipunku.
 kit_empty,Umieść w zapasach pojedynczy niemalowany nożyk.
 kit_before,Oryginał
-kit_clip,Załóż osłonę · zachowaj pomarańczowy pas
-kit_cost,"4 porcje · dziś 1 zmiana · zużycie 0,2000 · podgląd gratis"
+kit_clip,Osłoń pasek
+kit_cost,Podgląd gratis · 4 lub 8 porcji · jedna zmiana dziś
 kit_apply,Zastosuj wybrany wariant
 kit_cancel,Anuluj podgląd
 kit_invalid,Otwórz tacę ponownie
-kit_unavailable,Potrzebujesz czterech porcji i wolnej zmiany dzisiaj.
+kit_unavailable,Potrzebujesz farby ({0} porcji) i wolnej zmiany na dziś.
 kit_changed,Podgląd wygasł. Otwórz tacę i sprawdź przedmiot.
-kit_receipt,Wykonano: {0} · zużyto 4 porcje · pozostało {1} · zmiana wykorzystana
+kit_receipt,{0} · zużyto {2} · zostało {1} · zmiana zajęta
 jobs_title,Zlecenia klientów
 jobs_owner,Dokerka · pomaluj mój nożyk
 jobs_buyer,Straganiarz · kupię nożyk ze sklepu
@@ -621,6 +621,7 @@ form_filed_note,Kasa sklepu {0} → {1}
 form_archive_tab,Archiwum
 form_current_tab,Bieżące zlecenie
 form_no_files,Brak pokwitowań w archiwum.
+wb_empty,"W głównym ekwipunku: nożyk, nóż kuchenny, łom lub rura bez farby."
 wb_shelf,Towar na stanowisku
 wb_preview,Podgląd malowania
 wb_office,Biuro zleceń
@@ -754,7 +755,7 @@ guide_body_3,"„Rezerwacje klientów” → „Gablota i goście”. Emerytowan
 guide_title_4,Jak mieszać farby
 guide_body_4,"Gdy malarz jest przy ladzie, na tacy wybierz „Stanowisko emalii · portowy turkus” lub „Warsztat malarski” → „Mieszanie emalii”.\n\nKup pigment, wpłać kaucję za słoik. Zostaw zmianę i pieniądze na spoiwo. „Przesiej i napełnij słoik”.\n\nDo malowania „Przelej … porcji do puszki roboczej”. Sito dozujące przerabia 4 dawki na zmianę."
 guide_title_5,Malowanie towaru
-guide_body_5,"Włóż niepomalowany nożyk do głównego ekwipunku. Z tacy otwórz „Warsztat malarski”, wybierz nożyk i „Podgląd malowania”.\n\nPomaluj całą rękojeść lub osłoń pomarańczowy pas. Podgląd jest darmowy. Dopiero potwierdzenie zużyje 4 porcje i dzisiejszą zmianę.\n\nSprzedaj nożyk lub wystaw go, by przyciągnąć klientów."
+guide_body_5,"Włóż niepomalowany towar sklepu do głównego ekwipunku poza stosem. Z tacy otwórz warsztat. Wybierz przedmiot strzałkami i kliknij „Podgląd malowania”.\n\nUżyj portowego turkusu na całej powierzchni lub osłoń pasek. Nożyk i nóż kuchenny wymagają po 4 porcje, łom i rura po 8.\n\nPodgląd jest darmowy. Potwierdzenie zużywa farbę i dzisiejszą zmianę. Sprzedaj towar lub wystaw go w gablocie."
 guide_title_6,Od puszki do skrzynki
 guide_body_6,"Na tacy zamontuj moduł mieszania w obiegu zamkniętym od przemytnika. Zapisz recepturę z pełnego wiaderka własnej dobrej farby. Zachowaj wzór.\n\nZezwól na zakupy. Zostaw pieniądze, czas i miejsce na wizytę malarza.\n\nPokaż wzór w gablocie. Wystaw inną skrzynkę z ceną minimalną za puszkę. Klient kupi tyle, na ile go stać."
 note_read,"Kliknij kartkę, by otworzyć poradnik."
@@ -767,7 +768,7 @@ note_case,Wystaw wzór w gablocie. Sprzedawaj inną skrzynkę z głównego ekwip
 note_line,"Wybierz jakość, cenę minimalną za puszkę i liczbę do uzupełnienia. Stała zgoda dotyczy tylko tej skrzynki."
 note_visits,Wystaw szyld przed otwarciem. Klient malarski potrzebuje zwykłego wolnego miejsca. Malarz ma osobną rezerwację.
 note_empty,U malarza lub pod 8848.\nKliknij 2× w głównym ekwipunku.
-note_stock,Włóż niepomalowany nożyk do głównego ekwipunku. Podgląd jest darmowy. Potwierdzenie zużyje 4 porcje ze sklepu i dzisiejszą zmianę.
+note_stock,"Niepomalowane w głównym ekwipunku: nożyk lub nóż kuchenny po 4 porcje, łom lub rura po 8. Podgląd gratis. Potwierdzenie zajmuje dzisiejszą zmianę."
 paint_phone_card,Wizytówka dostawcy farby
 paint_phone_desc,Zadzwoń pod 8848 po portowy turkus. Numer zapisze się po pierwszym połączeniu. Odbierz puszkę z tylnej lady i kliknij ją dwa razy w głównym ekwipunku.
 paint_phone_name,Dostawca farby

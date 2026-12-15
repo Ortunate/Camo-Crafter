@@ -89,7 +89,7 @@ namespace CsSkin.Core
             cash+=delta;
             return true;
         }
-        public static int Maximum(string sprite)=>sprite=="crowbar"?4:
+        public static int Maximum(string sprite)=>sprite=="crowbar" || sprite=="pipe"?4:
             sprite==BoxCutterTreatment.SpriteName || sprite==StationPair.Mate || sprite==MeshPalette.Sprite?2:0;
         public bool Strip(Dictionary<string,string> data,ref int cash,int day,int id,string sprite,string tag,bool discard,Action<string> setTag,out int recovered)
         {

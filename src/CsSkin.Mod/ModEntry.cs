@@ -81,14 +81,13 @@ namespace CsSkin.Mod
             if (state!=null && state.Tint!=MeshTint.Standard && item.spritePath==MeshPalette.Sprite && item.spriteAtlasPath==MeshPalette.Atlas)
                 builder.AddLine(MarketPanel.L(state.Tint==MeshTint.Dark ? "palette_dark" : "palette_light"));
             builder.AddLine(skin==null?ModHelper.GetLocalized(Id,"no_wear"):ModHelper.GetLocalized(Id,"wear",WearCalculator.Format(state!.WearUnits),ModHelper.GetLocalized(Id,"tier_"+WearCalculator.Tier(state.WearUnits))));
-            if (item.spritePath == BoxCutterTreatment.SpriteName && item.spriteAtlasPath == BoxCutterTreatment.Atlas)
+            if (FreeCoating.Supports(item.spriteAtlasPath,item.spritePath))
             {
                 if (state?.SkinId == BoxCutterTreatment.Finish)
                     builder.AddLine(MarketPanel.L(state.RegisterBars ? "jig_pattern" : state.KeepStripe ? "kit_stripe" : "kit_full"));
                 else if (skin==null) builder.AddLine(MarketPanel.L("kit_hint", WorkshopShortcut.Status));
             }
-            else if(item.spritePath==StationPair.Mate && item.spriteAtlasPath==BoxCutterTreatment.Atlas && state?.RegisterBars==true)
-                builder.AddLine(MarketPanel.L("jig_pattern"));
+
         }
     }
     [HarmonyPatch(typeof(SaveManager),"DecodeNodesInternal")]

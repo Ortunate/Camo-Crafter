@@ -40,7 +40,8 @@ namespace CsSkin.Core
                 bool lip=Swatch(p,95,104,104);
                 if (!lip && !Swatch(p,68,70,76)) continue;
                 int position=x+(y-3)/2;
-                bool ivory=(position>=9 && position<14) || (position>=26 && position<29);
+                if (state.KeepStripe && position>=10 && position<17) continue;
+                bool ivory=state.RegisterBars && ((position>=9 && position<14) || (position>=26 && position<29));
                 float grain=Grain(state.Seed,x/2,y/2);
                 bool worn=.64f*grain+.36f*Grain(state.Seed^83u,x,y)<state.WearUnits/10000f*(lip?.94f:.67f);
                 // The kitchen knife's grey grip shows its original material through the paint.
@@ -51,6 +52,33 @@ namespace CsSkin.Core
             }
             return result;
         }
+        internal static CosmeticPixel[] RenderPipe(CosmeticPixel[] source, ItemSkinState state)
+        {
+            var result = (CosmeticPixel[])source.Clone();
+            for (int i = 0; i < source.Length; i++)
+            {
+                // Straight shaft only. Leave the end rim, coupling and elbow bare.
+                int x = i % 80, y = 31 - i / 80;
+                var p = source[i];
+                if (x < 6 || x > 56 || y < 4 || y > 11 || p.A < .5f) continue;
+                int position = x + y / 2;
+                if (state.KeepStripe && position >= 20 && position < 31) continue;
+                int tone = Swatch(p,138,191,187) ? 4 : Swatch(p,136,148,138) ? 3 :
+                    Swatch(p,95,104,104) ? 2 : Swatch(p,68,70,76) ? 1 : Swatch(p,57,46,60) ? 0 : -1;
+                if (tone < 0) continue;
+                float grain = Grain(state.Seed, x / 2, y / 2);
+                float chip = .64f * grain + .36f * Grain(state.Seed ^ 83u, x, y);
+                if (chip < state.WearUnits / 10000f * (tone == 4 ? .94f : .67f)) continue;
+                float k = (grain > .62f ? 1.045f : 1f) / 255f;
+                var color = PipeTones[tone];
+                result[i] = new CosmeticPixel(k * color.r, k * color.g, k * color.b, p.A);
+            }
+            return result;
+        }
+
+        private static readonly (int r, int g, int b)[] PipeTones =
+            { (30, 55, 64), (31, 92, 96), (46, 150, 144), (85, 181, 165), (151, 223, 202) };
+
         internal static CosmeticPixel[] Render(CosmeticPixel[] source, int width, int height,
             string? atlas, string? name, ItemSkinState state)
         {

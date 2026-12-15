@@ -18,9 +18,14 @@ namespace CsSkin.Core
         private readonly string original;
         private readonly int openedDay;
         private bool closed;
+        public int Dose { get; }
 
-        public HandKitOrder(IHandKitCounter counter)
+        public HandKitOrder(IHandKitCounter counter) : this(counter, BoxCutterTreatment.SpriteName) {}
+
+        public HandKitOrder(IHandKitCounter counter, string sprite)
         {
+            Dose = FreeCoating.Dose(sprite);
+            if (Dose <= 0) throw new ArgumentException("Unsupported workpiece.", nameof(sprite));
             this.counter = counter;
             original = counter.ItemState;
             openedDay = counter.Day;
@@ -35,7 +40,7 @@ namespace CsSkin.Core
                 return HandKitResult.Changed;
 
             string previousStock = counter.Stock;
-            if (!HandKitStock.Read(previousStock, out var stock) || !stock.TryBook(openedDay, out string booked))
+            if (!HandKitStock.Read(previousStock, out var stock) || !stock.TryReserve(openedDay, 1, Dose, out string booked))
                 return HandKitResult.Unavailable;
 
             string encoded = Preview(clip).Encode();

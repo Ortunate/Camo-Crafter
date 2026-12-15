@@ -9,7 +9,7 @@ namespace CsSkin.Core
     }
     public static class PatternRenderer
     {
-        public const int Version=25;
+        public const int Version=26;
         // Explicit contexts are used for new surface categories. Unknown future
         // categories (including armor) fail closed instead of using generic paint.
         public static CosmeticPixel[] Render(CosmeticPixel[] source,int width,int height,ItemSkinState state,CoatingSurfaceContext context)
@@ -42,8 +42,10 @@ namespace CsSkin.Core
             if(width<=0 || height<=0 || (long)width*height!=source.Length) throw new ArgumentException("Invalid image dimensions.");
             if(state.SkinId==BoxCutterTreatment.Finish)
             {
-                if (state.RegisterBars && atlas==BoxCutterTreatment.Atlas && spriteName==StationPair.Mate && width==80 && height==16)
+                if (state.OldPatch==null && atlas==BoxCutterTreatment.Atlas && spriteName==StationPair.Mate && width==80 && height==16)
                     return BoxCutterTreatment.RenderMate(source,state);
+                if (!state.RegisterBars && state.OldPatch==null && atlas==BoxCutterTreatment.Atlas && spriteName=="pipe" && width==80 && height==32)
+                    return BoxCutterTreatment.RenderPipe(source,state);
                 if (!state.RegisterBars && atlas==BoxCutterTreatment.Atlas && spriteName=="crowbar" &&
                     width==CrowbarSurface.Width && height==CrowbarSurface.Height)
                     return CrowbarSurface.HarborTeal(source,state);

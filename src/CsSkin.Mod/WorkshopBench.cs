@@ -23,7 +23,7 @@ namespace CsSkin.Mod
 
         private static void OpenWorkbench()
         {
-            var list=WorkshopInventory.Main?.childItems.Where(Eligible).ToArray()??Array.Empty<GameItem>();
+            var list=WorkshopInventory.Main?.childItems.Where(FreeEligible).ToArray()??Array.Empty<GameItem>();
             int index=Array.FindIndex(list,i=>i.uniqueId==benchSelection);
             if(index<0)index=0;
             var piece=list.Length==0?null:list[index];
@@ -33,7 +33,7 @@ namespace CsSkin.Mod
             b.AddLabel(valid?L("kit_stock",stock.Marks):L("kit_invalid"),"stock");
             void preview()
             {
-                if(piece!=null && Eligible(piece)){Select(piece);return;}
+                if(piece!=null && FreeEligible(piece)){Select(piece);return;}
                 OpenWorkbench();
             }
             b.AddButton(L("skin_harbor_teal"),preview,"swatch");
@@ -41,7 +41,7 @@ namespace CsSkin.Mod
             Register(b.Last,EventTriggerType.Drag,()=>{});
             Register(b.Last,EventTriggerType.EndDrag,()=>dragging=false);
             b.AddLabel(L("wb_shelf"),"shelf").AddLabel((piece==null?0:index+1)+" / "+list.Length,"position");
-            if(piece==null)b.AddLabel(L("kit_empty"),"empty");
+            if(piece==null)b.AddLabel(L("wb_empty"),"empty");
             else
             {
                 var sprite=RenderHandler.LoadFromAtlas(piece.spriteAtlasPath,piece.spritePath);
