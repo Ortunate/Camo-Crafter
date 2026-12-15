@@ -1,0 +1,783 @@
+finish,Finish: {0}
+none,None
+no_wear,Wear: Not applicable
+wear,Wear: {0} ({1})
+tier_0,Factory New
+tier_1,Minimal Wear
+tier_2,Field-Tested
+tier_3,Well-Worn
+tier_4,Battle-Scarred
+skin_rust,Rust Coat
+skin_fade,Fade
+skin_sapphire,Doppler — Sapphire
+skin_mesh,Safari Mesh
+skin_elite,Elite Build
+skin_redline,Redline
+skin_sand,Sand Dune
+skin_navy,Anodized Navy
+skin_nitro,Nitro
+cfg_chance,Skin probability (%)
+cfg_new_only,Applies to newly generated items. Existing finishes stay the same.
+cfg_logging,Enable allocation diagnostics
+cfg_logging_help,Log allocation outcomes and suppression reasons (up to 200 entries per game session).
+cfg_details,Show cosmetic state in tooltips
+cfg_details_help,Distinguish UNASSIGNED from ROLLED_NONE and invalid saved states. Does not alter items.
+cfg_fixed,Use fixed wear for new skins
+cfg_wear,Fixed wear (0-10000; 1234 means 0.1234)
+market_title,Finish market
+market_scope,"Changes apply to finish valuation, not the full item price. Active trade quotes retain their original market context."
+market_unavailable,Market data unavailable. Check the mod log.
+market_summary,Target: {0}\nFinish valuation: {1}\nDays remaining: {2}
+market_broad_supply,This market changes coating prices. Customer deliveries continue as usual.
+market_focused_supply,Customers are bringing in more of this finish.
+heat_pool_rise,Dealers bid up {0}
+heat_pool_fall,Dealers mark down {0}
+heat_finish_rise,Collectors seek {0}
+heat_finish_fall,A glut of {0} hits the station
+heat_calendar,{0} {1}
+heat_terms,Finish premiums for {0} change by {1} from day {2} through day {3}.
+heat_supply,Customers are bringing in more of this finish.
+workshop_title,Coating workshop
+pool_0,Melee finishes
+pool_1,Firearm finishes
+pool_2,Other weapon finishes
+close,Close
+cfg_base_share,Unskinned value share (%)
+cfg_next_trade,Applies to the next trade. Higher values reduce cosmetic price effects.
+cfg_market_key,Workshop settings shortcut
+cfg_market_key_help,Workshop settings shortcut: {0}. Use Options → Key bindings to change the key or turn it off.
+cfg_market_key_enabled,Enable workshop settings shortcut
+cfg_market_key_toggle_help,Turn off and apply to keep the key assigned without opening workshop settings. Turn on and apply to use it again.
+cfg_market_key_off,Off
+key_upgrade,Your previous settings key was {0}. Current shortcut: {1}.
+key_use,Use {0}
+key_restore,Restore {0}
+cfg_skin,Force finish for new skins
+cfg_skin_help,Development only. Uses the selected finish only in its matching pool; random keeps normal selection.
+cfg_fixed_seed,Use fixed pattern seed
+cfg_seed,Pattern seed
+dialog_seller_0,The {0} finish should be worth a closer look.
+dialog_seller_1,You’re buying the weapon and the paint job.
+dialog_seller_2,I kept this one for its finish.
+dialog_seller_3,Check the wear before you make an offer.
+dialog_buyer_0,Do you have anything with a {0} finish?
+dialog_buyer_1,That skin caught my eye.
+dialog_buyer_2,Let me inspect the finish first.
+dialog_buyer_3,This one’s going into my collection.
+dialog_new,Factory New? Now we’re talking.
+dialog_scarred,The paint has seen better days.
+dialog_hot,Everyone seems to want {0} lately.
+dialog_cold,There’s a lot of {0} on the market lately.
+cfg_dialogue,Cosmetic dialogue probability (%)
+cfg_dialogue_help,At most once per ordinary weapon trader visit. Never interrupts active dialogue.
+cfg_cache,Sprite cache soft budget (MiB)
+cfg_cache_help,Generated texture pixel budget (maximum 128 MiB). Evicts unused sprites first; uses original sprites if full. Temporary allocations are separate.
+cfg_cycle_days,Heat cycle length (days)
+cfg_broad,Pool-wide event probability (%)
+cfg_positive,Positive event probability (%)
+cfg_next_cycle,Takes effect at the next cycle boundary. The current event is unchanged.
+cfg_weight,{0}: relative weight
+cfg_weights_help,Weights must be nonnegative with a positive total per pool or wear distribution. New items only.
+cfg_multiplier,{0}: multiplier (%)
+cfg_discount,{0}: upper wear discount (%)
+cfg_discounts_help,Discounts must increase or stay equal across tiers. Factory New stays at zero. Applies to the next trade.
+cfg_invalid,Invalid balance settings: keeping the last valid configuration. Check that each weight total is positive and wear discounts are monotonic.
+rarity_0,Consumer Grade
+rarity_1,Industrial Grade
+rarity_2,Mil-Spec Grade
+rarity_3,Restricted
+rarity_4,Classified
+rarity_5,Covert
+skin_harbor_teal,Harbor Teal
+kit_title,Portable coating tray
+kit_full,Full handle
+kit_stripe,Original handle stripe
+kit_hint,Use your coating tray to work on an item. Workshop settings: {0}.
+kit_stock,Starter tin · {0}/8 marks remaining
+kit_choose,Drag the swatch onto a bare cutter or select a cutter to preview.
+kit_target,Choose one box cutter from shop storage.
+kit_empty,Place one bare unstacked box cutter in the shop inventory.
+kit_before,Original
+kit_clip,Use masking clip · keep the orange stripe
+kit_cost,4 marks · 1 session today · wear 0.2000 · free preview
+kit_apply,Apply selected treatment
+kit_cancel,Cancel preview
+kit_invalid,Reopen the tray to retry.
+kit_unavailable,Four marks and a free session today are required.
+kit_changed,This preview has expired. Reopen the coating tray to check the workpiece.
+kit_receipt,Applied: {0} · 4 marks spent · {1} left · session used
+jobs_title,Customer tickets
+jobs_owner,Dock worker · coat my box cutter
+jobs_buyer,Stallholder · buy a shop cutter
+jobs_intro,A supplied order is available each open day with a free bench. Choose a customer to see their terms.
+jobs_service_offer,I brought my cutter and six marks of Harbor Teal. Borrow my hand kit. I pay {0} for teal and {1} extra for a stripe of the old orange. Take supplies out of my fee.
+jobs_stock_offer,I will buy this cutter in Harbor Teal for {0} total. I can add {1} for Minimal Wear. Use your own paint and cover supplies when you start.
+jobs_options,One pass uses four marks and 4 credits for collection on day {0}. Two use six marks and 8 credits for day {1}. Each pass books one day.
+jobs_accept,Accept this ticket
+jobs_signed,Signed for day {0}. Drag the ticket onto the cutter or select it to preview.
+jobs_swatch,Harbor Teal ticket
+jobs_cutter,Box cutter · preview treatment
+jobs_withdraw,Return unstarted ticket
+jobs_abandon,Withdraw · forfeit payment and any shop inputs spent
+jobs_wait,Collection at opening on day {0}. Mixed {1} marks. Supplies for this order: {2}.
+jobs_returned,Ticket closed without payment. The owner keeps their cutter. Unsold shop stock stays yours.
+jobs_recover,Reopen the tickets to check the order and its inputs.
+jobs_no_stock,For a stock sale: place an owned bare cutter in storage. The buyer takes one unrestricted single cutter.
+jobs_next,New offers appear at a later opening.
+jobs_closed,Open the shutters for customer bookings.
+jobs_quote,Firm payment {0} + tip {1} − supplies {2} = {3} net cash
+jobs_inputs_service,Customer paint: {0} marks · {1} session(s) · wear {2} · pickup day {3}. No cash upfront.
+jobs_inputs_stock,Shop paint: {0} marks · {1} session(s) · wear {2} · pickup day {3}. Keep this cutter in shop storage until collection.
+jobs_unclip,Coat the full handle
+jobs_second,Add a second pass tomorrow
+jobs_single,Use one pass today
+jobs_confirm,Confirm work and booked pickup
+jobs_paid,Receipt · agreed {0} + tip {1} − supplies {2} − fee {3} = {4} net cash
+jobs_service_return,Customer collected their cutter. Used {0} supplied marks and {1} session(s). Paid on day {2}.
+jobs_stock_sold,Buyer collected the shop cutter. Used {0} shop marks and {1} session(s). Paid on day {2}.
+jobs_unavailable,Check open hours / free sessions / available supplies
+jobs_balances,Shop cash at start: {0} · after pickup: {1}
+jobs_stock_today,Bare cutter {0} · pay {1} now · collect {2} today
+jobs_stock_tomorrow,Bare cutter {0} · pay {1} now · collect {2} tomorrow. Extra pass: {3} cash for 2 more marks and tomorrow's session.
+jobs_need_advance,Stock work needs at least 4 cash upfront. The dock worker supplies her own cutter and paint.
+jobs_pickup_missing,Pickup pending. Return the signed cutter to shop storage and clear any active quote before closing.
+jobs_pickup_loading,Pickup pending while shop storage loads.
+jobs_retry,Retry pickup
+jobs_legacy_unverified,Payment cannot be verified. Archive this order to keep your current balance and take a new booking next cycle.
+jobs_archive,Archive unresolved ticket
+jobs_archived,Earlier ticket archived. Existing cash and stock retained.
+sample_book,Sample book
+sample_reference,Paid sample · day {0}
+sample_empty,Your first completed order adds its sample here.
+sample_page,Sample {0} of {1} · order signed on day {2}
+sample_recipe,{0} · wear {1} · seed {2}
+sample_older,Previous sample
+sample_newer,Next sample
+return_worker,Dock worker returns · match my crowbar
+return_signed,Day {0} ticket. Drop it on my crowbar or select the crowbar to preview.
+return_crowbar,Crowbar · compare with my cutter
+return_band,Original paint band
+return_full,Coat the whole shaft
+return_clip,Fit the clip · keep the red band
+return_terms,Here's my crowbar and twelve marks of Harbor Teal. Remember my cutter from day {0}? Its sample shows: {1}. I'll pay {2} for teal and {3} extra for the same treatment. Take supplies out of my fee.
+return_options,One pass uses eight marks and 4 credits for pickup on day {0}. Two use twelve marks and 8 credits for day {1}. Each pass books one day.
+return_collected,The worker collected her crowbar · {0} supplied marks · {1} session(s) · paid on day {2}.
+return_withdrawn,The worker keeps her crowbar. This ticket closed unpaid.
+restore_owner,Stallholder · save my old paint
+restore_piece,My worn Fade crowbar
+restore_terms,The dock worker sent me. Here's my old Fade crowbar and twelve marks of Harbor Teal. I'll pay {0} for a teal shaft and {1} extra if you save the worn patch near the hook. A uniform coat is fine for the base fee. Deduct supplies at pickup.
+restore_before,As received · worn Fade
+restore_patch,Clip over the old Fade patch
+restore_uniform,Repaint the whole shaft
+restore_collected,The stallholder collected her crowbar · {0} supplied marks used · {1} session(s) · paid on day {2}.
+restore_withdrawn,The stallholder takes her crowbar back. No payment due.
+palette_title,Retired artisan · palette insert
+palette_intro,Try my insert with these two tins. Pick a ratio and check the receiver before mixing. These remnants are yours once per shop run.
+palette_bid,The customer accepts either blend and prefers dark Mesh. Mixing takes one bench day. Check the order book for the buyer’s funded price on the application day.
+daily_walkin,Walk-in customer · coat my utility knife
+daily_supplied_owner,The customer brings the item and paint. Supplies come out of the payment.
+daily_palette_owner,The customer brings the receiver. Use paint from your blend tin.
+daily_shop_owner,Sell your own cutter and use shop paint. Pay for supplies at the start.
+daily_offer,One pass pays {1}. Match ‘{0}’ for {2}. Order limit {3}.
+daily_today,One bench day. Collection on day {0}.
+daily_extended,The buyer also commissions a second pass. Use both bench days for collection on day {0}. Maximum payment {1}.
+daily_service_cash,Order limit {0} · pays {1} · supplies withheld {2} · cash received {3}.
+daily_stock_cash,Order limit {0} · pays {1} · advance {2} today · cash at pickup {3}.
+daily_margin,Stock value {0} + replacement paint {1} + supplies {2}. Operating profit {3}.
+pair_daily_terms,Order limit {0} · base pair {1} + pattern premium {2} = {3} on day {4}. Different wear grades add 18. An exact repeat of a signed contrast sample adds another 18. Procurement has its own budget.
+pair_daily_margin,As-is stock {0} + replacement paint {1} + supplies {2}. Earn {3} before jig costs or {4} with one rental.
+palette_lots,On hand · Safari Mesh {0} marks at 0.1000 impurity · Elite Build {1} at 0.3800
+palette_dark,Dark Mesh · 4 + 4
+palette_light,Light Mesh · 6 + 2
+palette_recipe,{0} · {1} Mesh + {2} Elite → 6 marks · impurity {3} · first-pass wear {4}
+palette_piece,Glock receiver
+palette_mix,Mix six marks · use day {0} · no cash fee
+palette_busy,Wait for a free bench during an opening. Finish or withdraw the current booking before mixing.
+palette_jar,Output tin · {0} · {1} marks left
+palette_owner,Retired artisan · coat my receiver
+palette_terms,I supply the receiver. Use your {0} batch. My fee is {1} plus {2} for this colour. Deduct supplies at pickup. The rest of the batch stays in your tin.
+palette_signed,Day {0} booking. Drop the blend on my receiver or select the receiver to preview.
+palette_inputs,From the blend tin · {0} marks · {1} session(s) · wear {2} · pickup day {3}. No cash upfront.
+palette_collected,The artisan collected the receiver · {0} blend marks · {1} session(s) · paid on day {2}.
+palette_withdrawn,The artisan keeps the receiver. This ticket closed unpaid.
+jig_title,Retired artisan · registration jig
+jig_pick,Choose a bare box cutter from shop stock to preview the first piece of a matching set.
+jig_pattern,Station bars · wide and narrow
+jig_proof,Day {0} · 4 Harbor Teal marks + {1} credits for stencil ink and supplies · one bench session. The cutter stays in your shop.
+jig_terms,Rent through day {0} or buy for this run. Taking the tool pays the fee immediately. Printing is a separate choice.
+jig_rent,Rent · {0} credits
+jig_buy,Buy · {0} credits
+jig_owned,Your shop owns this jig.
+jig_until,Rental paid through day {0}.
+jig_balance,Shop cash {0} · Harbor Teal {1} marks
+jig_apply,Print the bars on this cutter
+jig_done,Printed on day {0} · shop cash {1} · Harbor Teal remaining {2} marks
+pair_title,Station collector · reserve a pair
+pair_pick_cutter,Select the shop's box cutter. A bare cutter needs one session. A finished Station bars cutter counts as it is.
+pair_pick_knife,Select the matching kitchen knife. Its three handle rivets and blade stay bare.
+pair_empty,No eligible shop stock for this half. Check the store grid and any open quote.
+pair_cutter,Cutter #{0} · wear {1}
+pair_knife,Kitchen knife #{0} · wear {1}
+pair_terms,One wallet of {0} · pair price {1} + {2} wear contrast bonus = {3} on day {4}. This visitor has a separate wallet from the procurement desk.
+pair_inputs,Bench days needed: {0}. Teal marks: {1}. Pay {2} for supplies now. Bare item estimates: {3} and {4}.
+pair_keep,Your shop owns #{0} and #{1} until pickup. The collector takes both for one payment. A missed pickup costs the sale and the spent materials.
+pair_polish,Use an even finish on the kitchen knife
+pair_rub,Rub back the kitchen knife for contrasting wear
+pair_short_lease,The jig rental ends before the second session. Choose a finished piece or book a later cycle.
+pair_short,Check the available sessions and jig term as well as shop cash and teal.
+pair_confirm,Reserve the pair and start the queued work
+pair_paid,Collector paid {0} once · unused order allowance {1} · cutter #{2} and knife #{3} collected.
+pair_returned,Order closed unpaid. No pair was collected. Pieces #{0} and #{1} are released from this order.
+pair_pending,Reserved for day {0} · {1} due for both. Keep #{2} and #{3} available. Withdrawal gives up this cycle's booking.
+pair_book,Station display · matched pairs
+wilde_name,Camo Crafter
+wilde_terms,"Collect the order folder, showcase sign, portable tray and paint supplier card at the back counter. Open the tray to check your supply. A new tray holds 8 marks of Harbor Teal."
+wilde_open,Visit Wilde · Camo Crafter licence
+licence_subtitle,Professional workshop licence
+licence_gate,Trade coated goods at the counter. Buy a Camo Crafter licence from Wilde to take new orders or use workshop tools and paint suppliers.
+licence_sign,Coating workshop sign
+licence_sign_desc,Entry-rank lightbox. Put it in your showcase to display your trade credential.
+licence_kit,Portable coating tray
+licence_kit_desc,Open the tray to see your remaining Harbor Teal. A new shop starts with 8 marks. Click ? in the window to read the guide.
+licence_claim_sign,Collect workshop sign
+licence_claim_kit,Collect hand kit
+sign_delivered,Your coating workshop sign is in shop storage.
+kit_delivered,Your coating hand kit is in shop storage.
+licence_owned,This equipment is already in shop storage or the showcase.
+licence_full,Workshop equipment is waiting at station stationery. Clear space for the 4 × 2 sign or 4 × 3 kit and collect it there.
+licence_records,Open existing shop records
+licence_news,Ask Wilde about a workshop licence.
+window_title,Shop window
+window_queue,Current queue: {0} of {1} visitors match this piece. Only arrivals during today's display count.
+window_repeat_terms,I saw your day {0} sample · {1}. I brought my crowbar and twelve marks of teal. My fee is {2} plus {3} for matching the sample.
+pair_broker,Alternative booking · sell #{0} to the broker today for {1}
+window_choice,Hang a paid sample before opening to invite next cycle's orders. A broker sale or stock display needs both an empty window and a free booking.
+window_pin_terms,The sample takes the window for this cycle. Broker sales and stock displays must wait. You can still use a free job slot for a service ticket or an offered collector booking.
+window_undo,Take down this sample before opening
+window_referral,A customer has come for the design in your window.
+window_piece,Window stock #{0}
+window_terms,Ordinary estimate {0}. Broker floor {1}. A qualifying display pickup before day {3} pays {2}.
+window_broker,A matching visitor must arrive and the piece must leave the shop on the display day to earn the premium. Next-day pickup pays the floor. Withdrawal after opening uses up the booking.
+window_reserve_floor,Reserve {0} · paid on pickup when the shop opens
+window_now,Sell to broker now · {0}
+window_wait,Reserve this piece for display
+window_withdraw,Withdraw this piece
+window_empty,No eligible coated piece and free booking for this opening.
+window_free,Next display booking opens on day {0}.
+window_pin,Hang this sample · invite orders from day {0}
+window_pinned,The sample holds the window this cycle. You can trade your stock normally and take an order if the job slot is free. Referred orders start on day {0}.
+window_receipt,Piece #{0} · {1} · amount {2} · broker funds remaining {3}
+window_step_0,on display
+window_step_1,floor price agreed
+window_step_2,premium pending same-day pickup
+window_step_3,collected and paid
+window_step_4,released unpaid
+pair_asis,Ordinary as-is estimates today: cutter {0} and mate {1}. Remaining sessions {2}.
+dealer_title,Paint counter and stripping tray
+dealer_absent,No paint trader at the counter. The stripping tray and reclaim jars are available here.
+dealer_supplier,Retired crafter here · Harbor Teal {0} marks · tested mix in stock {1} marks · received today {2}. Pay for the sealed teal lot at the shop counter.
+dealer_customer,Paint merchant here · wallet {0} · takes up to {1} more decanted marks this period · purchased {2} marks this visit.
+dealer_terms,Through day {0}: graded stock {1} marks · paint buyer still takes {2} marks at 2 each.
+dealer_balance,Cash {0} · Harbor Teal {1}/8 · trial mix {2}/6
+dealer_jar,Reclaim jar {0}/4 · {1} · impurity {2}
+dealer_Buy,View the four-mark Harbor Teal lot at the shop counter
+dealer_Sell,Sell 4 Harbor Teal · receive 8
+dealer_BuyBlend,Buy 4 marks of your tested mix · pay 12
+dealer_BorrowJar,Take a four-mark reclaim jar · deposit 2
+dealer_ReturnJar,Return empty jar · recover 2
+dealer_SellReclaim,Sell reclaim · 2 per accepted mark
+dealer_Refine,Exchange 2 reclaimed teal for 1 graded teal
+dealer_done,Trade posted. Balances below.
+dealer_unavailable,No trade. Check cash and jar room or wait for the next offer or free booking.
+tray_title,Stripping tray · choose shop stock
+tray_empty,"No loose coated cutter, crowbar, kitchen knife or trial receiver is available."
+tray_before,Current coat
+tray_bare,After stripping
+tray_terms,Day {0} · 1 bench session · pay 4. Recovery 75% for {1} marks or zero. Jar room {2}.
+tray_quote,Giving up the current coat also gives up its ordinary as-is estimate of {0}.
+tray_full,Recovery needs an issued jar with space for the full yield of this same paint.
+tray_disposal,Disposal selected. Up to {0} recoverable marks will be lost.
+tray_keep,Switch to recovering paint
+tray_discard,Discard all recovered paint instead
+tray_strip,Confirm stripping
+tray_done,Piece #{0} returned bare. Reclaimed {1} marks. Cash {2}.
+series_title,Station purchasing desk
+series_candidate,{0} #{1} · estimate {2}\nWear {3} · {4}
+series_knife,Kitchen knife
+series_cutter,Box cutter
+series_no_replacement,No other eligible piece is on this shelf.
+series_custody,The shop keeps {0} until the buyer collects them together.
+series_capacity,This desk has {0} of {1} stock places left. Each delivery renews {2} days after booking. At mature rates the first four places pay full print fees and the last four pay 36 per new print. The visiting collector and depot have separate wallets.
+depot_title,Depot contract · supplied lot
+depot_cutters,Two depot cutters · paid sample
+depot_knife,One depot kitchen knife · paid sample
+depot_terms,Copy the day {0} sample. The depot owns three blanks and provides 12 marks. One rack shift daily from {1} through {2}. The buyer reserves {3} and pays once at bedtime on the last day.
+depot_shift,Guaranteed processing fee {0} plus {2} per dedicated day. Using turbo boost that day forfeits its {2} bonus. Other production continues. Maximum before fees: {1}.
+depot_power,Signing uses 45 stored charge on booster #{0}. It can recharge during the three-day booking and can boost other work again after pickup. Your other boosters remain available.
+depot_charge,Charge one owned Hypertech booster to 45. Leave it on the shop floor or installed in a shop-floor machine.
+depot_busy,Book on the opening day of a three-day cycle with a free appointment and free rack.
+depot_no_contrast,This brief needs a paid pair sample with different wear tiers.
+depot_contrast,Choose the contrasting-wear brief
+depot_standard,Use the regular brief
+depot_confirm,Load all three and sign
+depot_receipt,Completed {0}/3 · client paint remaining {1}/12 · shop received {2} · depot wallet {3}
+series_demand,The buyers can next fund this quantity on day {0}. Other customers can still book.
+series_stale,The selected lot changed. Restore automatic selection to quote again.
+dealer_luxury,Sapphire reclaim · luxury grade
+series_collector,Collector's weathered pair
+series_sample,Paid Station bars sample · day {0}. Use loose shop stock valued up to {1} each.
+series_sample_wear,Cutter wear {0} · kitchen knife {1}. Existing bars may vary by 0.0200.
+series_piece,#{0} · ordinary estimate {1} · wear {2} · {3}
+series_print,print one pass
+series_ready_fee,Offer above each piece's estimate · {0} for an existing print or {1} for a new print.
+series_use,use existing coat
+series_skip,Choose a replacement for #{0}
+series_terms,Buyer budget {0}. The whole lot pays {1} once on day {2}. New bench sessions {3}.
+series_cost,Feed: {0} marks from rack stock + {1} from tin + {2} delivered at 3 each. Fittings {3} and supplies {4}. Pay {5} now.
+series_hold,Confirmation reserves these IDs and saves the shelf and feed rules. At pickup the buyer takes the whole lot. Cancellation keeps printed goods in shop stock and returns unused paid supplies and paint to the shop.
+series_busy,This booking needs an open shop and a free appointment this cycle.
+series_stock,"Short by {0} eligible pieces. Change quantity or price ceiling, or source more stock."
+series_schedule,The remaining bench days this cycle cannot cover this lot.
+series_paint,Short by {0} teal marks. Allow a metered delivery or fill the tin.
+series_cash,The displayed advance needs {0} more cash.
+series_bid,Alternative for #{0} · the broker can reserve {1} for pickup this opening using this booking.
+series_qty,Lot size {0} · change
+series_limit,Shelf value ceiling {0} · change
+series_feed,Paint source · {0}
+series_feed_0,"rack, tin and paid top-up"
+series_feed_1,rack and tin only
+series_feed_2,rack and paid delivery · protect the tin
+series_card,Choose another paid spread
+series_lease,"Use loan or rent · first contract free, later 9"
+series_buy,Buy combined fittings for 45 · five paid rentals
+series_reset,Restore least-value stock selection
+series_confirm,Sign and queue this lot
+series_summary,Shop IDs {0}. Printed {1} of {2}. Collection day {3}.
+series_state_0,Signed total {0}. Buyer still holds {1}. Keep stock available for automatic work and collection.
+series_state_1,Collected and paid {0} once. Buyer retains {1}.
+series_state_2,Closed with no payment against the {0} offer. Buyer keeps {1}. Goods remain in the shop.
+book_name,Workshop order folder
+book_desc,Use to open your shop's commissions and receipts. The station stationery counter replaces a lost copy free of charge. Click ? in the window to read the guide.
+book_counter,Station stationery counter
+book_claim,Collect a free order book
+book_collect_hint,Collect first gifts from the shop back counter. Station stationery replaces missing equipment after delivery.
+book_owned,Your shop already has an order book. Check your inventory and containers.
+book_delivered,Your workshop order book is in your inventory. Use the teal spiral book to read your orders.
+book_full,The order book is waiting here. Clear a 2 × 3 space and collect it again.
+book_wait,Finish moving items and return when your shop inventory is ready.
+book_newspaper_hint,Open the newspaper for current coating prices.
+book_wait_notice,Your free workshop order book is waiting. Clear a 2 × 3 space and collect it from the station stationery counter after hours.
+visits_title,Showcase and visitors
+visits_display,Coated goods {0} · loose paint {1}. Workshop sign {2}. Daily chance of a trade enquiry with an ordinary seat free: {3}%.
+visits_shown,on display
+visits_stored,put away
+visits_next_open,The retired crafter is due at the next opening. This supply visit has its own appointment.
+visits_next,The retired crafter is due on day {0}. This supply visit has its own appointment.
+visits_wallet,Visit budget {0} · Remaining {1}
+visits_artisan,Retired camo crafter
+visits_artisan_talk,I brought four marks of Harbor Teal. Take a look at the counter. I come back every three days.
+visits_merchant,Paint merchant
+visits_merchant_talk,I buy sealed Harbor Teal here. Open your paint counter if you want to sell from your tin or reclaim jar.
+visits_collector,Coating collector
+visits_collector_talk,I'd like to see your coated pieces. What have you got for sale?
+visits_refill,Harbor Teal refill
+visits_refill_desc,Display or sell sealed. No deposit. Leave at least 4 marks free in the tray’s tin. Double-click in the main shop inventory to pour all 4 marks at once.
+visits_today,The retired crafter is on today’s supply list.
+crew_title,Maintenance crew orders
+crew_name,Maintenance crew buyer
+crew_talk,I'm here for the tool order. Open the workshop book to review the pieces or offer substitutes.
+crew_collector_talk,I buy coated stock. The maintenance crew also needs hand tools. Open your order book to see my budget and brief.
+crew_include,Include {0} #{1} · ordinary bid {2}
+crew_exclude,Set aside {0} #{1} · ordinary bid {2}
+crew_empty,No available hand tools on the shop shelf.
+crew_brief,Refit two hand tools for the repair shift. Shop-finished tool {0} each; servicing our cutter {1}. Full set in {3} earns {2}% extra.
+crew_terms,We own the cutter and four paint marks. Reserve 4 from our budget until handover. Work uses one bench day and 4 shop cash. The quoted fee is {0}% on service and added value. Selling substitutes uses the ordinary bid.
+crew_sapphire,Sapphire
+crew_cool,a cool finish (Harbor Teal or Sapphire)
+crew_available,Your current visitor has {0} left.
+crew_now,Sign now · Deliver today (day {0})
+crew_later,Sign now · Deliver tomorrow (day {0})
+crew_letter,Sign written enquiry · one pickup on day {0}
+crew_refuse,Decline the job and show similar tools
+crew_waiting,Written enquiries arrive every three days. A visiting collector can also negotiate today.
+crew_signed,Signed day {0} · pickup day {1} · spendable {2} + deposit {3} · customer's tool: {4} · shop supplies spent {5}
+crew_prepare,Coat the client's cutter · spend 4 and one shift
+crew_client_piece,client cutter
+crew_quote,{0} · gross {1} · industry fee {2} · cash received {3}
+crew_deliver,Deliver {0}
+crew_fallback,Return client materials and offer substitutes
+crew_receipt,Order payment {0} − fee {1} = credited {2}. Supplies spent {3}.
+crew_alternative,Similar stock #{0} · ordinary substitute bid {1}
+crew_slot_full,Tomorrow's pickup appointment is occupied.
+crew_bare,unpainted box cutter
+crew_coated_cutter,box cutter coated in Harbor Teal
+crew_native_receipt,Counter purchase · Customer paid {0}
+crew_returned,The customer took back their {0} and {1} unused marks of paint.
+crew_returned_used,The customer took back their {0}. All their paint was used.
+crew_full,Complete set · {0}
+crew_partial,Partial delivery · {0}
+crew_sub,Substitute · {0}
+crew_tomorrow_terms,Tomorrow's full-set preference pays {0}% for {1}.
+crew_other,Other workshop orders
+crew_settled_days,Signed day {0} · Agreed pickup day {1}
+crew_article,Maintenance crews pay a {0}% full-set bonus on two genuine Sapphire tools due during this market.
+attended_offer,Day {0} counter customer · pickup day {1} · wallet {2}. Work reserves the gross bid. A next-day job books a return seat.
+attended_wait,Day {0} enquiry · pickup day {1} · attending buyer funds {2}. Signing needs a funded coating customer at the counter and an open pickup date.
+attended_pickup,I'm here for the workshop order we agreed on. Please open your order book.
+attended_receipt,Counter day {0} · pickup day {1} · still reserved {2} · buyer paid {3} · buyer remainder {4}.
+attended_alternative,This buyer has {0} left. Offer a similar item at the shop counter for its ordinary price.
+attended_purchase,Most recent substitute #{0} · spent on substitutes {1} · buyer has {2} left.
+enamel_title,Harbor Teal enamel bench
+enamel_market,Normal merchant bid: {0} per qualified mark with a {1}% sale fee. Loose paints share a four-mark allowance per three-day period.
+enamel_transferred,Last transfer to the working tin: {0} marks carrying {1} credits in pigment and binder. No cash changed hands.
+enamel_missing_kit,Bring the licensed hand kit to the shop to process pigment or fit the screen. A lost kit can be reclaimed at the stationery counter.
+enamel_supply_hint,The retired artisan brings four dry pigment doses per visit. Two doses cost 3.
+enamel_name,Graded Harbor Teal
+enamel_buyer,Visiting merchant: wallet {0} · loose-paint demand remaining {1} · graded marks bought {2} for {3}.
+enamel_stores,Dry feed {0}/4 doses · graded paint {1}/{2} marks · jar contents cost {3} · shop cash {4}.
+enamel_basic,Hand sieve · two doses per shift. One coarse dose per four is lost. Binder costs 2 per pair of doses.
+enamel_meter,Metering screen installed · up to four doses per shift. Recovers the coarse dose. Binder costs 1 per pair.
+enamel_source,Retired artisan stock here: {0} doses. Two doses cost 3. An empty deposit jar holds four marks.
+enamel_buy,Buy {0} pigment doses for {1}
+enamel_sold_out,Pigment sold out for this visit.
+enamel_feed_full,The dry feed compartment is full.
+enamel_feed_funds,Two pigment doses cost 3. More cash is needed.
+enamel_install,Fit the permanent metering screen for {0}
+enamel_incompatible,The deposit jar already holds reclaimed paint. Sell or refine that lot before filling it with enamel.
+enamel_full,The measured run will not fit. Sell some paint or pour it into the hand-kit tin first.
+enamel_recipe,This shift: use {0} dry doses and {1} credits of binder. Bottle {2} qualified marks; {3} coarse doses are lost. Hand power only.
+enamel_mix,Sieve and fill the jar
+enamel_bid,Merchant has {0}. Bid for {1} marks: gross {2} · fee {3} ({7}% of gross) · cash received {4} · production cost {5} · profit {6}.
+enamel_sell,Sell {0} qualified marks
+enamel_hold,The paint stays in your jar. A visiting paint merchant buys within their budget and remaining demand. Display a sealed paint refill to attract one.
+enamel_pour,Move {0} marks to the working tin
+enamel_receipt,Last sale: {0} marks · paid {1} · fee {2} · pigment and binder {3} · operating profit {4}. Equipment and refundable deposit are separate.
+shelf_name,Harbor Teal stock jar
+shelf_desc,Shop-made graded enamel. Place in the showcase to attract paint merchants. Use the jar to see its contents and deposit.
+shelf_contents,Jar #{0} · {1}/4 qualified marks · production cost {2} · refundable shell deposit {3}.
+shelf_hint,Pack graded enamel for display or sale. Displayed jars stay yours. A displayed sample can attract an order for up to four additional packed marks. Merchants take shelf stock in jar-number order.
+shelf_stock,Shop shelf · {0} qualified marks · cost {1} · shell deposits {2}. Empty jars are reused on the next fill.
+shelf_pack,Pack {0} marks for the shelf · deposit {1}
+shelf_quote,Wallet {0} · {1} marks for {2} · fee {3} · cost {4} · profit {5} · unsold shelf stock {6}. You keep the jars.
+shelf_sell,Sell {0} marks from {1} shelf jars
+shelf_displayed,Move this jar to the shop floor to sell or pour its contents or return the empty shell.
+shelf_manage,Pour into the bench jar to use the paint or sell it there. Return an empty shell to reclaim its deposit.
+shelf_unpack,Pour {0} marks back into the bench jar
+shelf_return,Return this empty jar for {0}
+enamel_screen_compare,Screen upgrade · doses per shift 2 → 4 · qualified marks per four doses 3 → 4 · binder cost per four doses 4 → 2.
+shelf_no_room,Make space on the shop floor for the jar. Your paint and deposit are still at the bench.
+mixer_name,Closed-loop mixer module
+mixer_desc,Fit this cartridge in the hand kit. Use a full jar of graded Harbor Teal to save its recipe. The mixer can buy dry pigment from the visiting retired artisan and fill two shelf jars.
+mixer_tray,Hypertech smuggler · coating tray
+mixer_offer,One closed-loop mixer cartridge for {0}. Shop cash {1}. Close this tray to browse the main counter. Reopen it from the order book during this visit.
+mixer_buy,Buy the mixer cartridge
+mixer_sold,Sold this visit
+mixer_delivered,Delivered to your shop floor. Use the cartridge to fit it in the hand kit.
+mixer_unavailable,Check shop cash and make room for the cartridge before buying.
+mixer_fit,Install in the hand kit
+mixer_reference_hint,Use a full shop-made jar on the shelf or in the showcase and save its Harbor Teal recipe. Its four marks stay in the jar.
+mixer_save,Save Harbor Teal recipe from jar #{0}
+mixer_terms,Reference #{0} · two fills. On each available artisan visit buy four dry doses for {1} and a motor charge for {3}; use {2} in binder and one bench shift. Reuse an empty shelf jar or post {4} deposit. Each fill yields four graded marks. Display stock stays put.
+mixer_status,Tins queued: {0} · Last run: day {1}.
+mixer_not_started,Tins queued: {0} · No runs yet.
+mixer_queue,Authorize two automatic fills
+mixer_cancel,Cancel remaining fills
+mixer_retry,Retry this supplier delivery
+mixer_wait,Keep the order pending. The mixer needs the kit · four supplier doses · cash · a free shift and space for a jar.
+case_name,Harbor Teal shipping case
+case_desc,Returnable Harbor Teal case. Holds four regular tins or up to twelve small concentrate tins with the metering head. Use to set sale terms or display as a sample.
+case_display_space,In the starting 7 × 5 showcase put away the licence sign and display the 6 × 4 sample case on its own. Showcase I (base price 200) has 8 × 6 slots and fits the 4 × 2 sign alongside the case. The sign attracts more visits. The sample sets the wholesale budget.
+case_concentrate,Industrial Harbor Teal concentrate
+case_concentrate_lot,Case #{0} · {1} · {2}/12 small tins · {4} · {6} · stock cost {3} · deposit {5}
+case_line_offer,The retired artisan fits a metering head and a three-wide packing guide to your mixer for {0}. One shift can now fill up to twelve small concentrate tins. A finished commercial sale qualifies your shop.
+case_line_fit,Pay for the metering head and installation
+case_line_unlock,Complete a commercial-grade wholesale sale with a saved mixer recipe to unlock the retired artisan's metering head.
+case_line_hint,Bulk feed on hand: {0} bundles. Use a sale case to set its grade and standing order. First make a concentrate sample in one case. Withdraw that order and move the sample to the showcase. Authorize a second case for sale. A concentrate sample brings route buyers to a free ordinary place.
+case_line_shell,Borrow an empty transit case for {0} deposit
+case_line_grade,Set up repeat fills of {0}
+case_line_terms,Case #{0} · {1}. Each tin uses {2} four-dose bundles at 6 each plus {3} binder and {4} power. Usual gross bid {5} per tin. Enter a gross minimum and choose the stock target below. One free shift per fill. On actual supplier visits buy up to three shifts of feed. The rate is fixed when each buyer books. The sample and other unlisted stock stay yours.
+case_line_authorize,Authorize this refill target · {0}
+case_line_active,Repeat order on #{0} · {1} · gross minimum {2} · refill to {3} tins · {4} feed bundles on hand
+case_line_reserved,Standing terms govern this case. Withdraw them to keep its contents or recover the empty shell deposit.
+case_line_cancel,Withdraw authorization for case #{0}
+case_line_retry,Retry the current shift
+case_line_bid,Today's route order is for up to {1} small concentrate tins at {0} each. The buyer has {2} left. If the named case is missing or withdrawn you can offer a listed case of the same grade.
+case_line_greeting,I booked up to {0} concentrate tins from your designated case. If that case is unavailable you can offer me another listed case of the same grade.
+case_substitute,Offer case #{0} to this buyer · {1} tins for {2} gross
+case_line_spend,For each tin of target stock you authorize up to {0} for three shifts of feed on a supplier visit and {1} processing per tin filled. An incomplete sample limits the size of the buyer's order.
+case_title,Paint wholesale desk
+case_buyer,Station paint wholesaler
+case_buyer_talk,I'll take up to four tins like the ones on display if we agree on the price and I can afford them.
+case_unlock,Sell eight qualified marks to open the wholesale desk. Paid so far: {0}/8.
+case_standard,Standard Harbor Teal
+case_commercial,Commercial Harbor Teal
+case_lot,Case #{0} · {1} · {2}/4 tins · {4} · {6} · stock cost {3} · refundable deposit {5}
+case_single_floor,One-off minimum {0}/tin
+case_single_off,No one-off listing
+case_repeat_floor,Standing minimum {0}/tin
+case_repeat_off,No standing order
+case_supply,Dry doses in shop: {0}/16. Bulk doses at this counter: {1}. One sack costs {2}.
+case_buy,Buy one 16-dose sack
+case_equipment,Fit the closed-loop mixer and save a full Harbor Teal reference to process bulk feed.
+case_recipe,{0} · 16 doses in one shared shift → four 4-mark tins. Binder {1} · prepaid motor power {2} · regular bid from {3} per tin · new shell deposit {4}.
+case_pack,Mix and pack: {0}
+case_wait,Check the saved recipe and leave room on the shop floor. The feed stays in your shop until packed.
+case_instruction,Display a sample and set a gross floor per tin. Ordinary buyers take up to four affordable tins in case-number order. A route buyer collects from the booked case up to the quantity agreed at opening. The rate is fixed when each buyer books. Your exhibit stays put and empty cases carry a refundable deposit.
+case_receipt,Day {0}: {1} · {2} tins · buyer paid {3} · fee {4} · production cost {5} · realised profit {6} · buyer kept {7}.
+case_sample,Showcase stock is protected. Move this case to the shop floor to list or withdraw it. An existing reserve applies again when it is back on the floor.
+case_list,Consign this case · minimum {0} per tin
+case_unlist,Withdraw this case from consignment
+case_refund,Return empty case for {0}
+case_paid,Wholesaler collected {0} tins for {1}. Shop received {2} after fees.
+case_wallet,Present buyer: {0} cash · bid {1} per standard tin or {2} per commercial tin within the grades requested at opening.
+case_custom_hint,Custom gross minimum per tin (positive whole credits)
+case_custom_list,Consign this case at the entered minimum
+
+rank_sign_desc,Silver twin-bar plate. Display this lightbox to attract trade. The shop keeps its Skilled rate when the sign is stored.
+rank_registered,Registered
+rank_skilled,Skilled
+rank_paid,recorded
+rank_pending,pending
+rank_progress,{0} · new quotes {1}% | Profitable trading days {2}/3 · paid qualifying paint or accepted client piece: {3}. Skilled suppliers bring eight pigment doses per visit.
+rank_fees,Gross {0} · fee base {1} × {2}% = {3} · shop receives {4} · operating profit {5}.
+rank_master,Master
+rank_master_progress,{0} · new quotes {1}% | Master qualification: {2}/8 profitable trading days and {3}/2 of those days with paid qualifying paint or accepted work. At Master its displayed sign and stock can turn a low-budget enquiry into a returning buyer.
+master_sign_desc,Gold crown plate. Display the sign with a coating sample to attract better-funded regulars. The shop keeps its Master rate in storage.
+master_paint_regular,Returning paint dealer
+master_craft_regular,Workshop regular
+master_paint_greeting,I'll take the usual paint. I've brought more spending money this visit.
+master_craft_greeting,I brought a larger budget for coated stock like the piece in your showcase.
+depot_energy_margin,Gross and fee base {0} · {1}% fee {2} · {8} {3}. Signing spends 0 cash and {4} stored charge points. At {5} credit per point the estimated profit is {6}. {7}
+depot_day_counts,A paid settlement at this margin counts as a profitable trading day.
+depot_day_excluded,This margin gives no profitable trading day.
+depot_shared_estimate,Sharing all three shifts gives a gross bid of {0} and a cash receipt of {1}. Estimated profit including stored energy is {2}.
+depot_cash_quote,cash payable
+depot_cash_received,cash received
+gift_wait,Clear space on the back counter for the rest of your equipment.
+gift_delivered,Delivered to your shop back counter: {0}.
+slip_see,See the job
+slip_greeting,Today · I supply the cutter and teal paint. Please keep the orange stripe.
+slip_stock,Offer stock
+slip_stock_hint,Melee weapons at the ordinary counter.
+slip_stock_scope,I buy melee weapons. I have {0} left. Put one on the counter.
+slip_heading,{0} · Pickup today · Day {1}
+slip_keep,Orange stripe retained · Switch to full coat
+slip_full,Full coat selected · Switch to retained stripe
+slip_money,Payment {0} · supplies {1} · fee {2} · net {3}
+slip_sign,Take the job
+slip_decline,Decline · offer stock
+slip_start,Start work on the tray
+slip_apply,Apply one coat
+slip_deliver,Hand over and collect
+slip_filed,Customer’s cutter · Day {0}
+slip_paid,Paid · shop received {0} net
+slip_records,Appointments and filed records
+slip_empty,No pickups booked
+slip_no_stock,No matching stock on the shelf.
+slip_bid,{0} · current offer up to {1}
+slip_trade,Return to the trade counter
+slip_settings,Workshop settings
+slip_worker,Dock worker
+slip_referral_greeting,A friend sent me. I brought my cutter and paint. Could you keep the orange stripe?
+slip_signature,Shop approval
+slip_status,Workshop licence · {0}
+slip_licensed,Workshop licensed
+slip_unlicensed,Workshop unlicensed
+slip_left,This customer has left the counter.
+slip_ready,Coat applied. Ready for pickup.
+form_unsigned,TO SIGN
+form_signed,SIGNED
+form_ready,TO COLLECT
+form_paid,PAID
+form_index,FILED
+form_property,Customer supplies the cutter and paint. Pickup today.
+form_returned_goods,Cutter returned to its owner. Payment received.
+form_quote,Gross {0}  −  supplies {1}  −  fee {2}
+form_account,Agreed {0} + tip {1} − supplies {2} − fee {3}
+form_net,Net {0}
+form_received,Received {0}
+form_cancel,Return unstarted job
+form_open_job,Day {0} · Open signed job
+form_archive_row,Day {0} · Paid cutter · Net {1}
+form_old_sample,Day {0} · Filed swatch · Wear {1}
+form_appointments,Customer appointments
+bench_loaded,Ready to spray
+bench_coated,Coat applied
+bench_handed,Handover complete
+bench_idle,Tray ready
+bench_cup_full,Cup · Customer’s Harbor Teal
+bench_cup_empty,Cup · Empty
+bench_reserve,Shop reserve · {0}/8
+bench_clip,Masking clip fitted · Retain stripe
+bench_no_clip,Clip removed · Full handle
+bench_collected,Cutter collected
+bench_no_piece,No workpiece loaded
+bench_handover,Open pickup slip
+bench_receipt,Open paid receipt
+form_page,Page {0} of {1}
+form_prev,Previous
+form_next,Next
+form_signed_note,One coat · No payment taken
+form_filed_note,Shop cash {0} → {1}
+form_archive_tab,Archive
+form_current_tab,Current order
+form_no_files,No filed receipts yet.
+wb_shelf,Stock on the bench
+wb_preview,Preview coating
+wb_office,Order desk
+wb_series,Series procurement
+wb_depot,Depot contracts
+wb_mix,Mix enamel
+wb_strip,Paint and stripping
+wb_palette,Palette
+wb_jig,Registration jig
+desk_date,Day {0}
+agenda_0,Today
+agenda_1,Upcoming
+agenda_2,Settled
+agenda_no_future,No future pickup is booked.
+agenda_due,Day {0} · {1}
+album_wear,Wear {0}
+desk_units,Requested · {0} pieces
+desk_budget,Buyer funds · {0}
+desk_no_buyer,No buyer at the counter
+desk_stock,Shelf selection · {0} eligible
+desk_display_value,Display value · coated goods {0} / loose paint {1}
+desk_forecast,With a free seat\nWalk-in odds: {0}%
+desk_referral_pending,A referral can come in if there's a free seat.
+desk_referral_full,No seats left today. The referral will wait.
+desk_referral_unavailable,No room for a new job today. The referral will wait.
+desk_seats,Ordinary seats available at allocation · {0}
+desk_before_seats,Ordinary seats have not been counted today.
+desk_arrived,Checked in · {0}
+desk_queued,On the list · {0}
+desk_no_visit,No professional buyer booked today.
+desk_pick,Choose shelf stock
+agenda_no_settled,No settled orders have been filed.
+desk_sign,Licence sign · {0}
+desk_request,Tool requisition
+desk_for_pickup,Awaiting fulfilment
+desk_substitution,Looking at shop stock
+desk_receipted,Settlement receipt
+proof_title,Workpiece proof
+proof_receipt,Finished workpiece
+proof_reserve,Shop paint · {0}/{1} marks
+proof_cost,On confirmation: {0} marks of shop paint · one shift today · wear {1}
+proof_unmask,Remove masking clip
+pair_due,Pickup · day {0}
+pair_remit,Expected pair payment {0} − fee {1} = expected deposit {2}
+case_seal,Case #{0}
+case_load,{0} / {1} tins
+case_standing,Standing authorization
+case_listed,Listed once
+case_held,Held by shop
+case_price_tag,Minimum per tin · {0}
+case_no_floor,No minimum set
+pair_setup,Pay {0} now · {1} paint marks · {2} shifts
+sheet_cash,Shop cash · {0}
+sheet_offer,Customer work order
+sheet_range,Offer {0}–{1} · Order limit {2}
+sheet_job,Contract workbench
+sheet_work,{0} pass(es) · wear {1} · expected gross {2}
+sheet_blend,Selected mixture · {0}
+sheet_imprint,Imprint record
+sheet_pick_pair,Collector’s stock list
+sheet_chosen,First piece · #{0}
+sheet_pick_first,Select the first piece for the pair.
+sheet_pair_record,Pair collection record
+sheet_paid,Paid · {0}
+sheet_zero,Returned · payment 0
+sheet_due,Agreed {0} · pickup day {1}
+sheet_display,Display booking
+sheet_broker,Broker’s offer
+sheet_bid_floor,Floor {0} · premium {1} · floor pickup on day {2}
+sheet_no_guest,No paint trader at the counter
+sheet_strip,Paint recovery tray
+sheet_strip_cost,Fee {0} · recover up to {1} marks
+sheet_hand,Hand sieve
+sheet_metered,Metered sieve
+sheet_yield,Dry doses {2} · this shift yields {0} · binder {1}
+sheet_jar,Jar #{0} · {1}/{2} marks
+sheet_jar_cost,Paint cost {0} · shell deposit {1}
+sheet_fit,Mixer installation
+sheet_dispatch,Sale cases {0} · feed bundles {1} · shop cash {2}
+sheet_authority,Standing refill authorization
+sheet_limit,Up to {0} tins · usual bid {1} per tin
+sheet_preset,Sample signed day {0} · {1} pieces
+sheet_series,Advance {0} · expected deposit {1} · pickup day {2}
+sheet_replace,Shelf substitutions
+sheet_bid,Current estimate · {0}
+sheet_series_record,Series collection record
+sheet_leaf,Sample {0} of {1}
+sheet_signed,Signed · day {0}
+sheet_pair_paid,Paid {0} for both · buyer balance {1}
+sheet_estimate,Estimate · {0}
+sheet_pair_tab,Matched pairs
+sheet_fill_net,Expected profit at the usual bid · {0}
+sheet_shop_received,Shop received {0}
+sheet_depot_stock,Sample day {0} · {1} pieces · {2} client paint marks
+sheet_depot_due,Due at close on day {0} · up to {1}
+sheet_unpaid,Buyer paid 0 · fee 0 · shop received 0.
+jig_resources,{0} teal marks · {1} credits · 1 shift
+jobs_blocked,Work unavailable
+stock_tools,I buy hand tools or melee weapons. I have {0} left.
+stock_firearms,I buy firearms. I have {0} left. Put one on the counter.
+crew_walkin_budget,If we skip the repair order I can buy hand tools or melee weapons. I have {0}.
+crew_native_counter,Open to counter offers
+crew_index,Crew order · Signed day {0} · Pickup day {1}
+crew_buyer_left,Buyer balance {0}
+crew_deposit_applied,Deposit {0} included in the order payment.
+crew_deposit_released,Deposit {0} returned to the customer's budget.
+crew_attended,Customer attended on day {0}.
+crew_no_ready_lot,No affordable delivery
+crew_client_estimate,After coating: {0} gross · Receive {1}
+crew_lot_estimate,{0} in stock · Bid {1} · Receive {2}
+section_market,Market
+section_weights,Finish weights
+section_pricing,Pricing
+section_wear,Wear
+section_development,Diagnostics
+debug_pool_rise,Trigger a price rise for a weapon class
+debug_pool_fall,Trigger a price drop for a weapon class
+debug_finish_rise,Trigger a price rise for one finish
+debug_finish_fall,Trigger a price drop for one finish
+mod_description,"Trade coated goods or buy a workshop licence from Wilde to take orders. Collect your tools and sign at the back counter. Use the folder for jobs and receipts, and the newspaper and calendar for coating prices."
+cfg_invalid_short,Settings need attention
+cfg_random,Random
+bench_workshop,Workshop
+guide_name,Camo Crafter’s Handbook
+guide_title_1,Your first job
+guide_body_1,"Buy a licence from Wilde. Get the folder, tray and sign at the back counter. Display the sign before opening.\n\nWhen the dock worker sits down, select “See the job”. Keep the orange stripe. She brings the cutter and paint.\n\n“Take the job” → “Start work on the tray” → “Apply one coat”. Back on the slip, “Hand over and collect”."
+guide_title_2,Using the folder
+guide_body_2,"Open “Customer appointments”. From a job, use “Archive” first. From a receipt, use “Appointments and filed records”.\n\nCheck who supplies the item and paint, and when it’s due. Wait for the customer to sit down before signing.\n\nDeliver before they leave to get paid. After checking a receipt, use “Current order” to return."
+guide_title_3,Out of paint?
+guide_body_3,"“Customer appointments” → “Showcase and visitors”: the retired crafter comes every 3 days. Buy Harbor Teal after he speaks. The merchant buys paint.\n\nDial 8848 by hand once, then use speed dial below the phone. One refill a day, 12 delivered to the back counter.\n\nDouble-click it in the main inventory. The whole refill goes in. Leave 4 of 8 marks free."
+guide_title_4,Mixing paint
+guide_body_4,"With the retired crafter at the counter, open the tray’s “Harbor Teal enamel bench” or “Coating workshop” → “Mix enamel”.\n\nBuy dry pigment, pay the jar deposit and save a shift and binder money. “Sieve and fill the jar”.\n\n“Move … marks to the working tin” to paint. A metered sieve handles 4 doses per shift."
+guide_title_5,Painting your stock
+guide_body_5,"Put a plain box cutter in the main shop inventory. On the tray, open “Coating workshop”. Select the cutter and “Preview coating”.\n\nPaint the whole handle or mask the orange stripe with the clip. Previewing is free. Confirming takes 4 marks and today’s shift.\n\nSell your finished cutter or display it to attract buyers."
+guide_title_6,From jar to case
+guide_body_6,"Fit the smuggler’s closed-loop mixer module to your tray. Save the recipe from a full jar of your own graded paint. Keep the jar.\n\nAllow restocking. Leave cash, time and space for the crafter’s visits.\n\nDisplay a sample. List another case at a minimum per jar. Buyers take what they can afford."
+note_read,Click the note to read the handbook.
+note_folder,"When the dock worker arrives, pick “See the job”. Choose a style before signing. Check “Customer appointments” for pickups."
+note_tray,"Once signed, “Apply one coat” on the tray. Deliver from the folder to get paid. Customer paint leaves your supply untouched."
+note_refill,Buy a Harbor Teal refill from the retired crafter or dial 8848. Leave 4 marks free in the tin. Double-click the refill in the main inventory.
+note_enamel,"Buy dry pigment from the retired crafter. Get a jar, sieve and fill it, then pour the paint into your working tin."
+note_mixer,Save the recipe from a full jar of your own graded paint. Keep the sample and authorise restocking for the retired crafter’s visit.
+note_case,Display a sample. List a separate case from the main inventory. The floor price is per jar.
+note_line,"Pick the grade, minimum per jar and refill quantity. A standing order covers only this case."
+note_visits,Display the sign before opening. Paint customers need a free regular slot. The retired crafter has a separate booking.
+note_empty,Retired crafter or 8848 for refills.\nDouble-click in main inventory.
+note_stock,Put a plain box cutter in the main inventory. Preview for free. Confirming uses 4 marks of shop paint and today’s shift.
+paint_phone_card,Paint supplier card
+paint_phone_desc,Dial 8848 for Harbor Teal. Call once to save the number. Collect at the back counter and double-click the refill in the main inventory.
+paint_phone_name,Paint supplier
+paint_phone_quote,One Harbor Teal refill (4 marks) costs 12 including delivery to your back counter. One per day. Order now?
+paint_phone_buy,Order for 12
+paint_phone_cancel,No thanks
+paint_phone_done,Delivered to your back counter. Paid 12.
+paint_phone_limit,You’ve already ordered today. Call again tomorrow.
+paint_phone_full,Make room on the back counter and call again. No charge.
+paint_phone_cash,You need 12 to order. No charge.
+paint_phone_locked,Buy a Camo Crafter licence from Wilde first.
+paint_phone_retry,Please call again. No charge.

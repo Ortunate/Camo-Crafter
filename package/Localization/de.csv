@@ -1,0 +1,783 @@
+finish,Lackierung: {0}
+none,Keine
+no_wear,Abnutzung: entfällt
+wear,Abnutzung: {0} ({1})
+tier_0,Fabrikneu
+tier_1,Minimale Gebrauchsspuren
+tier_2,Einsatzerprobt
+tier_3,Abgenutzt
+tier_4,Kampfspuren
+skin_rust,Rostmantel
+skin_fade,Farbverlauf
+skin_sapphire,Doppler – Saphir
+skin_mesh,Safarinetz
+skin_elite,Elite-Bauweise
+skin_redline,Rote Linie
+skin_sand,Sanddüne
+skin_navy,Marineblau eloxiert
+skin_nitro,Nitro
+cfg_chance,Chance auf Lackierung (%)
+cfg_new_only,Gilt für neu erzeugte Gegenstände. Vorhandene Lackierungen bleiben erhalten.
+cfg_logging,Zuteilung protokollieren
+cfg_logging_help,Protokolliert Ergebnisse und Gründe für Ausnahmen (bis zu 200 Einträge pro Spielsitzung).
+cfg_details,Lackierdaten im Tooltip anzeigen
+cfg_details_help,"Unterscheidet UNASSIGNED, ROLLED_NONE und ungültige Speicherdaten. Gegenstände bleiben unverändert."
+cfg_fixed,Feste Abnutzung für neue Lackierungen
+cfg_wear,"Abnutzung (0–10000; 1234 entspricht 0,1234)"
+market_title,Lackmarkt
+market_scope,Nur der Lackaufschlag ändert sich. Laufende Angebote behalten ihre bisherigen Konditionen.
+market_unavailable,Keine Marktdaten verfügbar. Siehe Mod-Protokoll.
+market_summary,Betroffen: {0}\nLackwert: {1}\nVerbleibende Tage: {2}
+market_broad_supply,Die Lackpreise ändern sich. Kunden liefern wie gewohnt.
+market_focused_supply,Kunden bringen mehr Stücke mit dieser Lackierung.
+heat_pool_rise,Händler bieten mehr für {0}
+heat_pool_fall,Händler senken Gebote für {0}
+heat_finish_rise,Sammler suchen {0}
+heat_finish_fall,Überangebot an der Station: {0}
+heat_calendar,{0} {1}
+heat_terms,Der Lackaufschlag für {0} ändert sich von Tag {2} bis einschließlich Tag {3} um {1}.
+heat_supply,Kunden bringen mehr Stücke mit dieser Lackierung.
+workshop_title,Lackierwerkstatt
+pool_0,Nahkampflackierungen
+pool_1,Schusswaffenlackierungen
+pool_2,Sonstige Waffenlackierungen
+close,Schließen
+cfg_base_share,Grundwertanteil ohne Lack (%)
+cfg_next_trade,Gilt ab dem nächsten Handel. Höhere Werte verringern den Preiseinfluss der Lackierung.
+cfg_market_key,Taste für Werkstattoptionen
+cfg_market_key_help,Werkstattoptionen: {0}. Unter Optionen → Tastenbelegung ändern oder ausschalten.
+cfg_market_key_enabled,Taste für Werkstattoptionen aktivieren
+cfg_market_key_toggle_help,"Ausschalten und übernehmen, um die Taste ohne Funktionsaufruf beizubehalten. Zum Reaktivieren einschalten und übernehmen."
+cfg_market_key_off,Aus
+key_upgrade,Bisherige Taste: {0}. Aktuelle Taste: {1}.
+key_use,{0} verwenden
+key_restore,{0} wiederherstellen
+cfg_skin,Lackierung für neue Stücke vorgeben
+cfg_skin_help,Für Tests. Die Auswahl gilt nur für passende Waffenarten. „Zufällig“ verwendet die normale Auswahl.
+cfg_fixed_seed,Festen Musterstartwert verwenden
+cfg_seed,Musterstartwert
+dialog_seller_0,Die Lackierung {0} solltest du dir genauer ansehen.
+dialog_seller_1,Du kaufst die Waffe samt Lackierung.
+dialog_seller_2,Die hier habe ich wegen der Lackierung behalten.
+dialog_seller_3,"Schau dir die Gebrauchsspuren an, bevor du bietest."
+dialog_buyer_0,Hast du etwas mit der Lackierung {0}?
+dialog_buyer_1,Die Lackierung ist mir gleich aufgefallen.
+dialog_buyer_2,Lass mich zuerst den Lack prüfen.
+dialog_buyer_3,Die kommt in meine Sammlung.
+dialog_new,Fabrikneu? Jetzt wird's interessant.
+dialog_scarred,Der Lack hat schon bessere Tage gesehen.
+dialog_hot,Im Moment wollen alle {0}.
+dialog_cold,Von {0} gibt es zurzeit reichlich.
+cfg_dialogue,Chance auf Gespräch über Lackierungen (%)
+cfg_dialogue_help,Höchstens einmal pro Besuch eines regulären Waffenhändlers. Laufende Gespräche gehen vor.
+cfg_cache,Richtwert für den Bildspeicher (MiB)
+cfg_cache_help,Erzeugte Texturen belegen bis zu 128 MiB. Ungenutzte Bilder werden zuerst entfernt. Bei vollem Speicher erscheinen Originalbilder. Temporärer Speicher zählt gesondert.
+cfg_cycle_days,Marktzyklus (Tage)
+cfg_broad,Chance auf Ereignis für ganze Kategorie (%)
+cfg_positive,Chance auf Preisanstieg (%)
+cfg_next_cycle,Gilt ab dem nächsten Marktzyklus. Das aktuelle Ereignis läuft weiter.
+cfg_weight,{0}: relatives Gewicht
+cfg_weights_help,"Einzelne Gewichte müssen mindestens null sein, die Summe pro Kategorie oder Abnutzungsverteilung muss positiv sein. Nur für neue Stücke."
+cfg_multiplier,{0}: Multiplikator (%)
+cfg_discount,{0}: maximaler Abnutzungsabschlag (%)
+cfg_discounts_help,Abschläge dürfen mit höherer Abnutzung nur steigen oder gleich bleiben. Fabrikneu bleibt bei null. Gilt ab dem nächsten Handel.
+cfg_invalid,"Ungültige Einstellungen. Die letzte gültige Konfiguration bleibt aktiv. Summen der Gewichte müssen positiv sein, Abschläge mit der Abnutzung steigen oder gleich bleiben."
+rarity_0,Verbraucherqualität
+rarity_1,Industriequalität
+rarity_2,Militärstandard
+rarity_3,Limitiert
+rarity_4,Klassifiziert
+rarity_5,Verdeckt
+skin_harbor_teal,Hafentürkis
+kit_title,Tragbare Lackierwanne
+kit_full,Ganzer Griff
+kit_stripe,Originaler Griffstreifen
+kit_hint,Bearbeite ein Stück in der Lackierwanne. Werkstattoptionen: {0}.
+kit_stock,Startdose · noch {0}/8 Portionen
+kit_choose,Zieh die Farbprobe auf ein unlackiertes Teppichmesser oder wähle eines zur Vorschau.
+kit_target,Ein Teppichmesser aus dem Ladenbestand wählen.
+kit_empty,Lege ein einzelnes unlackiertes Teppichmesser ins Ladeninventar.
+kit_before,Original
+kit_clip,Abklemmlehre nutzen · orangefarbenen Streifen erhalten
+kit_cost,"4 Portionen · heute 1 Schicht · Abnutzung 0,2000 · Vorschau gratis"
+kit_apply,Lackierung auftragen
+kit_cancel,Schließen
+kit_invalid,Wanne erneut öffnen
+kit_unavailable,Du brauchst vier Portionen und heute eine freie Schicht.
+kit_changed,Diese Vorschau ist abgelaufen. Öffne die Wanne und prüfe das Werkstück erneut.
+kit_receipt,Aufgetragen: {0} · 4 Portionen verbraucht · {1} übrig · Schicht belegt
+jobs_title,Kundenaufträge
+jobs_owner,Hafenarbeiterin · eigenes Teppichmesser lackieren lassen
+jobs_buyer,Standbetreiber · Teppichmesser aus dem Laden kaufen
+jobs_intro,An Öffnungstagen mit freier Werkbank kannst du Kundenmaterial bearbeiten. Wähle einen Kunden für die Konditionen.
+jobs_service_offer,Ich bringe mein Messer und sechs Portionen Hafentürkis mit. Mein Werkzeug kannst du leihen. Ich zahle {0} für Türkis und {1} extra für einen Streifen im alten Orange. Zieh die Verbrauchskosten vom Lohn ab.
+jobs_stock_offer,"Für das Messer in Hafentürkis zahle ich insgesamt {0}, mit minimalen Gebrauchsspuren noch {1} dazu. Nimm deinen Lack und streck das Verbrauchsmaterial vor."
+jobs_options,"Ein Durchgang kostet vier Portionen und 4 Credits, Abholung an Tag {0}. Zwei kosten sechs Portionen und 8 Credits, Abholung an Tag {1}. Jeder Durchgang belegt einen Tag."
+jobs_accept,Auftrag annehmen
+jobs_signed,Für Tag {0} unterschrieben. Auftrag auf das Messer ziehen oder Messer zur Vorschau auswählen.
+jobs_swatch,Auftrag für Hafentürkis
+jobs_cutter,Teppichmesser · Lackierung ansehen
+jobs_withdraw,Unbegonnenen Auftrag zurückgeben
+jobs_abandon,"Zurücktreten · Zahlung entfällt, eigener Einsatz verfällt"
+jobs_wait,Abholung bei Öffnung an Tag {0}. {1} Portionen gemischt. Verbrauchskosten: {2}.
+jobs_returned,Ohne Zahlung geschlossen. Das Kundenmesser bleibt beim Eigentümer. Unverkaufte Ladenware bleibt dir.
+jobs_recover,"Öffne die Aufträge erneut, um Auftrag und Material zu prüfen."
+jobs_no_stock,"Für einen Verkauf aus dem Bestand wird ein eigenes, frei verkäufliches, einzelnes unlackiertes Teppichmesser im Lager benötigt."
+jobs_next,Neue Angebote folgen an einem späteren Öffnungstag.
+jobs_closed,Öffne den Laden für Kundenaufträge.
+jobs_quote,Preis {0} + Trinkgeld {1} − Verbrauch {2} = {3} netto
+jobs_inputs_service,Kundenlack: {0} Portionen · Schichten: {1} · Abnutzung {2} · Abholung Tag {3}. Keine Vorauszahlung.
+jobs_inputs_stock,Ladenlack: {0} Portionen · Schichten: {1} · Abnutzung {2} · Abholung Tag {3}. Messer bis zur Abholung im Ladenbestand lassen.
+jobs_unclip,Ganzen Griff lackieren
+jobs_second,Morgen zweiten Durchgang einlegen
+jobs_single,Heute einmal lackieren
+jobs_confirm,Arbeit und Abholung bestätigen
+jobs_paid,Quittung · Preis {0} + Trinkgeld {1} − Verbrauch {2} − Gebühr {3} = {4} netto
+jobs_service_return,Kundenmesser abgeholt. {0} Kundenportionen und {1} Schichten verbraucht. Bezahlt an Tag {2}.
+jobs_stock_sold,Ladenmesser abgeholt. {0} Ladenportionen und {1} Schichten verbraucht. Bezahlt an Tag {2}.
+jobs_unavailable,"Öffnungszeiten, freie Schichten und Material prüfen"
+jobs_balances,Kasse zu Beginn: {0} · nach Abholung: {1}
+jobs_stock_today,Messer unlackiert {0} · jetzt {1} zahlen · heute {2} erhalten
+jobs_stock_tomorrow,Messer unlackiert {0} · jetzt {1} zahlen · morgen {2} erhalten. Zweiter Durchgang: {3} zusätzlich für zwei weitere Portionen und die morgige Schicht.
+jobs_need_advance,Für Ladenware sind mindestens 4 Credits Vorschuss nötig. Die Hafenarbeiterin bringt Messer und Lack mit.
+jobs_pickup_missing,Abholung offen. Lege das vereinbarte Messer vor Ladenschluss wieder ins Lager und nimm laufende Angebote zurück.
+jobs_pickup_loading,Abholung wartet auf den Ladenbestand.
+jobs_retry,Abholung erneut versuchen
+jobs_legacy_unverified,"Zahlung nicht belegbar. Archiviere den Auftrag, um den Kassenstand zu behalten und im nächsten Zyklus neu zu buchen."
+jobs_archive,Ungeklärten Auftrag archivieren
+jobs_archived,Alter Auftrag archiviert. Kasse und Bestand erhalten.
+sample_book,Musterbuch
+sample_reference,Bezahltes Muster · Tag {0}
+sample_empty,Hier erscheint das Muster deines ersten abgeschlossenen Auftrags.
+sample_page,Muster {0}/{1} · unterschrieben an Tag {2}
+sample_recipe,{0} · Abnutzung {1} · Musterstartwert {2}
+sample_older,Vorheriges Muster
+sample_newer,Nächstes Muster
+return_worker,Hafenarbeiterin · passende Brechstange
+return_signed,Auftrag für Tag {0}. Zur Vorschau auf meine Brechstange ziehen oder die Stange auswählen.
+return_crowbar,Brechstange · mit meinem Messer vergleichen
+return_band,Originales Farbband
+return_full,Ganzen Schaft lackieren
+return_clip,Klemme ansetzen · rotes Band erhalten
+return_terms,"Meine Brechstange und zwölf Portionen Hafentürkis. Weißt du noch, mein Messer von Tag {0}? Das Muster zeigt: {1}. Für Türkis zahle ich {2}, für dieselbe Ausführung {3} extra. Zieh die Verbrauchskosten ab."
+return_options,"Ein Durchgang kostet acht Portionen und 4 Credits, Abholung an Tag {0}. Zwei kosten zwölf Portionen und 8 Credits, Abholung an Tag {1}. Jeder Durchgang belegt einen Tag."
+return_collected,Brechstange abgeholt · {0} Kundenportionen · {1} Schichten · bezahlt an Tag {2}.
+return_withdrawn,Die Hafenarbeiterin behält ihre Brechstange. Auftrag ohne Zahlung beendet.
+restore_owner,Standbetreiberin · alten Lack erhalten
+restore_piece,Meine abgenutzte Brechstange mit Farbverlauf
+restore_terms,"Die Hafenarbeiterin schickt mich. Hier sind meine alte Brechstange mit Farbverlauf und zwölf Portionen Hafentürkis. Für einen türkisen Schaft zahle ich {0}, für den alten Lackfleck am Haken {1} extra. Für den Grundpreis ist auch einfarbig in Ordnung. Verbrauch bei Abholung abziehen."
+restore_before,Anlieferung · abgenutzter Farbverlauf
+restore_patch,Alten Farbverlauf abdecken
+restore_uniform,Ganzen Schaft neu lackieren
+restore_collected,Brechstange abgeholt · {0} Kundenportionen verbraucht · {1} Schichten · bezahlt an Tag {2}.
+restore_withdrawn,Die Standbetreiberin nimmt ihre Brechstange zurück. Keine Zahlung fällig.
+palette_title,Lackierer im Ruhestand · Mischeinsatz
+palette_intro,Probier meinen Einsatz mit diesen beiden Dosen. Wähle das Verhältnis und prüfe das Gehäuse vor dem Mischen. Diese Reste bekommst du einmal pro Spielstand.
+palette_bid,Der Kunde nimmt beide Mischungen und bevorzugt dunkles Safarinetz. Mischen belegt einen Werkstatttag. Den gedeckten Preis am Lackiertag findest du in der Auftragsmappe.
+daily_walkin,Laufkundschaft · mein Teppichmesser lackieren
+daily_supplied_owner,Der Kunde bringt Werkstück und Lack mit. Verbrauchskosten werden vom Lohn abgezogen.
+daily_palette_owner,Der Kunde bringt das Gehäuse. Verwende Lack aus deiner Mischdose.
+daily_shop_owner,Verkaufe dein eigenes Messer mit Ladenlack. Verbrauchsmaterial bei Arbeitsbeginn bezahlen.
+daily_offer,Ein Durchgang bringt {1}. Für „{0}“ gibt es {2}. Auftragslimit {3}.
+daily_today,Ein Werkstatttag. Abholung an Tag {0}.
+daily_extended,Der Käufer bestellt einen zweiten Durchgang. Beide Werkstatttage bis zur Abholung an Tag {0} belegen. Höchstzahlung {1}.
+daily_service_cash,Auftragslimit {0} · Kunde zahlt {1} · Verbrauch abgezogen {2} · Kasseneingang {3}.
+daily_stock_cash,Auftragslimit {0} · Kunde zahlt {1} · heute vorstrecken {2} · Kasseneingang bei Abholung {3}.
+daily_margin,Warenwert {0} + Ersatzlack {1} + Verbrauch {2}. Betriebsgewinn {3}.
+pair_daily_terms,"Auftragslimit {0} · Paar {1} + Musterzuschlag {2} = {3} an Tag {4}. Unterschiedliche Abnutzungsstufen bringen 18 extra, die genaue Wiederholung eines vereinbarten Kontrastmusters weitere 18. Der Einkauf hat ein eigenes Budget."
+pair_daily_margin,Warenwert im Istzustand {0} + Ersatzlack {1} + Verbrauch {2}. Gewinn {3} vor Lehrenkosten bzw. {4} mit einmaliger Miete.
+palette_lots,"Vorrat · Safarinetz: {0} Portionen, Unreinheit 0,1000 · Elite-Bauweise: {1}, Unreinheit 0,3800"
+palette_dark,Dunkles Netz · 4 + 4
+palette_light,Helles Netz · 6 + 2
+palette_recipe,{0} · {1} Netz + {2} Elite → 6 Portionen · Unreinheit {3} · Abnutzung nach einmaligem Auftrag {4}
+palette_piece,Glock-Gehäuse
+palette_mix,Sechs Portionen mischen · belegt Tag {0} · gebührenfrei
+palette_busy,Warte auf eine freie Schicht bei geöffnetem Laden. Schließe den laufenden Auftrag ab oder tritt vor dem Mischen zurück.
+palette_jar,Mischdose · {0} · noch {1} Portionen
+palette_owner,Lackierer im Ruhestand · mein Gehäuse lackieren
+palette_terms,Das Gehäuse bringe ich mit. Nimm deine Charge {0}. Ich zahle {1} und für diese Farbe {2} extra. Zieh den Verbrauch bei Abholung ab. Der Rest bleibt in deiner Dose.
+palette_signed,Termin an Tag {0}. Ziehe die Mischung auf mein Gehäuse oder wähle es zur Vorschau.
+palette_inputs,Aus der Mischdose · {0} Portionen · {1} Schichten · Abnutzung {2} · Abholung Tag {3}. Ohne Vorschuss.
+palette_collected,Gehäuse abgeholt · {0} Portionen der Mischung · {1} Schichten · bezahlt an Tag {2}.
+palette_withdrawn,Der Lackierer behält das Gehäuse. Auftrag ohne Zahlung beendet.
+jig_title,Lackierer im Ruhestand · Drucklehre
+jig_pick,Wähle ein unlackiertes Teppichmesser aus dem Bestand als erstes Stück des passenden Paars.
+jig_pattern,Stationsstreifen · breit und schmal
+jig_proof,Tag {0} · 4 Portionen Hafentürkis + {1} Credits für Druckfarbe und Verbrauch · eine Schicht. Das Messer bleibt im Laden.
+jig_terms,Bis Tag {0} mieten oder für diesen Spielstand kaufen. Beim Übernehmen wird sofort abgebucht. Der Druck wird getrennt bestätigt.
+jig_rent,Mieten · {0} Credits
+jig_buy,Kaufen · {0} Credits
+jig_owned,Diese Lehre gehört deinem Laden.
+jig_until,Miete bezahlt bis Tag {0}.
+jig_balance,Kasse {0} · Hafentürkis {1} Portionen
+jig_apply,Streifen auf dieses Messer drucken
+jig_done,Gedruckt an Tag {0} · Kasse {1} · Hafentürkis übrig: {2} Portionen
+pair_title,Stationssammler · Paar reservieren
+pair_pick_cutter,Wähle ein eigenes Teppichmesser. Ein unlackiertes braucht eine Schicht. Ein fertiges mit Stationsstreifen zählt sofort.
+pair_pick_knife,Passendes Küchenmesser wählen. Die drei Griffnieten und die Klinge bleiben blank.
+pair_empty,Kein passendes Stück für diese Hälfte. Prüfe Ladenbestand und laufende Angebote.
+pair_cutter,Teppichmesser Nr. {0} · Abnutzung {1}
+pair_knife,Küchenmesser Nr. {0} · Abnutzung {1}
+pair_terms,Ein Budget von {0} · Paarpreis {1} + Kontrastbonus {2} = {3} an Tag {4}. Der Sammler und der Einkauf haben getrennte Budgets.
+pair_inputs,Schichten: {0}. Türkis: {1} Portionen. Jetzt {2} für Verbrauch zahlen. Unlackierte Stücke geschätzt: {3} und {4}.
+pair_keep,Nr. {0} und Nr. {1} gehören bis zur Abholung dir. Der Sammler nimmt beide gegen eine Zahlung. Bei verpasster Abholung entfallen Erlös und eingesetztes Material.
+pair_polish,Küchenmesser gleichmäßig lackieren
+pair_rub,Küchenmesser für Abnutzungskontrast anschleifen
+pair_short_lease,Die Miete endet vor der zweiten Schicht. Nimm ein fertiges Stück oder buche einen späteren Zyklus.
+pair_short,"Prüfe Schichten, Mietdauer, Kasse und Türkisvorrat."
+pair_confirm,Paar reservieren und Bearbeitung starten
+pair_paid,Sammler zahlte einmal {0} · Auftragsrest {1} · Messer Nr. {2} und Nr. {3} abgeholt.
+pair_returned,Ohne Zahlung geschlossen. Kein Paar abgeholt. Nr. {0} und Nr. {1} sind wieder frei.
+pair_pending,Für Tag {0} reserviert · {1} für beide. Nr. {2} und Nr. {3} bereithalten. Rücktritt verbraucht den Termin dieses Zyklus.
+pair_book,Stationsauslage · passende Paare
+wilde_name,Camo Crafter
+wilde_terms,"Auftragsmappe, Schild, Lackierwanne und Karte des Lacklieferanten liegen am hinteren Tresen. Öffne die Wanne, um den Vorrat zu sehen. Sie enthält anfangs 8 Portionen Hafentürkis."
+wilde_open,Zu Wilde · Lackierlizenz
+licence_subtitle,Gewerbelizenz für Lackierarbeiten
+licence_gate,"Lackierte Waren kannst du am Tresen handeln. Wildes Lizenz eröffnet Aufträge, Werkstattgeräte und Lacklieferanten."
+licence_sign,Leuchtschild der Lackierwerkstatt
+licence_sign_desc,Leuchtschild der Einstiegsstufe. Stelle es als Gewerbenachweis ins Schaufenster.
+licence_kit,Tragbare Lackierwanne
+licence_kit_desc,"Öffne die Wanne, um deinen Vorrat an Hafentürkis zu sehen. Ein neuer Laden beginnt mit 8 Portionen. Klicke im Fenster auf ? für das Handbuch."
+licence_claim_sign,Werkstattschild abholen
+licence_claim_kit,Handwerkzeug abholen
+sign_delivered,Das Werkstattschild ist im Ladenbestand.
+kit_delivered,Das Handwerkzeug ist im Ladenbestand.
+licence_owned,Diese Ausrüstung steht schon im Laden oder im Schaufenster.
+licence_full,Die Ausrüstung wartet beim Schreibwarenladen der Station. Für das Schild 4 × 2 oder das Werkzeug 4 × 3 Felder freimachen und dort abholen.
+licence_records,Vorhandene Ladenunterlagen öffnen
+licence_news,Frag Wilde nach einer Werkstattlizenz.
+window_title,Verkaufsauslage
+window_queue,Warteschlange: {0} von {1} Besuchern passen zu diesem Stück. Es zählen nur Ankünfte während der heutigen Ausstellung.
+window_repeat_terms,"Ich habe dein Muster von Tag {0} gesehen: {1}. Ich bringe meine Brechstange und zwölf Portionen Türkis. Fürs Lackieren zahle ich {2}, fürs passende Muster {3} extra."
+pair_broker,Alternativtermin · Nr. {0} heute für {1} an den Makler verkaufen
+window_choice,Hänge vor dem Öffnen ein bezahltes Muster für Aufträge im nächsten Zyklus auf. Maklerverkauf und Warenauslage brauchen ein freies Fenster und einen freien Termin.
+window_pin_terms,Das Muster belegt das Fenster für diesen Zyklus. Makler und Warenauslage müssen warten. Ein freier Auftragstermin bleibt für Kundenarbeiten oder Sammlerreservierungen nutzbar.
+window_undo,Muster vor Ladenöffnung abhängen
+window_referral,Ein Kunde fragt nach dem Muster im Fenster.
+window_piece,Auslage Nr. {0}
+window_terms,Üblicher Schätzwert {0}. Maklergarantie {1}. Geeignete Abholung vor Tag {3} bringt {2}.
+window_broker,Für den Aufpreis muss am Ausstellungstag ein passender Kunde kommen und das Stück mitnehmen. Am Folgetag gilt der Mindestpreis. Rücknahme nach Öffnung verbraucht den Termin.
+window_reserve_floor,{0} reservieren · Zahlung bei Abholung nach Ladenöffnung
+window_now,Jetzt an Makler verkaufen · {0}
+window_wait,Stück für Ausstellung reservieren
+window_withdraw,Stück zurückziehen
+window_empty,Für diese Öffnung fehlen passendes lackiertes Stück oder freier Termin.
+window_free,Nächste Auslage ab Tag {0} buchbar.
+window_pin,Muster aufhängen · Aufträge ab Tag {0}
+window_pinned,Das Muster belegt dieses Fenster im laufenden Zyklus. Gewöhnliche Verkäufe und Aufträge mit freiem Termin bleiben möglich. Empfehlungen beginnen an Tag {0}.
+window_receipt,Stück Nr. {0} · {1} · Betrag {2} · Maklerbudget übrig {3}
+window_step_0,ausgestellt
+window_step_1,Mindestpreis vereinbart
+window_step_2,Aufpreis bei heutiger Abholung
+window_step_3,abgeholt und bezahlt
+window_step_4,unbezahlt freigegeben
+pair_asis,"Heutige Schätzwerte im Istzustand: Teppichmesser {0}, Gegenstück {1}. Freie Schichten: {2}."
+dealer_title,Lacktresen und Entlackungswanne
+dealer_absent,Kein Lackhändler am Tresen. Entlackungswanne und Rückgewinnungsdosen stehen bereit.
+dealer_supplier,Lackierer anwesend · Hafentürkis: {0} Portionen · geprüfte Mischung: {1} Portionen · heute eingenommen: {2}. Versiegeltes Türkis am Ladentresen bezahlen.
+dealer_customer,Lackhändler anwesend · Budget {0} · nimmt in diesem Zeitraum noch {1} abgefüllte Portionen · bei diesem Besuch {2} Portionen gekauft.
+dealer_terms,Bis Tag {0}: geprüfter Vorrat {1} Portionen · Lackkäufer nimmt noch {2} Portionen zu je 2.
+dealer_balance,Kasse {0} · Hafentürkis {1}/8 · Probemischung {2}/6
+dealer_jar,Rückgewinnungsdose {0}/4 · {1} · Unreinheit {2}
+dealer_Buy,Vier Portionen Hafentürkis am Ladentresen ansehen
+dealer_Sell,4 Portionen Hafentürkis verkaufen · 8 erhalten
+dealer_BuyBlend,4 Portionen deiner geprüften Mischung kaufen · 12 zahlen
+dealer_BorrowJar,Rückgewinnungsdose für vier Portionen · Pfand 2
+dealer_ReturnJar,Leere Dose zurückgeben · 2 zurück
+dealer_SellReclaim,Rückgewonnenen Lack verkaufen · 2 je abgenommener Portion
+dealer_Refine,2 Portionen Alttürkis gegen 1 Portion geprüftes Türkis
+dealer_done,Handel verbucht. Neuer Stand unten.
+dealer_unavailable,Kein Handel. Prüfe Kasse und Dosenplatz oder warte auf das nächste Angebot oder eine freie Schicht.
+tray_title,Entlackungswanne · Ladenware wählen
+tray_empty,"Kein frei verfügbares lackiertes Teppichmesser, Brechstange, Küchenmesser oder Versuchsgehäuse vorhanden."
+tray_before,Aktuelle Lackierung
+tray_bare,Nach dem Entlacken
+tray_terms,"Tag {0} · 1 Schicht · Kosten 4. Mit 75 % Wahrscheinlichkeit {1} Portionen zurück, sonst keine. Platz in der Dose: {2}."
+tray_quote,Mit dem Lack verlierst du auch den aktuellen Schätzwert von {0}.
+tray_full,Zur Rückgewinnung brauchst du eine zugeteilte Dose mit Platz für die gesamte Ausbeute derselben Farbe.
+tray_disposal,Entsorgung gewählt. Bis zu {0} rückgewinnbare Portionen gehen verloren.
+tray_keep,Lack zurückgewinnen
+tray_discard,Gesamten abgelösten Lack entsorgen
+tray_strip,Entlacken bestätigen
+tray_done,Stück Nr. {0} wieder blank. {1} Portionen zurückgewonnen. Kasse {2}.
+series_title,Einkauf der Station
+series_candidate,{0} Nr. {1} · Schätzwert {2}\nAbnutzung {3} · {4}
+series_knife,Küchenmesser
+series_cutter,Teppichmesser
+series_no_replacement,Kein weiteres passendes Stück im Regal.
+series_custody,"{0} bleiben im Laden, bis der Käufer sie gemeinsam abholt."
+series_capacity,"Im Einkauf sind {0} von {1} Plätzen frei. Jeder Lieferplatz wird {2} Tage nach Buchung wieder frei. Bei ausgebautem Betrieb gibt es auf den ersten vier Plätzen die volle Druckvergütung, auf den letzten vier je 36 pro Neudruck. Sammler und Depot haben eigene Budgets."
+depot_title,Depotvertrag · Kundenmaterial
+depot_cutters,Zwei Teppichmesser vom Depot · bezahltes Muster
+depot_knife,Ein Küchenmesser vom Depot · bezahltes Muster
+depot_terms,Muster von Tag {0} kopieren. Das Depot stellt drei eigene Rohlinge und 12 Portionen Lack. Von Tag {1} bis {2} täglich eine Gestellschicht. Der Käufer reserviert {3} und zahlt einmal beim Schlafengehen am letzten Tag.
+depot_shift,Garantierter Lohn {0} plus {2} je exklusivem Tag. Bei Turbonutzung entfällt an diesem Tag der Bonus von {2}. Andere Produktion läuft weiter. Höchstbetrag vor Gebühren: {1}.
+depot_power,Die Unterschrift verbraucht 45 Ladepunkte aus Turbobooster Nr. {0}. Er kann während der drei Tage nachladen und nach Abholung wieder verstärken. Andere Turbobooster bleiben verfügbar.
+depot_charge,Einen eigenen Hypertech-Turbobooster auf 45 laden. Im Laden oder eingebaut in einer dortigen Maschine belassen.
+depot_busy,Zu Beginn eines Dreitagezyklus bei freiem Termin und freiem Gestell buchen.
+depot_no_contrast,Benötigt ein bezahltes Paarmuster mit unterschiedlichen Abnutzungsstufen.
+depot_contrast,Auftrag mit Abnutzungskontrast wählen
+depot_standard,Standardauftrag wählen
+depot_confirm,Alle drei einspannen und unterschreiben
+depot_receipt,Fertig {0}/3 · Kundenlack übrig {1}/12 · Laden erhielt {2} · Depotbudget {3}
+series_demand,Der Einkauf kann diese Menge ab Tag {0} erneut finanzieren. Andere Aufträge bleiben möglich.
+series_stale,Die Auswahl hat sich geändert. Für ein neues Angebot die automatische Auswahl wiederherstellen.
+dealer_luxury,Saphir-Altlack · Luxusqualität
+series_collector,Verwittertes Sammlerpaar
+series_sample,Bezahltes Muster mit Stationsstreifen · Tag {0}. Frei verfügbare Ladenware bis je {1} verwenden.
+series_sample_wear,"Abnutzung: Teppichmesser {0} · Küchenmesser {1}. Vorhandene Streifen dürfen um 0,0200 abweichen."
+series_piece,Nr. {0} · Schätzwert {1} · Abnutzung {2} · {3}
+series_print,einmal bedrucken
+series_ready_fee,"Aufschlag auf jeden Schätzwert · {0} für vorhandenen Druck, {1} für Neudruck."
+series_use,vorhandene Lackierung nutzen
+series_skip,Ersatz für Nr. {0} wählen
+series_terms,Käuferbudget {0}. Gesamte Charge: einmalig {1} an Tag {2}. Neue Schichten: {3}.
+series_cost,"Lack: {0} Portionen vom Gestell + {1} aus der Dose + {2} geliefert zu je 3. Zubehör {3}, Verbrauch {4}. Jetzt zahlen: {5}."
+series_hold,"Bestätigen reserviert die Stücknummern und speichert die Auswahl- und Nachfüllregeln. Der Käufer holt die gesamte Charge ab. Bei Storno bleiben bedruckte Ware, ungenutztes bezahltes Material und Lack im Laden."
+series_busy,Bei geöffnetem Laden und freiem Termin im laufenden Zyklus buchen.
+series_stock,Es fehlen {0} passende Stücke. Menge oder Preisgrenze ändern oder Waren beschaffen.
+series_schedule,Die freien Schichten in diesem Zyklus reichen für diese Charge nicht aus.
+series_paint,Es fehlen {0} Portionen Türkis. Dosierte Lieferung zulassen oder Dose nachfüllen.
+series_cash,Für den Vorschuss fehlen {0} Credits.
+series_bid,Alternative für Nr. {0} · der Makler reserviert über diesen Termin {1} zur Abholung während dieser Öffnung.
+series_qty,Chargengröße {0} · ändern
+series_limit,Wertgrenze für Regalware {0} · ändern
+series_feed,Lackquelle · {0}
+series_feed_0,"Gestell, Dose und bezahlte Nachlieferung"
+series_feed_1,nur Gestell und Dose
+series_feed_2,Gestell und bezahlte Lieferung · Dose schonen
+series_card,Anderes bezahltes Musterpaar wählen
+series_lease,"Leihen oder mieten · erster Vertrag gratis, danach 9"
+series_buy,Kombizubehör kaufen: 45 · entspricht fünf Mieten
+series_reset,Wieder günstigste Ware auswählen
+series_confirm,Charge buchen und einplanen
+series_summary,Ladenstücke {0}. Bedruckt {1} von {2}. Abholung an Tag {3}.
+series_state_0,Vertragssumme {0}. Käufer hält noch {1}. Ware für automatische Bearbeitung und Abholung bereithalten.
+series_state_1,Abgeholt und einmalig {0} bezahlt. Käufer behält {1}.
+series_state_2,Angebot über {0} ohne Zahlung beendet. Käufer behält {1}. Ware bleibt im Laden.
+book_name,Auftragsmappe
+book_desc,Öffnet Aufträge und Quittungen deines Ladens. Verlorene Mappen ersetzt der Schreibwarentresen der Station kostenlos. Klicke im Fenster auf ? für das Handbuch.
+book_counter,Schreibwarentresen der Station
+book_claim,Kostenlose Auftragsmappe abholen
+book_collect_hint,Erstausstattung an der hinteren Ladentheke abholen. Verlorene Ausrüstung danach am Schreibwarentresen ersetzen lassen.
+book_owned,Du hast bereits eine Auftragsmappe. Prüfe Inventar und Behälter.
+book_delivered,Die Auftragsmappe liegt im Inventar. Öffne die Mappe mit den türkisen Registern für deine Aufträge.
+book_full,Die Mappe wartet hier. Schaffe 2 × 3 Felder Platz und hole sie ab.
+book_wait,Beende das Verschieben von Gegenständen und kehre bei verfügbarem Inventar zurück.
+book_newspaper_hint,Die aktuellen Lackpreise stehen in der Zeitung.
+book_wait_notice,Deine kostenlose Auftragsmappe wartet. Schaffe 2 × 3 Felder Platz und hole sie nach Ladenschluss am Schreibwarentresen ab.
+visits_title,Schaufenster und Besucher
+visits_display,Lackierte Ware {0} · loser Lack {1}. Werkstattschild {2}. Tägliche Anfragechance bei freiem regulärem Platz: {3}%.
+visits_shown,ausgestellt
+visits_stored,weggeräumt
+visits_next_open,Der Lackierer kommt bei der nächsten Öffnung. Für Lieferanten ist ein eigener Termin reserviert.
+visits_next,Der Lackierer kommt an Tag {0}. Für Lieferanten ist ein eigener Termin reserviert.
+visits_wallet,Besuchsbudget {0} · übrig {1}
+visits_artisan,Lackierer im Ruhestand
+visits_artisan_talk,Ich bringe vier Portionen Hafentürkis mit. Schau am Tresen vorbei. Ich komme alle drei Tage.
+visits_merchant,Lackhändler
+visits_merchant_talk,Ich kaufe versiegeltes Hafentürkis. Öffne deinen Lacktresen für Verkäufe aus der Arbeits- oder Rückgewinnungsdose.
+visits_collector,Lacksammler
+visits_collector_talk,Ich hätte gern deine lackierten Stücke gesehen. Was hast du zu verkaufen?
+visits_refill,Nachfülldose Hafentürkis
+visits_refill_desc,"Versiegelt ausstellen oder verkaufen. Pfandfrei. In der Arbeitsdose mindestens 4 Portionen Platz lassen. Im Hauptinventar doppelklicken, um alle 4 auf einmal einzufüllen."
+visits_today,Der Lackierer steht heute auf der Lieferantenliste.
+crew_title,Aufträge der Wartungscrew
+crew_name,Einkäufer der Wartungscrew
+crew_talk,"Ich komme wegen der Werkzeuge. Öffne die Auftragsmappe, um die Auswahl zu prüfen oder Ersatz anzubieten."
+crew_collector_talk,Ich kaufe lackierte Ware. Die Wartungscrew braucht auch Handwerkzeuge. Budget und Auftrag stehen in deiner Mappe.
+crew_include,{0} Nr. {1} aufnehmen · reguläres Gebot {2}
+crew_exclude,{0} Nr. {1} zurücklegen · reguläres Gebot {2}
+crew_empty,Keine verfügbaren Handwerkzeuge im Ladenregal.
+crew_brief,Zwei Werkzeuge für die Reparaturschicht herrichten. Je fertigem Ladenwerkzeug {0}; für unser Messer {1}. Komplettes Set in {3}: {2}% extra.
+crew_terms,Messer und vier Portionen gehören uns. 4 aus unserem Budget bis zur Übergabe als Pfand zurücklegen. Die Arbeit kostet einen Werkstatttag und 4 aus der Kasse. Gebühr auf Arbeit und Mehrwert: {0}%. Ersatzware zum regulären Gebot.
+crew_sapphire,Saphir
+crew_cool,kühle Lackierung (Hafentürkis oder Saphir)
+crew_available,Dein Besucher hat noch {0}.
+crew_now,Jetzt buchen · heute liefern (Tag {0})
+crew_later,Jetzt buchen · morgen liefern (Tag {0})
+crew_letter,Schriftliche Anfrage annehmen · Abholung an Tag {0}
+crew_refuse,Ablehnen und ähnliche Werkzeuge zeigen
+crew_waiting,Alle drei Tage kommt eine schriftliche Anfrage. Mit einem anwesenden Sammler kannst du heute verhandeln.
+crew_signed,Gebucht an Tag {0} · Abholung Tag {1} · verfügbar {2} + Pfand {3} · Kundenwerkzeug: {4} · eigener Verbrauch {5}
+crew_prepare,Kundenmesser lackieren · 4 Credits und eine Schicht
+crew_client_piece,Kundenmesser
+crew_quote,{0} · brutto {1} · Gewerbegebühr {2} · Kasseneingang {3}
+crew_deliver,{0} übergeben
+crew_fallback,Kundenmaterial zurückgeben und Ersatz anbieten
+crew_receipt,Auftragszahlung {0} − Gebühr {1} = Gutschrift {2}. Verbrauch {3}.
+crew_alternative,Ähnliche Ware Nr. {0} · reguläres Ersatzgebot {1}
+crew_slot_full,Der morgige Abholtermin ist belegt.
+crew_bare,unlackiertes Teppichmesser
+crew_coated_cutter,Teppichmesser in Hafentürkis
+crew_native_receipt,Kauf am Tresen · Kunde zahlte {0}
+crew_returned,Der Kunde nahm sein {0} und {1} ungenutzte Lackportionen zurück.
+crew_returned_used,Der Kunde nahm sein {0} zurück. Sein Lack ist aufgebraucht.
+crew_full,Komplettes Set · {0}
+crew_partial,Teillieferung · {0}
+crew_sub,Ersatz · {0}
+crew_tomorrow_terms,Für das vollständige Set in {1} gibt es morgen {0}% extra.
+crew_other,Weitere Werkstattaufträge
+crew_settled_days,Unterschrieben an Tag {0} · vereinbarte Abholung Tag {1}
+crew_article,Für zwei echte Saphirwerkzeuge mit Fälligkeit während dieser Marktlage zahlt die Wartungscrew {0}% Setbonus.
+attended_offer,Kunde am Tresen an Tag {0} · Abholung Tag {1} · Budget {2}. Bei Annahme wird der Bruttobetrag reserviert. Für morgen wird ein Rückkehrplatz belegt.
+attended_wait,Anfrage Tag {0} · Abholung Tag {1} · anwesender Käufer hat {2}. Buchung nur mit zahlungsfähigem Lackkunden am Tresen und freiem Abholtermin.
+attended_pickup,Ich komme wegen unseres Werkstattauftrags. Öffne bitte die Auftragsmappe.
+attended_receipt,Am Tresen an Tag {0} · Abholung Tag {1} · noch reserviert {2} · Käufer zahlte {3} · Restbudget {4}.
+attended_alternative,Der Käufer hat noch {0}. Biete ähnliche Waren am Tresen zum regulären Preis an.
+attended_purchase,Letzter Ersatz Nr. {0} · für Ersatz ausgegeben {1} · Restbudget {2}.
+enamel_title,Mischplatz für Hafentürkis
+enamel_market,"Übliches Händlergebot: {0} je geprüfter Portion, Verkaufsgebühr {1}%. Für losen Lack gilt ein gemeinsames Limit von vier Portionen je drei Tage."
+enamel_transferred,Zuletzt in die Arbeitsdose gefüllt: {0} Portionen mit Pigment- und Binderkosten von {1}. Keine Barzahlung.
+enamel_missing_kit,"Bringe die lizenzierte Ausrüstung in den Laden, um Pigment zu verarbeiten oder das Sieb einzubauen. Ersatz erhältst du am Schreibwarentresen."
+enamel_supply_hint,Der Lackierer bringt pro Besuch vier Portionen Trockenpigment. Zwei kosten 3.
+enamel_name,Geprüftes Hafentürkis
+enamel_buyer,Lackhändler: Budget {0} · Restbedarf an losem Lack {1} · {2} geprüfte Portionen für {3} gekauft.
+enamel_stores,Trockenpigment {0}/4 · geprüfter Lack {1}/{2} · Materialwert in der Dose {3} · Kasse {4}.
+enamel_basic,Handsieb · zwei Portionen pro Schicht. Jede vierte ist zu grob und geht verloren. Binder kostet 2 pro Zweierportion.
+enamel_meter,"Dosiersieb eingebaut · bis zu vier Portionen pro Schicht, auch grobes Pigment nutzbar. Binder kostet 1 pro Zweierportion."
+enamel_source,Lackierer am Tresen: {0} Portionen vorrätig. Zwei kosten 3. Eine leere Pfanddose fasst vier Portionen.
+enamel_buy,{0} Pigmentportionen für {1} kaufen
+enamel_sold_out,Pigment bei diesem Besuch ausverkauft.
+enamel_feed_full,Das Trockenfach ist voll.
+enamel_feed_funds,Zwei Pigmentportionen kosten 3. Das Geld reicht nicht.
+enamel_install,Dosiersieb für {0} fest einbauen
+enamel_incompatible,Die Pfanddose enthält Altlack. Vor dem Befüllen verkaufen oder aufbereiten.
+enamel_full,Die Charge passt nicht hinein. Verkaufe Lack oder gieße etwas in die Arbeitsdose.
+enamel_recipe,Diese Schicht: {0} Portionen Pigment und {1} Credits für Binder. {2} geprüfte Portionen abfüllen; {3} grobe Portionen gehen verloren. Handbetrieb.
+enamel_mix,Sieben und Dose füllen
+enamel_bid,Händlerbudget {0}. Für {1} Portionen: brutto {2} · Gebühr {3} ({7}% vom Brutto) · Kasseneingang {4} · Herstellung {5} · Gewinn {6}.
+enamel_sell,{0} geprüfte Portionen verkaufen
+enamel_hold,Der Lack bleibt in deiner Dose. Ein anwesender Lackhändler kauft nach Budget und Restbedarf. Eine versiegelte Nachfülldose im Schaufenster lockt Händler an.
+enamel_pour,{0} Portionen in die Arbeitsdose füllen
+enamel_receipt,Letzter Verkauf: {0} Portionen · bezahlt {1} · Gebühr {2} · Pigment und Binder {3} · Betriebsgewinn {4}. Ausrüstung und rückzahlbares Pfand separat.
+shelf_name,Vorratsdose Hafentürkis
+shelf_desc,"Geprüfter Lack aus eigener Herstellung. Im Schaufenster lockt er Lackhändler an. Dose öffnen, um Inhalt und Pfand zu sehen."
+shelf_contents,Dose Nr. {0} · {1}/4 geprüfte Portionen · Herstellung {2} · rückzahlbares Dosenpfand {3}.
+shelf_hint,Geprüften Lack für Auslage oder Verkauf abfüllen. Ausgestellte Dosen bleiben dein Eigentum. Eine Probe kann Bestellungen über bis zu vier weitere abgefüllte Portionen anziehen. Regalware wird nach Dosennummer verkauft.
+shelf_stock,Im Regal: {0} geprüfte Portionen · Kosten {1} · Dosenpfand {2}. Leerdosen werden beim nächsten Abfüllen wiederverwendet.
+shelf_pack,{0} Portionen fürs Regal abfüllen · Pfand {1}
+shelf_quote,Budget {0} · {1} Portionen für {2} · Gebühr {3} · Kosten {4} · Gewinn {5} · unverkauft {6}. Die Dosen bleiben bei dir.
+shelf_sell,{0} Portionen aus {1} Regaldosen verkaufen
+shelf_displayed,"Dose ins Ladeninventar stellen, um Lack zu verkaufen oder umzufüllen oder das Leergut zurückzugeben."
+shelf_manage,Zum Gebrauch oder Verkauf in die Werkstattdose umfüllen. Leerdosen gegen Pfand zurückgeben.
+shelf_unpack,{0} Portionen zurück in die Werkstattdose füllen
+shelf_return,Leere Dose für {0} zurückgeben
+enamel_screen_compare,Dosiersieb · Portionen je Schicht 2 → 4 · Ausbeute je vier Portionen 3 → 4 · Binderkosten je vier Portionen 4 → 2.
+shelf_no_room,Schaffe im Laden Platz für die Dose. Lack und Pfand liegen noch am Mischplatz.
+mixer_name,Kreislauf-Mischmodul
+mixer_desc,In die Werkzeugwanne einbauen. Rezept aus einer vollen Dose geprüftem Hafentürkis speichern. Der Mischer kauft Trockenpigment beim anwesenden Lackierer und befüllt zwei Vorratsdosen.
+mixer_tray,Hypertech-Schmuggler · Lackierzubehör
+mixer_offer,Ein Kreislauf-Mischmodul für {0}. Kasse {1}. Schließen für den Haupttresen. Während des Besuchs über die Auftragsmappe erneut aufrufbar.
+mixer_buy,Mischmodul kaufen
+mixer_sold,Bei diesem Besuch verkauft
+mixer_delivered,"Ins Ladeninventar geliefert. Modul benutzen, um es in die Werkzeugwanne einzubauen."
+mixer_unavailable,Kasse prüfen und vor dem Kauf Platz für das Modul schaffen.
+mixer_fit,In die Werkzeugwanne einbauen
+mixer_reference_hint,"Rezept aus einer vollen, selbst abgefüllten Dose Hafentürkis im Regal oder im Schaufenster speichern. Alle vier Portionen bleiben darin."
+mixer_save,Rezept für Hafentürkis aus Dose Nr. {0} speichern
+mixer_terms,Muster Nr. {0} · zwei Füllungen. Je geeignetem Lieferbesuch vier Pigmentportionen für {1} und Motorladung für {3} kaufen; Binder für {2} und eine Schicht einsetzen. Leere Regaldose verwenden oder {4} Pfand hinterlegen. Je Füllung vier geprüfte Portionen. Die Auslage bleibt stehen.
+mixer_status,Vorgemerkte Dosen: {0} · letzter Durchgang an Tag {1}.
+mixer_not_started,Vorgemerkte Dosen: {0} · noch kein Durchgang.
+mixer_queue,Zwei automatische Füllungen freigeben
+mixer_cancel,Übrige Füllungen stornieren
+mixer_retry,Lieferung erneut versuchen
+mixer_wait,"Auftrag bleibt offen. Benötigt werden Werkzeugwanne, vier Pigmentportionen vom Lieferanten, Bargeld, eine freie Schicht und Platz für eine Dose."
+case_name,Transportkiste für Hafentürkis
+case_desc,Mehrwegkiste für vier normale Dosen oder mit Dosierkopf bis zu zwölf kleine Konzentratdosen. Für Verkaufskonditionen öffnen oder als Muster ausstellen.
+case_display_space,Ins erste Schaufenster (7 × 5) passt die Musterkiste (6 × 4) allein. Schild dafür einlagern. Schaufenstererweiterung I (Grundpreis 200) bietet 8 × 6 Felder für Kiste und Schild (4 × 2). Das Schild lockt mehr Besucher an. Das Muster bestimmt das Großhandelsbudget.
+case_concentrate,Industrielles Hafentürkis-Konzentrat
+case_concentrate_lot,Kiste Nr. {0} · {1} · {2}/12 Kleindosen · {4} · {6} · Warenkosten {3} · Pfand {5}
+case_line_offer,Für {0} baut der Lackierer Dosierkopf und dreibahnige Packführung ein. Eine Schicht füllt bis zu zwölf kleine Konzentratdosen. Voraussetzung ist ein bezahlter Verkauf in Gewerbequalität.
+case_line_fit,Dosierkopf und Einbau bezahlen
+case_line_unlock,"Großhandelsware in Gewerbequalität mit gespeichertem Mischrezept verkaufen, um den Dosierkopf beim Lackierer freizuschalten."
+case_line_hint,"Großvorrat: {0} Bündel. In der Verkaufskiste Qualität und Dauerauftrag wählen. Zuerst in einer Kiste ein Konzentratmuster herstellen, Auftrag zurücknehmen und Kiste ausstellen. Zweite Kiste für den Verkauf freigeben. Konzentratmuster locken Tourenkäufer auf freie reguläre Plätze."
+case_line_shell,Leere Transportkiste leihen · Pfand {0}
+case_line_grade,Nachfüllauftrag für {0} einrichten
+case_line_terms,"Kiste Nr. {0} · {1}. Pro Dose: {2} Viererbündel zu je 6, Binder {3}, Strom {4}. Übliches Bruttogebot {5} pro Dose. Bruttomindestpreis und Zielbestand festlegen. Je Füllung eine freie Schicht. Bei Lieferbesuchen Rohstoff für bis zu drei Schichten kaufen. Gebühr bei Buchung festgelegt. Muster und nicht angebotene Ware bleiben dir."
+case_line_authorize,Bis zu diesem Bestand auffüllen · {0}
+case_line_active,Dauerauftrag für Nr. {0} · {1} · Mindestpreis brutto {2} · Ziel {3} Dosen · Rohstoffvorrat {4} Bündel
+case_line_reserved,Für diese Kiste gilt der Dauerauftrag. Zum Behalten des Inhalts oder Einlösen des Leergutpfands Auftrag zurücknehmen.
+case_line_cancel,Auftrag für Kiste Nr. {0} zurücknehmen
+case_line_retry,Diese Schicht erneut starten
+case_line_bid,Heutige Tour: bis zu {1} Kleindosen Konzentrat zu je {0}. Käufer hat noch {2}. Bei fehlender oder zurückgezogener Kiste kann eine angebotene Kiste derselben Qualität einspringen.
+case_line_greeting,"Ich habe bis zu {0} Konzentratdosen aus deiner benannten Kiste bestellt. Fehlt sie, kannst du mir eine andere angebotene Kiste derselben Qualität zeigen."
+case_substitute,Kiste Nr. {0} anbieten · {1} Dosen für {2} brutto
+case_line_spend,"Je Dose Zielbestand sind beim Lieferbesuch bis zu {0} für drei Schichten Rohstoff freigegeben, dazu {1} Verarbeitung je gefüllter Dose. Eine unvollständige Musterkiste begrenzt die Bestellmenge."
+case_title,Lackgroßhandel
+case_buyer,Lackgroßhändler der Station
+case_buyer_talk,"Ich nehme bis zu vier Dosen wie die im Schaufenster, wenn der Preis stimmt und mein Geld reicht."
+case_unlock,Für den Großhandel acht geprüfte Portionen verkaufen. Bisher bezahlt: {0}/8.
+case_standard,Hafentürkis · Standardqualität
+case_commercial,Hafentürkis · Gewerbequalität
+case_lot,Kiste Nr. {0} · {1} · {2}/4 Dosen · {4} · {6} · Warenkosten {3} · rückzahlbares Pfand {5}
+case_single_floor,Einzelangebot ab {0}/Dose
+case_single_off,Kein Einzelangebot
+case_repeat_floor,Dauerauftrag ab {0}/Dose
+case_repeat_off,Kein Dauerauftrag
+case_supply,Trockenpigment im Laden: {0}/16. Am Tresen lieferbar: {1} Portionen. Sackpreis {2}.
+case_buy,Einen Sack mit 16 Portionen kaufen
+case_equipment,"Kreislaufmischer einbauen und Rezept aus einer vollen Dose Hafentürkis speichern, um Säcke zu verarbeiten."
+case_recipe,{0} · 16 Portionen in einer gemeinsamen Schicht → vier Dosen zu 4 Portionen. Binder {1} · Motorstrom voraus {2} · üblicher Preis ab {3} je Dose · neues Kistenpfand {4}.
+case_pack,Mischen und packen: {0}
+case_wait,Gespeichertes Rezept prüfen und Platz im Laden schaffen. Der Rohstoff bleibt bis zum Packen im Laden.
+case_instruction,"Muster ausstellen und Mindestpreis brutto je Dose setzen. Reguläre Käufer nehmen nach Kistennummer bis zu vier bezahlbare Dosen. Tourenkäufer holen die bei Öffnung vereinbarte Menge aus der gebuchten Kiste. Die Gebühr steht ab Buchung fest. Das Muster bleibt, Leerkisten bringen Pfand zurück."
+case_receipt,Tag {0}: {1} · {2} Dosen · Käufer zahlte {3} · Gebühr {4} · Herstellung {5} · Gewinn {6} · Restbudget {7}.
+case_sample,Ausgestellte Ware ist geschützt. Zum Anbieten oder Zurückziehen ins Ladeninventar stellen. Dort gilt ein bestehender Mindestpreis wieder.
+case_list,Kiste anbieten · mindestens {0} je Dose
+case_unlist,Kiste vom Verkauf zurückziehen
+case_refund,Leerkiste für {0} zurückgeben
+case_paid,Großhändler holte {0} Dosen für {1} ab. Kasseneingang nach Gebühren: {2}.
+case_wallet,"Anwesender Käufer: {0} Credits · Gebot {1} je Standarddose oder {2} je Gewerbedose, sofern bei Öffnung bestellt."
+case_custom_hint,Eigener Mindestpreis brutto je Dose (positive ganze Credits)
+case_custom_list,Kiste zum eingegebenen Mindestpreis anbieten
+
+rank_sign_desc,Silberne Doppelmarke. Das ausgestellte Leuchtschild lockt Kunden an. Auch eingelagert gilt der Gesellensatz weiter.
+rank_registered,Registriert
+rank_skilled,Geselle
+rank_paid,belegt
+rank_pending,offen
+rank_progress,{0} · neue Angebote {1}% Gebühr | Gewinntage {2}/3 · bezahlter geprüfter Lack oder abgenommenes Kundenstück: {3}. Gesellen erhalten acht Pigmentportionen je Lieferbesuch.
+rank_fees,Brutto {0} · Gebühr auf {1} × {2}% = {3} · Kasseneingang {4} · Betriebsgewinn {5}.
+rank_master,Meister
+rank_master_progress,"{0} · neue Angebote {1}% Gebühr | Meisterprüfung: {2}/8 Gewinntage, davon {3}/2 mit bezahltem geprüftem Lack oder abgenommener Kundenarbeit. Als Meister locken Schild und Auslage zahlungskräftige Stammkunden an."
+master_sign_desc,"Goldene Krone. Schild mit Lackmuster ausstellen, um zahlungskräftige Stammkunden anzuziehen. Auch eingelagert gilt der Meistersatz weiter."
+master_paint_regular,Lackhändler · Stammkunde
+master_craft_regular,Werkstattstammkunde
+master_paint_greeting,Ich nehme wie immer den Lack. Heute habe ich mehr Geld dabei.
+master_craft_greeting,Für lackierte Ware wie das Stück in deinem Schaufenster habe ich heute mehr Geld dabei.
+depot_energy_margin,Brutto und Gebührenbasis {0} · {1}% Gebühr = {2} · {8}: {3}. Vertragsabschluss kostet 0 Credits und {4} gespeicherte Ladepunkte. Bei {5} Credit je Punkt liegt der geschätzte Gewinn bei {6}. {7}
+depot_day_counts,Bei Bezahlung zählt diese Marge als Gewinntag.
+depot_day_excluded,Diese Marge zählt nicht als Gewinntag.
+depot_shared_estimate,"Bei drei geteilten Schichten: Bruttogebot {0}, Kasseneingang {1}. Geschätzter Gewinn mit Ladekosten: {2}."
+depot_cash_quote,voraussichtlicher Kasseneingang
+depot_cash_received,Kasseneingang
+gift_wait,Schaffe auf der hinteren Theke Platz für die übrige Ausrüstung.
+gift_delivered,An die hintere Ladentheke geliefert: {0}.
+slip_see,Auftrag ansehen
+slip_greeting,Heute · Teppichmesser und türkiser Lack gehen auf mich. Bitte lass den orangefarbenen Streifen stehen.
+slip_stock,Ware anbieten
+slip_stock_hint,Nahkampfwaffen am Ladentresen.
+slip_stock_scope,Ich kaufe Nahkampfwaffen und habe noch {0}. Leg mir eine auf den Tresen.
+slip_heading,{0} · heute abholen · Tag {1}
+slip_keep,Streifen bleibt · ganz lackieren
+slip_full,Ganzer Griff gewählt · Streifen erhalten
+slip_money,Zahlung {0} · Verbrauch {1} · Gebühr {2} · netto {3}
+slip_sign,Auftrag annehmen
+slip_decline,Lagerware anbieten
+slip_start,In der Wanne beginnen
+slip_apply,Einmal lackieren
+slip_deliver,Übergeben und kassieren
+slip_filed,Kundenmesser · Tag {0}
+slip_paid,Bezahlt · netto erhalten {0}
+slip_records,Termine und Archiv
+slip_empty,Keine Abholung vereinbart
+slip_no_stock,Keine passende Ware im Regal.
+slip_bid,{0} · aktuelles Gebot bis {1}
+slip_trade,Zum Ladentresen
+slip_settings,Werkstattoptionen
+slip_worker,Hafenarbeiterin
+slip_referral_greeting,Ein Freund schickt mich. Messer und Lack habe ich mitgebracht. Kannst du den orangefarbenen Streifen erhalten?
+slip_signature,Gewerbestatus
+slip_status,Werkstattlizenz · {0}
+slip_licensed,Werkstatt lizenziert
+slip_unlicensed,Werkstatt ohne Lizenz
+slip_left,Der Kunde hat den Tresen verlassen.
+slip_ready,Lackiert und abholbereit.
+form_unsigned,OFFEN
+form_signed,SIGNIERT
+form_ready,ABHOLBEREIT
+form_paid,BEZAHLT
+form_index,ARCHIVIERT
+form_property,Messer und Lack vom Kunden. Abholung heute.
+form_returned_goods,Messer zurückgegeben. Zahlung erhalten.
+form_quote,Brutto {0} − Verbrauch {1} − Gebühr {2}
+form_account,Preis {0} + Trinkgeld {1} − Verbrauch {2} − Gebühr {3}
+form_net,Netto {0}
+form_received,Erhalten {0}
+form_cancel,Auftrag stornieren
+form_open_job,Tag {0} · gebuchten Auftrag öffnen
+form_archive_row,Tag {0} · Messer bezahlt · netto {1}
+form_old_sample,Tag {0} · Muster archiviert · Abnutzung {1}
+form_appointments,Kundentermine
+bench_loaded,Spritzbereit
+bench_coated,Lackiert
+bench_handed,Übergeben
+bench_idle,Wanne bereit
+bench_cup_full,Farbbecher · Hafentürkis vom Kunden
+bench_cup_empty,Farbbecher · leer
+bench_reserve,Ladenvorrat · {0}/8
+bench_clip,Klemme sitzt · Streifen bleibt
+bench_no_clip,Ohne Klemme · ganzer Griff
+bench_collected,Messer abgeholt
+bench_no_piece,Kein Werkstück eingelegt
+bench_handover,Abholschein öffnen
+bench_receipt,Quittung öffnen
+form_page,Seite {0}/{1}
+form_prev,Zurück
+form_next,Weiter
+form_signed_note,Ein Durchgang · noch unbezahlt
+form_filed_note,Kasse {0} → {1}
+form_archive_tab,Archiv
+form_current_tab,Aktueller Auftrag
+form_no_files,Noch keine Quittungen archiviert.
+wb_shelf,Werkstück auf der Werkbank
+wb_preview,Lackierung ansehen
+wb_office,Auftragsstelle
+wb_series,Serieneinkauf
+wb_depot,Depotverträge
+wb_mix,Lack mischen
+wb_strip,Lack und Entlackung
+wb_palette,Mischpalette
+wb_jig,Drucklehre
+desk_date,Tag {0}
+agenda_0,Heute
+agenda_1,Demnächst
+agenda_2,Erledigt
+agenda_no_future,Keine weitere Abholung vereinbart.
+agenda_due,Tag {0} · {1}
+album_wear,Abnutzung {0}
+desk_units,Gesucht · {0} Stück
+desk_budget,Käuferbudget · {0}
+desk_no_buyer,Kein Käufer am Tresen
+desk_stock,Passende Regalware · {0}
+desk_display_value,Auslagewert · lackierte Ware {0} / loser Lack {1}
+desk_forecast,Bei freiem Platz\nAnfrage: {0}%
+desk_referral_pending,"Ein Kunde schickt dir Arbeit, falls ein Platz frei ist."
+desk_referral_full,Heute ist alles belegt. Die Empfehlung muss warten.
+desk_referral_unavailable,Heute keine neue Arbeit. Die Empfehlung wartet.
+desk_seats,Reguläre Plätze bei Einteilung frei · {0}
+desk_before_seats,Die freien Plätze für heute stehen noch nicht fest.
+desk_arrived,Eingetroffen · {0}
+desk_queued,Vorgemerkt · {0}
+desk_no_visit,Heute kein Fachkäufer vorgemerkt.
+desk_pick,Regalware wählen
+agenda_no_settled,Keine abgeschlossenen Aufträge archiviert.
+desk_sign,Schild · {0}
+desk_request,Werkzeugbestellung
+desk_for_pickup,Übergabe offen
+desk_substitution,Sieht sich Ladenware an
+desk_receipted,Abrechnung
+proof_title,Probe am Werkstück
+proof_receipt,Fertiges Werkstück
+proof_reserve,Ladenlack · {0}/{1} Portionen
+proof_cost,Bei Bestätigung: {0} Portionen Ladenlack · heute eine Schicht · Abnutzung {1}
+proof_unmask,Klemme abnehmen
+pair_due,Abholung · Tag {0}
+pair_remit,Paarpreis vsl. {0} − Gebühr {1} = Gutschrift vsl. {2}
+case_seal,Kiste Nr. {0}
+case_load,{0}/{1} Dosen
+case_standing,Dauerauftrag
+case_listed,Einzelangebot
+case_held,Im Ladenbestand
+case_price_tag,Mindestpreis je Dose · {0}
+case_no_floor,Kein Mindestpreis
+pair_setup,Jetzt {0} zahlen · {1} Lackportionen · {2} Schichten
+sheet_cash,Kasse · {0}
+sheet_offer,Kundenauftrag
+sheet_range,Angebot {0}–{1} · Auftragslimit {2}
+sheet_job,Auftragswerkbank
+sheet_work,Durchgänge: {0} · Abnutzung {1} · brutto vsl. {2}
+sheet_blend,Gewählte Mischung · {0}
+sheet_imprint,Druckprotokoll
+sheet_pick_pair,Warenliste des Sammlers
+sheet_chosen,Erstes Stück · Nr. {0}
+sheet_pick_first,Erstes Stück für das Paar wählen.
+sheet_pair_record,Abholbeleg für das Paar
+sheet_paid,Bezahlt · {0}
+sheet_zero,Zurückgegeben · Zahlung 0
+sheet_due,Vereinbart {0} · Abholung Tag {1}
+sheet_display,Auslagetermin
+sheet_broker,Maklerangebot
+sheet_bid_floor,Garantie {0} · Vorzugspreis {1} · Abholung zum Garantiepreis an Tag {2}
+sheet_no_guest,Kein Lackhändler am Tresen
+sheet_strip,Wanne zur Lackrückgewinnung
+sheet_strip_cost,Gebühr {0} · bis zu {1} Portionen zurück
+sheet_hand,Handsieb
+sheet_metered,Dosiersieb
+sheet_yield,Trockenportionen {2} · Ausbeute {0} · Binder {1}
+sheet_jar,Dose Nr. {0} · {1}/{2} Portionen
+sheet_jar_cost,Lackkosten {0} · Leergutpfand {1}
+sheet_fit,Mischereinbau
+sheet_dispatch,Verkaufskisten {0} · Rohstoffbündel {1} · Kasse {2}
+sheet_authority,Dauerauftrag zum Nachfüllen
+sheet_limit,Bis zu {0} Dosen · übliches Gebot {1} je Dose
+sheet_preset,Muster von Tag {0} · {1} Stück
+sheet_series,Vorschuss {0} · Gutschrift vsl. {1} · Abholung Tag {2}
+sheet_replace,Ersatz aus dem Regal
+sheet_bid,Aktueller Schätzwert · {0}
+sheet_series_record,Abholbeleg der Serie
+sheet_leaf,Muster {0}/{1}
+sheet_signed,Gebucht · Tag {0}
+sheet_pair_paid,Für beide bezahlt {0} · Restbudget {1}
+sheet_estimate,Schätzwert · {0}
+sheet_pair_tab,Passende Paare
+sheet_fill_net,Erwarteter Gewinn beim üblichen Gebot · {0}
+sheet_shop_received,Kasseneingang {0}
+sheet_depot_stock,Muster Tag {0} · {1} Stück · {2} Portionen Kundenlack
+sheet_depot_due,Fällig bei Ladenschluss an Tag {0} · bis zu {1}
+sheet_unpaid,Käufer zahlte 0 · Gebühr 0 · Kasseneingang 0.
+jig_resources,{0} Portionen Türkis · {1} Credits · 1 Schicht
+jobs_blocked,Arbeit nicht möglich
+stock_tools,Ich kaufe Handwerkzeuge oder Nahkampfwaffen. Ich habe noch {0}.
+stock_firearms,Ich kaufe Schusswaffen und habe noch {0}. Leg eine auf den Tresen.
+crew_walkin_budget,"Wenn der Reparaturauftrag entfällt, kaufe ich Handwerkzeuge oder Nahkampfwaffen. Ich habe {0}."
+crew_native_counter,Offen für Angebote am Tresen
+crew_index,Wartungsauftrag · gebucht Tag {0} · Abholung Tag {1}
+crew_buyer_left,Restbudget {0}
+crew_deposit_applied,Pfand {0} in der Auftragszahlung enthalten.
+crew_deposit_released,Pfand {0} ans Kundenbudget zurückgegeben.
+crew_attended,Kunde an Tag {0} erschienen.
+crew_no_ready_lot,Keine bezahlbare Lieferung
+crew_client_estimate,Nach Lackierung: {0} brutto · Gutschrift {1}
+crew_lot_estimate,{0} vorrätig · Gebot {1} · Gutschrift {2}
+section_market,Markt
+section_weights,Lackierungsgewichte
+section_pricing,Preisbildung
+section_wear,Abnutzung
+section_development,Diagnose
+debug_pool_rise,Preisanstieg einer Waffenklasse auslösen
+debug_pool_fall,Preisrückgang einer Waffenklasse auslösen
+debug_finish_rise,Preisanstieg einer Lackierung auslösen
+debug_finish_fall,Preisrückgang einer Lackierung auslösen
+mod_description,"Handle mit lackierter Ware oder erwirb bei Wild eine Werkstattlizenz, um Aufträge anzunehmen. Werkzeug und Schild liegen auf dem hinteren Tresen. Aufträge und Belege findest du in der Mappe, die Lackierungspreise in Zeitung und Kalender."
+cfg_invalid_short,Einstellungen prüfen
+cfg_random,Zufällig
+bench_workshop,Werkstatt
+guide_name,Handbuch der Lackiererei
+guide_title_1,Der erste Auftrag
+guide_body_1,"Kauf bei Wild die Lizenz. Hol Mappe, Wanne und Schild hinten am Tresen. Stell das Schild vor Ladenöffnung aus.\n\nBei der Hafenarbeiterin „Auftrag ansehen“. Orangen Streifen lassen. Messer und Lack bringt sie mit.\n\n„Auftrag annehmen“ → „In der Wanne beginnen“ → „Einmal lackieren“. Am Beleg „Übergeben und kassieren“."
+guide_title_2,Die Auftragsmappe
+guide_body_2,"Öffne „Kundentermine“. Im Auftrag erst „Archiv“ wählen, bei einer Quittung „Termine und Archiv“.\n\nWer stellt Werkstück und Lack? Wann ist Abholung? Unterschreib erst, wenn der Kunde sitzt.\n\nÜbergib die Ware vor dem Abschied, dann gibt es Geld. Vom Beleg führt „Aktueller Auftrag“ zurück."
+guide_title_3,Kein Lack mehr?
+guide_body_3,"„Kundentermine“ → „Schaufenster und Besucher“: Der Lackierer kommt alle 3 Tage. Nach dem Gespräch Hafentürkis kaufen. Der Händler kauft an.\n\n8848 einmal von Hand wählen, danach Kurzwahl unter dem Telefon. Eine Dose pro Tag für 12, Lieferung zum hinteren Tresen.\n\nIm Hauptinventar doppelklicken. Für die ganze Dose 4 von 8 Portionen frei lassen."
+guide_title_4,Lack mischen
+guide_body_4,"Ist der Lackierer da? In der Wanne „Mischplatz für Hafentürkis“ oder „Lackierwerkstatt“ → „Lack mischen“ wählen.\n\nPigment kaufen, Pfanddose holen. Zeit und Binder einplanen. „Sieben und Dose füllen“.\n\nZum Lackieren „… Portionen in die Arbeitsdose füllen“. Das Dosiersieb schafft 4 Portionen je Schicht."
+guide_title_5,Eigene Ware lackieren
+guide_body_5,Leg ein blankes Teppichmesser ins Hauptinventar. Öffne in der Wanne die „Lackierwerkstatt“. Wähle das Messer und „Lackierung ansehen“.\n\nGanzer Griff oder die Klemme für den orangen Streifen? Die Vorschau ist gratis. Bestätigen kostet 4 Portionen und die heutige Schicht.\n\nVerkauf das Messer oder stell es aus.
+guide_title_6,Von der Dose zur Kiste
+guide_body_6,"Bau das Kreislauf-Mischmodul vom Schmuggler in die Wanne ein. Sichere das Rezept einer vollen Dose eigenen geprüften Lacks. Behalte die Dose.\n\nErlaube Nachschub. Für den Besuch des Lackierers Geld, Zeit und Platz einplanen.\n\nStell ein Muster aus. Biete eine andere Kiste zum Mindestpreis je Dose an. Käufer bleiben im Budget."
+note_read,Klick auf den Zettel für das Handbuch.
+note_folder,Bei der Hafenarbeiterin „Auftrag ansehen“. Vor der Unterschrift das Muster wählen. Abholungen unter „Kundentermine“ prüfen.
+note_tray,Nach der Unterschrift in der Wanne „Einmal lackieren“. In der Mappe übergeben und kassieren. Kundenlack schont den Vorrat.
+note_refill,Nachfülldose Hafentürkis beim Lackierer im Ruhestand kaufen oder 8848 wählen. 4 Portionen Platz lassen. Im Hauptinventar doppelklicken.
+note_enamel,"Kauf Pigment beim Lackierer im Ruhestand. Hol eine leere Dose, siebe und füll sie. Gieß den Lack dann in die Arbeitsdose."
+note_mixer,Speichere das Rezept einer vollen Dose eigenen geprüften Lacks. Behalte die Probe. Gib Nachschub beim nächsten Besuch frei.
+note_case,Stell ein Muster aus. Biete eine andere Kiste aus dem Hauptinventar an. Der Mindestpreis gilt je Dose.
+note_line,"Wähle Güte, Mindestpreis je Dose und Nachfüllmenge. Der Dauerauftrag gilt nur für diese Kiste."
+note_visits,Stell das Schild vor Ladenöffnung aus. Lackkunden brauchen einen freien regulären Platz. Der Lackierer hat einen eigenen Termin.
+note_empty,Nachschub beim Lackierer / 8848.\nIm Hauptinventar doppelklicken.
+note_stock,Blankes Teppichmesser ins Hauptinventar legen. Vorschau gratis. Beim Bestätigen verbrauchst du 4 Portionen und die heutige Schicht.
+paint_phone_card,Karte des Lacklieferanten
+paint_phone_desc,Für Hafentürkis 8848 wählen. Ein Anruf speichert die Nummer. Dose am hinteren Tresen abholen und im Hauptinventar doppelklicken.
+paint_phone_name,Lacklieferant
+paint_phone_quote,"Eine Nachfülldose Hafentürkis mit 4 Portionen kostet 12, Lieferung zum hinteren Tresen inklusive. Eine pro Tag. Jetzt bestellen?"
+paint_phone_buy,Für 12 bestellen
+paint_phone_cancel,Nein danke
+paint_phone_done,Die Dose steht auf dem hinteren Tresen. 12 bezahlt.
+paint_phone_limit,Du hast heute schon bestellt. Ruf morgen wieder an.
+paint_phone_full,Mach hinten am Tresen Platz und ruf wieder an. Nichts berechnet.
+paint_phone_cash,Du brauchst 12 für die Bestellung. Nichts berechnet.
+paint_phone_locked,Kauf zuerst bei Wild die Lizenz für Camo Crafter.
+paint_phone_retry,Ruf bitte noch mal an. Nichts berechnet.

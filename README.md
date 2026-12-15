@@ -14,7 +14,7 @@ dotnet build src/CsSkin.Mod/CsSkin.Mod.csproj -c Release -m:1 '-p:GameDir=C:\Gam
 
 ## Localization
 
-The [localization sources](package/Localization) contain the French, Japanese and Simplified Chinese tables corrected in `0.2.0-alpha.locale101` for the game's space station setting. The [Workshop distribution](https://steamcommunity.com/sharedfiles/filedetails/?id=3854741107) includes all eight languages.
+The [localization sources](package/Localization) cover all eight game languages, including the illustrated handbook, workshop notes and 8848 paint orders. Use the matching [Workshop distribution](https://steamcommunity.com/sharedfiles/filedetails/?id=3854741107) for the supplier card artwork and other runtime assets.
 
 ## Copyright
 

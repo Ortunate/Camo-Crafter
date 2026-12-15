@@ -256,10 +256,12 @@ namespace CsSkin.Mod
         private static CustomUIBuilder TrayPage(string status,WorkshopTicket? t)
         {
             var b=tray.Open("licence_kit",354,282);
+            trayLedger=tickets.Tin;
+            trayIdleKey=null;
             b.AddLabel(L(status),"title");
             bool loaded=t?.Step==TicketStep.Signed;
             b.AddLabel(L(loaded?"bench_cup_full":"bench_cup_empty"),"cup");
-            if(HandKitStock.Read(tickets.Tin,out var tin))b.AddLabel(L("bench_reserve",tin.Marks),"reserve");
+            if(HandKitStock.Read(trayLedger,out var tin))b.AddLabel(L("bench_reserve",tin.Marks),"reserve");
             if(t!=null && (loaded || t.Step==TicketStep.Drying))
                 b.AddLabel(L((loaded?DailyVisit.Stripe:t.Clip)?"bench_clip":"bench_no_clip"),"mask_label");
             return b;
@@ -271,7 +273,11 @@ namespace CsSkin.Mod
             bool paid=t?.Step==TicketStep.Paid;
             var b=TrayPage(ready?"bench_coated":paid?"bench_handed":"bench_idle",t);
             if(ready)Workpiece(b,t!,t!.Clip,false,tray.Pins);
-            else b.AddLabel(L(paid?"bench_collected":"bench_no_piece"),"empty_bed");
+            else
+            {
+                trayIdleKey=paid?"bench_collected":"bench_no_piece";
+                b.AddLabel(L(EmptyPaint?"note_empty":trayIdleKey),"empty_bed");
+            }
             if(ready || paid)b.AddPaperButton(L(ready?"bench_handover":"bench_receipt"),OpenFiledBook,"apply");
             else b.AddPaperButton(L("workshop_title"),Open,"apply");
             if(paid && ArtisanOpen)b.AddPaperButton(L("bench_workshop"),Open,"cancel");

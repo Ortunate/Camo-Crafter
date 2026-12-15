@@ -62,6 +62,7 @@ namespace CsSkin.Mod
         {
             HandKit.CheckPaperVisitors();
             HandKit.CheckOpening();
+            PaintPhone.Tick();
             WorkshopOrderBook.Tick();
             HandKit.CheckMixerDelivery();
             HandKit.CheckStandingLine();

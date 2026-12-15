@@ -1,0 +1,782 @@
+finish,Acabado: {0}
+none,Ninguno
+no_wear,Desgaste: no aplicable
+wear,Desgaste: {0} ({1})
+tier_0,Recién fabricado
+tier_1,Casi nuevo
+tier_2,Algo desgastado
+tier_3,Bastante desgastado
+tier_4,Deplorable
+skin_rust,Capa de óxido
+skin_fade,Desteñido
+skin_sapphire,Doppler — Zafiro
+skin_mesh,Malla safari
+skin_elite,Diseño de élite
+skin_redline,Línea roja
+skin_sand,Duna de arena
+skin_navy,Azul marino anodizado
+skin_nitro,Nitro
+cfg_chance,Probabilidad de acabado (%)
+cfg_new_only,Se aplica a los objetos nuevos. Los acabados existentes se conservan.
+cfg_logging,Activar el diagnóstico de asignación
+cfg_logging_help,"Registra las asignaciones y los motivos de exclusión, hasta 200 entradas por sesión."
+cfg_details,Detallar los acabados en la descripción
+cfg_details_help,"Distingue UNASSIGNED, ROLLED_NONE y los datos de guardado no válidos. Conserva los objetos tal cual."
+cfg_fixed,Desgaste fijo para los acabados nuevos
+cfg_wear,"Desgaste fijo (de 0 a 10000; 1234 equivale a 0,1234)"
+market_title,Mercado de acabados
+market_scope,La variación afecta al valor del acabado. Las ofertas en curso mantienen las condiciones de su presupuesto.
+market_unavailable,Cotizaciones no disponibles. Consulta el registro del mod.
+market_summary,Afecta a: {0}\nValor del acabado: {1}\nDías restantes: {2}
+market_broad_supply,Cambian los precios de los acabados. Los clientes siguen trayendo sus piezas como de costumbre.
+market_focused_supply,Los clientes traen más piezas con este acabado.
+heat_pool_rise,Los comerciantes ofrecen más por {0}
+heat_pool_fall,Los comerciantes ofrecen menos por {0}
+heat_finish_rise,Los coleccionistas buscan {0}
+heat_finish_fall,La estación se llena de existencias de {0}
+heat_calendar,{0} {1}
+heat_terms,"La prima de {0} varía en {1} del día {2} al {3}, ambos incluidos."
+heat_supply,Los clientes traen más piezas con este acabado.
+workshop_title,Taller de pintura
+pool_0,Acabados de armas cuerpo a cuerpo
+pool_1,Acabados de armas de fuego
+pool_2,Acabados de otras armas
+close,Cerrar
+cfg_base_share,Porcentaje del valor sin acabado (%)
+cfg_next_trade,Se aplica al próximo trato. Un valor alto reduce el efecto del acabado en el precio.
+cfg_market_key,Atajo de ajustes del taller
+cfg_market_key_help,Atajo de ajustes del taller: {0}. Puedes cambiarlo o desactivarlo en Opciones → Asignación de teclas.
+cfg_market_key_enabled,Activar el atajo de ajustes del taller
+cfg_market_key_toggle_help,"Desactívalo y aplica el cambio para conservar la tecla sin que abra los ajustes. Para volver a usarla, actívalo y aplica el cambio."
+cfg_market_key_off,Desactivado
+key_upgrade,Antes abrías los ajustes con {0}. Atajo actual: {1}.
+key_use,Usar {0}
+key_restore,Restablecer {0}
+cfg_skin,Fijar el acabado de los nuevos objetos pintados
+cfg_skin_help,Para pruebas. Solo se fija el acabado en la familia correspondiente. El modo aleatorio conserva el sorteo habitual.
+cfg_fixed_seed,Fijar la semilla del patrón
+cfg_seed,Semilla del patrón
+dialog_seller_0,Mira de cerca este acabado {0}.
+dialog_seller_1,En el precio también va el trabajo de pintura.
+dialog_seller_2,Me la quedé por el acabado.
+dialog_seller_3,Fíjate en el desgaste antes de hacer una oferta.
+dialog_buyer_0,¿Tienes algo con el acabado {0}?
+dialog_buyer_1,Ese acabado me ha llamado la atención.
+dialog_buyer_2,Déjame ver de cerca el acabado.
+dialog_buyer_3,Esta se viene a mi colección.
+dialog_new,¿Recién fabricado? Ahora sí me interesa.
+dialog_scarred,Esa pintura ha visto días mejores.
+dialog_hot,Últimamente todo el mundo busca {0}.
+dialog_cold,Últimamente se ve mucho {0} a la venta.
+cfg_dialogue,Probabilidad de diálogo sobre acabados (%)
+cfg_dialogue_help,"Como máximo una vez por visita de un comerciante de armas normal, sin interrumpir el diálogo."
+cfg_cache,Límite orientativo de la caché de imágenes (MiB)
+cfg_cache_help,"Presupuesto de texturas generadas, hasta 128 MiB. Libera primero las imágenes sin usar y recurre a las originales si se llena la caché. La memoria temporal se cuenta aparte."
+cfg_cycle_days,Duración del ciclo de mercado (días)
+cfg_broad,Probabilidad de evento para toda una familia (%)
+cfg_positive,Probabilidad de evento al alza (%)
+cfg_next_cycle,Se aplica al empezar el próximo ciclo. El evento actual mantiene sus condiciones.
+cfg_weight,{0}: peso relativo
+cfg_weights_help,Los pesos deben ser iguales o superiores a cero. La suma de cada familia y la de desgaste deben superar cero. Se aplica a objetos nuevos.
+cfg_multiplier,{0}: multiplicador (%)
+cfg_discount,{0}: descuento máximo por desgaste (%)
+cfg_discounts_help,El descuento debe mantenerse o aumentar con cada grado de desgaste. Recién fabricado conserva un descuento de cero. Se aplica al próximo trato.
+cfg_invalid,Ajustes no válidos. Se conserva la última configuración válida. Cada grupo de pesos debe sumar más de cero y el descuento no puede disminuir al aumentar el desgaste.
+rarity_0,Grado de consumidor
+rarity_1,Grado industrial
+rarity_2,Grado militar
+rarity_3,Restringido
+rarity_4,Clasificado
+rarity_5,Encubierto
+skin_harbor_teal,Turquesa del puerto
+kit_title,Bandeja de pintura portátil
+kit_full,Mango completo
+kit_stripe,Franja original del mango
+kit_hint,Usa la bandeja para pintar un objeto. Ajustes del taller: {0}.
+kit_stock,Bote de muestra · quedan {0}/8 dosis
+kit_choose,Arrastra la muestra a un cúter sin acabado o selecciona uno para ver el resultado.
+kit_target,Elige un cúter del inventario de la tienda.
+kit_empty,"Pon un solo cúter sin acabado, sin apilar, en el inventario de la tienda."
+kit_before,Original
+kit_clip,Usar la pinza para conservar la franja naranja
+kit_cost,"4 dosis · 1 turno hoy · desgaste 0,2000 · vista previa gratis"
+kit_apply,Aplicar el acabado elegido
+kit_cancel,Cerrar vista previa
+kit_invalid,Sin vista previa. Vuelve a abrir la bandeja.
+kit_unavailable,Necesitas cuatro dosis y un turno libre hoy.
+kit_changed,Esta vista previa ha caducado. Abre de nuevo la bandeja para comprobar la pieza.
+kit_receipt,Acabado aplicado: {0} · 4 dosis usadas · quedan {1} · turno consumido
+jobs_title,Órdenes de trabajo
+jobs_owner,Estibadora · pinta mi cúter
+jobs_buyer,Vendedora · busca un cúter de la tienda
+jobs_intro,Cada día de apertura con un turno libre puedes aceptar una pieza del cliente. Elige un cliente para ver sus condiciones.
+jobs_service_offer,Traigo mi cúter y seis dosis de Turquesa del puerto. Te presto mi equipo. Pago {0} por el turquesa y {1} más si dejas una franja naranja. Descuenta los consumibles de mi pago.
+jobs_stock_offer,Te compro este cúter en Turquesa del puerto por {0} en total. Añado {1} si queda casi nuevo. Pon tú la pintura y paga los consumibles al empezar.
+jobs_options,"Una capa gasta cuatro dosis y 4 créditos, con entrega el día {0}. Dos capas gastan seis dosis y 8 créditos, con entrega el día {1}. Cada capa ocupa una jornada."
+jobs_accept,Aceptar el encargo
+jobs_signed,Firmado para el día {0}. Arrastra la orden al cúter o selecciona el cúter para ver el resultado.
+jobs_swatch,Orden de Turquesa del puerto
+jobs_cutter,Cúter · vista previa del acabado
+jobs_withdraw,Devolver el encargo sin empezar
+jobs_abandon,Retirarse y perder el cobro y los materiales ya gastados
+jobs_wait,Recogida al abrir el día {0}. Dosis mezcladas: {1}. Consumibles de este encargo: {2}.
+jobs_returned,Encargo cerrado sin cobro. El cúter sigue siendo de su dueño. Las existencias sin vender siguen en tu tienda.
+jobs_recover,Abre de nuevo las órdenes para revisar el encargo y sus materiales.
+jobs_no_stock,"Para vender de tu inventario, guarda un cúter propio sin acabado. El cliente se lleva una sola pieza que pueda venderse."
+jobs_next,Llegarán nuevas ofertas en una próxima apertura.
+jobs_closed,Abre la persiana para aceptar encargos.
+jobs_quote,Precio acordado {0} + propina {1} − consumibles {2} = {3} netos
+jobs_inputs_service,Pintura del cliente: {0} dosis · turnos: {1} · desgaste {2} · recogida el día {3}. Sin adelanto.
+jobs_inputs_stock,Pintura de la tienda: {0} dosis · turnos: {1} · desgaste {2} · recogida el día {3}. Guarda el cúter en la tienda hasta la entrega.
+jobs_unclip,Pintar todo el mango
+jobs_second,Dar otra capa mañana
+jobs_single,Dar una sola capa hoy
+jobs_confirm,Confirmar el trabajo y la recogida
+jobs_paid,Recibo · precio acordado {0} + propina {1} − consumibles {2} − comisión {3} = {4} netos
+jobs_service_return,El cliente ha recogido su cúter. Dosis del cliente usadas: {0} · turnos: {1}. Pago el día {2}.
+jobs_stock_sold,El cliente se ha llevado el cúter de la tienda. Dosis de la tienda usadas: {0} · turnos: {1}. Pago el día {2}.
+jobs_unavailable,"Comprueba el horario, los turnos libres y los materiales."
+jobs_balances,Caja inicial: {0} · tras la recogida: {1}
+jobs_stock_today,Cúter sin acabado {0} · paga {1} ahora · cobra {2} hoy
+jobs_stock_tomorrow,Cúter sin acabado {0} · paga {1} ahora · cobra {2} mañana. Otra capa da {3} créditos más a cambio de 2 dosis y del turno de mañana.
+jobs_need_advance,Un encargo con existencias propias exige adelantar al menos 4 créditos. La estibadora trae su cúter y su pintura.
+jobs_pickup_missing,Recogida pendiente. Devuelve al inventario el cúter acordado y retira cualquier oferta activa antes del cierre.
+jobs_pickup_loading,Recogida pendiente mientras se carga el inventario de la tienda.
+jobs_retry,Reintentar la recogida
+jobs_legacy_unverified,No se puede verificar el pago. Archiva la orden para conservar tu saldo y aceptar un nuevo encargo en el próximo ciclo.
+jobs_archive,Archivar la orden pendiente
+jobs_archived,Orden anterior archivada. Se han conservado la caja y las existencias.
+sample_book,Muestrario
+sample_reference,Muestra vendida · día {0}
+sample_empty,Aquí aparecerá la muestra del primer encargo que completes.
+sample_page,Muestra {0} de {1} · encargo firmado el día {2}
+sample_recipe,{0} · desgaste {1} · semilla {2}
+sample_older,Muestra anterior
+sample_newer,Muestra siguiente
+return_worker,Vuelve la estibadora · pinta mi palanca a juego
+return_signed,Orden del día {0}. Arrástrala a mi palanca o selecciona la palanca para ver el resultado.
+return_crowbar,Palanca · comparar con mi cúter
+return_band,Franja de pintura original
+return_full,Pintar toda la barra
+return_clip,Colocar la pinza y conservar la franja roja
+return_terms,Aquí tienes mi palanca y doce dosis de Turquesa del puerto. ¿Recuerdas mi cúter del día {0}? En la muestra pone «{1}». Pago {2} por el turquesa y {3} más por el mismo tratamiento. Descuenta los consumibles de mi pago.
+return_options,"Una capa gasta ocho dosis y 4 créditos, con recogida el día {0}. Dos capas gastan doce dosis y 8 créditos, con recogida el día {1}. Cada capa ocupa una jornada."
+return_collected,La estibadora se ha llevado su palanca · dosis del cliente: {0} · turnos: {1} · pago el día {2}.
+return_withdrawn,La estibadora conserva su palanca. Encargo cerrado sin cobro.
+restore_owner,Vendedora · conserva mi pintura antigua
+restore_piece,Mi palanca con acabado desteñido y desgastado
+restore_terms,Me manda la estibadora. Traigo mi vieja palanca con acabado Desteñido y doce dosis de Turquesa del puerto. Pago {0} por la barra turquesa y {1} más si conservas el trozo de pintura gastada junto al gancho. También acepto un acabado uniforme al precio base. Descuenta los consumibles en la entrega.
+restore_before,Al recibirla · desteñido con desgaste
+restore_patch,Proteger con la pinza el parche de desteñido
+restore_uniform,Repintar toda la barra
+restore_collected,La vendedora se ha llevado su palanca · dosis del cliente usadas: {0} · turnos: {1} · pago el día {2}.
+restore_withdrawn,La vendedora recupera su palanca. No debe nada.
+palette_title,Artesano jubilado · paleta de mezcla
+palette_intro,Prueba mi paleta con estos dos botes. Elige las proporciones y mira cómo quedará el armazón antes de mezclar. Estos restos se entregan una sola vez por tienda.
+palette_bid,"El cliente acepta ambas mezclas y prefiere la Malla oscura. Mezclar ocupa una jornada de taller. El día de pintar, consulta en la carpeta su presupuesto y su oferta."
+daily_walkin,Cliente de paso · pinta mi cúter
+daily_supplied_owner,El cliente trae la pieza y la pintura. Los consumibles se descuentan del pago.
+daily_palette_owner,El cliente trae el armazón. Usa pintura de tu bote de mezcla.
+daily_shop_owner,Vende tu propio cúter con pintura de la tienda. Paga los consumibles al empezar.
+daily_offer,"Una capa se paga a {1}; si cumples «{0}», se paga a {2}. Límite de la oferta: {3}."
+daily_today,Una jornada de taller. Recogida el día {0}.
+daily_extended,El cliente también encarga una segunda capa. Ocupa las dos jornadas para la entrega el día {0}. Pago máximo: {1}.
+daily_service_cash,Oferta máxima {0} · pago {1} · consumibles descontados {2} · cobro en caja {3}.
+daily_stock_cash,Oferta máxima {0} · pago {1} · adelanto hoy {2} · cobro en la entrega {3}.
+daily_margin,Valor de las existencias {0} + reposición de pintura {1} + consumibles {2}. Beneficio de explotación {3}.
+pair_daily_terms,Límite {0}. Precio base de la pareja {1} + prima por el patrón {2} = {3} el día {4}. Dos grados de desgaste distintos suman 18. Reproducir una muestra de contraste ya vendida suma otros 18. El puesto de compras tiene su propio presupuesto.
+pair_daily_margin,Existencias tal cual {0} + reposición de pintura {1} + consumibles {2}. Beneficio: {3} antes del coste de la guía o {4} con un alquiler.
+palette_lots,"Disponible · Malla safari: {0} dosis con impureza 0,1000 · Diseño de élite: {1} con impureza 0,3800"
+palette_dark,Malla oscura · 4 + 4
+palette_light,Malla clara · 6 + 2
+palette_recipe,{0} · {1} de Malla + {2} de Élite → 6 dosis · impureza {3} · desgaste con una capa {4}
+palette_piece,Armazón de Glock
+palette_mix,Mezclar seis dosis · día {0} · sin coste
+palette_busy,Espera a un día de apertura con el banco libre. Termina o retira la reserva en curso antes de mezclar.
+palette_jar,Bote de mezcla · {0} · quedan {1} dosis
+palette_owner,Artesano jubilado · pinta mi armazón
+palette_terms,Yo pongo el armazón. Usa tu lote {0}. Pago {1} y añado {2} por este color. Descuenta los consumibles en la entrega. La mezcla sobrante es tuya.
+palette_signed,Reserva del día {0}. Arrastra la mezcla a mi armazón o selecciona el armazón para ver el resultado.
+palette_inputs,Bote de mezcla · {0} dosis · turnos: {1} · desgaste {2} · recogida el día {3}. Sin adelanto.
+palette_collected,El artesano se ha llevado el armazón · dosis de mezcla: {0} · turnos: {1} · pago el día {2}.
+palette_withdrawn,El artesano conserva el armazón. Encargo cerrado sin cobro.
+jig_title,Artesano jubilado · guía de alineación
+jig_pick,Elige un cúter sin acabado de tu inventario para ver la primera pieza del juego.
+jig_pattern,Franjas de la estación · ancha y estrecha
+jig_proof,Día {0} · 4 dosis de Turquesa del puerto + {1} créditos de tinta y consumibles · un turno de taller. El cúter sigue en la tienda.
+jig_terms,Alquila hasta el día {0} incluido o compra la guía para esta partida. Se paga al recogerla. Después decides si estampas el patrón.
+jig_rent,Alquilar · {0} créditos
+jig_buy,Comprar · {0} créditos
+jig_owned,Esta guía pertenece a tu tienda.
+jig_until,Alquiler pagado hasta el día {0} incluido.
+jig_balance,Caja {0} · Turquesa del puerto: {1} dosis
+jig_apply,Estampar las franjas en este cúter
+jig_done,Estampado el día {0} · caja {1} · quedan {2} dosis de Turquesa del puerto
+pair_title,Coleccionista de la estación · reservar un juego
+pair_pick_cutter,Elige un cúter de la tienda. Si está sin pintar necesita un turno. Si ya lleva las Franjas de la estación sirve tal cual.
+pair_pick_knife,Elige el cuchillo de cocina a juego. La hoja y los tres remaches del mango quedan sin pintar.
+pair_empty,No hay existencias válidas para esta mitad del juego. Revisa el inventario y las ofertas en curso.
+pair_cutter,Cúter n.º {0} · desgaste {1}
+pair_knife,Cuchillo de cocina n.º {0} · desgaste {1}
+pair_terms,Presupuesto único {0} · juego {1} + prima de contraste {2} = {3} el día {4}. El cliente y el puesto de compras tienen presupuestos distintos.
+pair_inputs,Jornadas de taller: {0}. Dosis de turquesa: {1}. Adelanta {2} para consumibles. Valor de las piezas sin pintar: {3} y {4}.
+pair_keep,"Las piezas n.º {0} y {1} son tuyas hasta la entrega. El coleccionista se lleva ambas con un solo pago. Si falla la recogida, pierdes la venta y los materiales gastados."
+pair_polish,Dar un acabado uniforme al cuchillo
+pair_rub,Desgastar el cuchillo para crear contraste
+pair_short_lease,El alquiler acaba antes del segundo turno. Elige una pieza terminada o reserva otro ciclo.
+pair_short,"Comprueba los turnos libres, el plazo de la guía, la caja y la pintura."
+pair_confirm,Reservar el juego e iniciar el trabajo
+pair_paid,Un solo pago de {0} · presupuesto restante {1} · se ha llevado el cúter n.º {2} y el cuchillo n.º {3}.
+pair_returned,Encargo cerrado sin pago ni recogida. Las piezas n.º {0} y {1} quedan libres.
+pair_pending,"Reserva para el día {0} · se pagarán {1} por ambas piezas. Conserva disponibles las n.º {2} y {3}. Si te retiras, pierdes la reserva de este ciclo."
+pair_book,Expositor de la estación · parejas a juego
+wilde_name,Camo Crafter
+wilde_terms,"Recoge la carpeta, el letrero, la bandeja y la tarjeta del proveedor de pintura en el mostrador del fondo. La bandeja trae 8 dosis de Turquesa del puerto. Ábrela para ver cuántas quedan."
+wilde_open,Visitar a Wild · licencia de Camo Crafter
+licence_subtitle,Licencia profesional de taller
+licence_gate,"Compra y vende objetos con acabado en el mostrador. La licencia de Camo Crafter de Wild da acceso a nuevos encargos, herramientas y proveedores de pintura."
+licence_sign,Letrero del taller de pintura
+licence_sign_desc,Letrero de aprendiz. Ponlo en el expositor para mostrar tu acreditación.
+licence_kit,Bandeja de pintura portátil
+licence_kit_desc,Abre la bandeja para consultar las dosis de Turquesa del puerto. Una tienda nueva recibe 8. Pulsa el signo ? de la ventana para leer el manual.
+licence_claim_sign,Recoger el letrero del taller
+licence_claim_kit,Recoger el equipo de pintura
+sign_delivered,El letrero del taller está en el almacén de la tienda.
+kit_delivered,El equipo de pintura está en el almacén de la tienda.
+licence_owned,Este equipo ya está en el almacén o en el expositor.
+licence_full,El equipo te espera en la papelería de la estación. Haz sitio para el letrero (4 × 2) o el equipo (4 × 3) y pasa a recogerlo.
+licence_records,Consultar el archivo de la tienda
+licence_news,Pregunta a Wild por la licencia de taller.
+window_title,Escaparate de la tienda
+window_queue,"En la cola, a {0} de {1} clientes les interesa la pieza. Solo cuentan quienes lleguen hoy mientras esté expuesta."
+window_repeat_terms,Vi tu muestra del día {0} · {1}. Traigo mi palanca y doce dosis de turquesa. Pago {2} más {3} si queda a juego.
+pair_broker,Otra oferta · vender hoy la pieza n.º {0} al intermediario por {1}
+window_choice,"Antes de abrir, cuelga una muestra de un trabajo cobrado para atraer pedidos el próximo ciclo. Para vender al intermediario o exponer una pieza necesitas el escaparate y una reserva libres."
+window_pin_terms,"La muestra ocupa el escaparate este ciclo. La venta al intermediario y la exposición de piezas tendrán que esperar. Si te queda una reserva libre, puedes aceptar un encargo o una oferta de coleccionista."
+window_undo,Descolgar la muestra antes de abrir
+window_referral,Ha venido alguien por el diseño del escaparate.
+window_piece,Pieza del escaparate n.º {0}
+window_terms,"Tasación habitual {0}. El intermediario garantiza {1}. Si se cumplen las condiciones y se recoge antes del día {3}, se pagan {2}."
+window_broker,"Para cobrar la prima, un cliente interesado debe venir y llevarse la pieza el día de la exposición. Si se recoge mañana, se paga el precio garantizado. Retirarla tras abrir consume la reserva."
+window_reserve_floor,Reservar por {0} · se paga al recoger tras abrir
+window_now,Vender ahora al intermediario · {0}
+window_wait,Reservar esta pieza para exponerla
+window_withdraw,Retirar esta pieza
+window_empty,Para esta exposición hacen falta una pieza pintada apta y una reserva libre.
+window_free,La próxima reserva de exposición se abre el día {0}.
+window_pin,Colgar la muestra · encargos desde el día {0}
+window_pinned,La muestra ocupa el escaparate este ciclo. Puedes vender existencias y aceptar un encargo si queda una reserva libre. Los pedidos por recomendación empiezan el día {0}.
+window_receipt,Pieza n.º {0} · {1} · importe {2} · saldo del intermediario {3}
+window_step_0,en exposición
+window_step_1,precio garantizado acordado
+window_step_2,prima pendiente de recogida hoy
+window_step_3,recogida y pagada
+window_step_4,liberada sin pago
+pair_asis,"Tasaciones de hoy en su estado actual: cúter {0}, segunda pieza {1}. Turnos restantes: {2}."
+dealer_title,Mostrador de pinturas y bandeja de decapado
+dealer_absent,No hay comerciante de pintura en el mostrador. Puedes usar la bandeja de decapado y los botes de recuperación.
+dealer_supplier,Artesano jubilado presente · Turquesa del puerto {0} dosis · mezcla probada en stock {1} dosis · recibido hoy {2}. Paga el lote sellado de turquesa en el mostrador de la tienda.
+dealer_customer,Comerciante de pintura presente · presupuesto {0} · aún compra hasta {1} dosis a granel este periodo · {2} dosis compradas en esta visita.
+dealer_terms,Hasta el día {0}: existencias clasificadas {1} dosis · el comerciante aún compra {2} dosis a 2 cada una.
+dealer_balance,Efectivo {0} · Turquesa del puerto {1}/8 · mezcla de prueba {2}/6
+dealer_jar,Bote de recuperación {0}/4 · {1} · impurezas {2}
+dealer_Buy,Ver el lote de 4 dosis de Turquesa del puerto en el mostrador
+dealer_Sell,Vender 4 dosis de turquesa · cobrar 8
+dealer_BuyBlend,Comprar 4 dosis de la mezcla probada · pagar 12
+dealer_BorrowJar,Recoger un bote de recuperación de 4 dosis · depósito 2
+dealer_ReturnJar,Devolver el bote vacío · recuperar 2
+dealer_SellReclaim,Vender pintura recuperada · 2 por dosis aceptada
+dealer_Refine,Cambiar 2 dosis de turquesa recuperada por 1 de calidad clasificada
+dealer_done,Operación registrada. Los saldos figuran abajo.
+dealer_unavailable,"No se ha realizado la operación. Comprueba el efectivo y el espacio del bote, o espera a la próxima oferta o a que quede una reserva libre."
+tray_title,Bandeja de decapado · elegir una pieza de la tienda
+tray_empty,"No hay ningún cúter, palanca, cuchillo de cocina ni armazón de prueba pintados que estén sueltos y disponibles."
+tray_before,Acabado actual
+tray_bare,Tras el decapado
+tray_terms,"Día {0} · 1 turno · cuesta 4. Hay un 75 % de probabilidad de recuperar {1} dosis, si no, ninguna. Espacio en el bote: {2}."
+tray_quote,"Al decapar renuncias también a la tasación actual de la pieza pintada, de {0}."
+tray_full,"Necesitas un bote de recuperación con sitio para toda la pintura que obtengas, del mismo tipo."
+tray_disposal,Has elegido desechar la pintura. Se perderán hasta {0} dosis recuperables.
+tray_keep,Recuperar la pintura
+tray_discard,Desechar toda la pintura recuperada
+tray_strip,Confirmar el decapado
+tray_done,Pieza n.º {0} devuelta sin pintura. Dosis recuperadas: {1}. Efectivo: {2}.
+series_title,Mesa de compras de la estación
+series_candidate,{0} n.º {1} · tasación {2}\nDesgaste {3} · {4}
+series_knife,Cuchillo de cocina
+series_cutter,Cúter
+series_no_replacement,No hay otra pieza apta en este estante.
+series_custody,La tienda conserva {0} hasta que el comprador se lleve el lote entero.
+series_capacity,"Quedan {0} de {1} plazas de compra. Cada plaza se renueva {2} días después de reservarla. Con la tarifa avanzada, las cuatro primeras pagan el estampado completo y las cuatro últimas, 36 por estampado nuevo. El coleccionista visitante y el depósito tienen presupuestos propios."
+depot_title,Contrato del depósito · lote aportado
+depot_cutters,Dos cúteres del depósito · muestra cobrada
+depot_knife,Un cuchillo de cocina del depósito · muestra cobrada
+depot_terms,"Reproduce la muestra del día {0}. El depósito pone tres piezas sin pintar y 12 dosis. Un turno de bastidor diario del {1} al {2}, ambos incluidos. El comprador reserva {3} y paga de una vez al acostarte el último día."
+depot_shift,Trabajo garantizado: {0} más {2} por día de dedicación exclusiva. Usar el turbo ese día anula su prima de {2}. El resto de la producción sigue. Máximo antes de comisión: {1}.
+depot_power,Firmar consume 45 unidades de carga del potenciador n.º {0}. Puede recargarse durante los tres días y volver a potenciar otros trabajos tras la recogida. Los demás potenciadores siguen disponibles.
+depot_charge,Carga hasta 45 un potenciador de Hypertech de la tienda. Déjalo en la zona de venta o instalado en una máquina de esa zona.
+depot_busy,"Reserva el primer día de un ciclo de tres, con una cita y un bastidor libres."
+depot_no_contrast,Se necesita la muestra de una pareja ya vendida cuyas piezas tengan grados de desgaste distintos.
+depot_contrast,Elegir el encargo con desgastes distintos
+depot_standard,Elegir el encargo habitual
+depot_confirm,Cargar las tres piezas y firmar
+depot_receipt,Piezas terminadas {0}/3 · pintura del cliente restante {1}/12 · cobro de la tienda {2} · saldo del depósito {3}
+series_demand,Los compradores podrán volver a financiar esta cantidad el día {0}. Otros clientes aún pueden reservar.
+series_stale,El lote elegido ha cambiado. Restablece la selección automática para recibir un nuevo presupuesto.
+dealer_luxury,Zafiro recuperado · calidad de lujo
+series_collector,Pareja desgastada del coleccionista
+series_sample,Muestra cobrada de Franjas de la estación · día {0}. Usa piezas sueltas de la tienda tasadas en un máximo de {1} cada una.
+series_sample_wear,"Desgaste del cúter {0} · del cuchillo de cocina {1}. Los estampados existentes admiten una diferencia de 0,0200."
+series_piece,N.º {0} · tasación habitual {1} · desgaste {2} · {3}
+series_print,estampar en una pasada
+series_ready_fee,Suplemento sobre la tasación de cada pieza: {0} por un estampado existente o {1} por uno nuevo.
+series_use,conservar el acabado existente
+series_skip,Elegir un recambio para la pieza n.º {0}
+series_terms,Presupuesto del comprador {0}. Pago único de {1} por todo el lote el día {2}. Turnos nuevos: {3}.
+series_cost,Pintura: {0} dosis del bastidor + {1} del bote + {2} entregadas a 3 cada una. Accesorios {3} y consumibles {4}. Paga {5} ahora.
+series_hold,"Al confirmar, se reservan estas piezas y se guardan los ajustes de estante y suministro. El comprador se lleva todo el lote al recogerlo. Si cancelas, la tienda conserva las piezas estampadas y recupera los consumibles y la pintura pagados que sobren."
+series_busy,La tienda debe estar abierta y tener una cita libre este ciclo.
+series_stock,"Faltan {0} piezas aptas. Cambia la cantidad o el límite de valor, o consigue más existencias."
+series_schedule,No quedan suficientes turnos de taller en este ciclo para completar el lote.
+series_paint,Faltan {0} dosis de turquesa. Permite una entrega dosificada o llena el bote.
+series_cash,Faltan {0} en efectivo para cubrir el adelanto indicado.
+series_bid,Otra oferta por la n.º {0} · el intermediario puede reservar {1} con esta cita para recogerla durante la apertura.
+series_qty,Cantidad del lote {0} · cambiar
+series_limit,Valor máximo por pieza {0} · cambiar
+series_feed,Origen de la pintura · {0}
+series_feed_0,"bastidor, bote y recarga de pago"
+series_feed_1,solo bastidor y bote
+series_feed_2,bastidor y entrega de pago · reservar el bote
+series_card,Elegir otra doble página de ventas
+series_lease,"Tomar prestado o alquilar · primer contrato gratis, luego 9"
+series_buy,Comprar los accesorios combinados por 45 · cinco alquileres de pago
+series_reset,Volver a elegir primero las piezas de menor valor
+series_confirm,Firmar y programar el lote
+series_summary,Piezas de la tienda: {0}. Estampadas: {1} de {2}. Recogida el día {3}.
+series_state_0,Total firmado {0}. El comprador aún conserva {1}. Deja las piezas disponibles para el procesado y la recogida automáticos.
+series_state_1,Lote recogido · pago único {0}. Saldo del comprador {1}.
+series_state_2,Contrato cerrado sin pago sobre la oferta de {0}. El comprador conserva {1}. Las piezas quedan en la tienda.
+book_name,Carpeta de encargos
+book_desc,"Ábrela para consultar los encargos y recibos de la tienda. Si la pierdes, en la papelería de la estación te darán otra gratis. Pulsa el signo ? de la ventana para leer el manual."
+book_counter,Papelería de la estación
+book_claim,Recoger una carpeta de encargos gratis
+book_collect_hint,Recoge los regalos iniciales en el mostrador trasero de la tienda. La papelería de la estación repone el equipo que pierdas después de recibirlo.
+book_owned,La tienda ya tiene una carpeta. Revisa el inventario y los contenedores.
+book_delivered,La carpeta está en tu inventario. Abre el cuaderno turquesa de espiral para consultar tus encargos.
+book_full,Tu carpeta te espera aquí. Libera un espacio de 2 × 3 casillas y vuelve a recogerla.
+book_wait,Termina de mover los objetos y vuelve cuando el inventario esté disponible.
+book_newspaper_hint,Consulta el periódico para ver las cotizaciones actuales de los acabados.
+book_wait_notice,Tu carpeta gratuita te espera. Libera 2 × 3 casillas y recógela en la papelería de la estación después del cierre.
+visits_title,Expositor y clientela
+visits_display,"Artículos pintados {0} · pintura suelta {1}. Letrero {2}. Con una plaza normal libre, probabilidad diaria de recibir una consulta del gremio: {3} %."
+visits_shown,en exposición
+visits_stored,guardado
+visits_next_open,El artesano jubilado vendrá en la próxima apertura. Su visita de suministro tiene cita propia.
+visits_next,El artesano jubilado vendrá el día {0}. Su visita de suministro tiene cita propia.
+visits_wallet,Presupuesto de la visita {0} · queda {1}
+visits_artisan,Artesano de camuflajes jubilado
+visits_artisan_talk,Traigo cuatro dosis de Turquesa del puerto. Echa un vistazo en el mostrador. Vuelvo cada tres días.
+visits_merchant,Comerciante de pintura
+visits_merchant_talk,"Compro latas selladas de Turquesa del puerto. Si quieres venderme pintura del bote o del recipiente de recuperación, abre tu mostrador de pinturas."
+visits_collector,Coleccionista de acabados
+visits_collector_talk,Me gustaría ver tus piezas pintadas. ¿Qué tienes a la venta?
+visits_refill,Recarga de Turquesa del puerto
+visits_refill_desc,Expón o vende la lata sellada. Sin depósito. Deja sitio para 4 dosis como mínimo en el bote de la bandeja. Haz doble clic en el inventario principal para verter las 4 de golpe.
+visits_today,El artesano jubilado figura entre los proveedores de hoy.
+crew_title,Encargos de la cuadrilla de mantenimiento
+crew_name,Comprador de la cuadrilla de mantenimiento
+crew_talk,Vengo por el encargo de herramientas. Abre la carpeta para repasar las piezas u ofrecerme otras.
+crew_collector_talk,Compro piezas pintadas. La cuadrilla de mantenimiento también necesita herramientas de mano. En la carpeta verás mi presupuesto y el encargo.
+crew_include,Incluir {0} n.º {1} · oferta habitual {2}
+crew_exclude,Apartar {0} n.º {1} · oferta habitual {2}
+crew_empty,No hay herramientas de mano disponibles en el estante de la tienda.
+crew_brief,Necesitamos dos herramientas para el turno de reparaciones. Pagamos {0} por cada herramienta acabada de tu tienda o {1} por pintar nuestro cúter. El juego completo en {3} lleva un extra del {2} %.
+crew_terms,Ponemos el cúter y cuatro dosis de pintura. Reserva 4 de nuestro presupuesto hasta la entrega. El trabajo cuesta un turno y 4 de tu caja. La comisión acordada es del {0} % sobre el servicio y el valor añadido. Las piezas alternativas se pagan al precio habitual.
+crew_sapphire,Zafiro
+crew_cool,un acabado frío (Turquesa del puerto o Zafiro)
+crew_available,A tu cliente le quedan {0}.
+crew_now,Firmar · entregar hoy (día {0})
+crew_later,Firmar · entregar mañana (día {0})
+crew_letter,Firmar la solicitud escrita · una recogida el día {0}
+crew_refuse,Rechazar el encargo y enseñar herramientas similares
+crew_waiting,Llega una solicitud escrita cada tres días. Un coleccionista que esté de visita también puede negociar hoy.
+crew_signed,Firmado el día {0} · recogida el {1} · saldo disponible {2} + señal {3} · herramienta del cliente: {4} · gasto en consumibles {5}
+crew_prepare,Pintar el cúter del cliente · cuesta 4 y un turno
+crew_client_piece,cúter del cliente
+crew_quote,{0} · bruto {1} · comisión {2} · cobro {3}
+crew_deliver,Entregar · {0}
+crew_fallback,Devolver el material del cliente y ofrecer alternativas
+crew_receipt,Pago del encargo {0} − comisión {1} = abono {2}. Gasto en consumibles {3}.
+crew_alternative,Pieza similar n.º {0} · oferta habitual {1}
+crew_slot_full,La cita de recogida de mañana ya está ocupada.
+crew_bare,cúter sin pintar
+crew_coated_cutter,cúter pintado de Turquesa del puerto
+crew_native_receipt,Compra en el mostrador · pago del cliente {0}
+crew_returned,El cliente recuperó su {0} y las {1} dosis de pintura sin usar.
+crew_returned_used,El cliente recuperó su {0}. Se gastó toda la pintura que había traído.
+crew_full,Juego completo · {0}
+crew_partial,Entrega parcial · {0}
+crew_sub,Sustitución · {0}
+crew_tomorrow_terms,"Para mañana, el juego completo tiene una prima del {0} % por {1}."
+crew_other,Otros encargos del taller
+crew_settled_days,Firmado el día {0} · recogida acordada para el día {1}
+crew_article,La cuadrilla de mantenimiento paga una prima del {0} % por el juego de dos herramientas con Zafiro auténtico si la recogida cae durante esta tendencia.
+attended_offer,Cliente en el mostrador el día {0} · recogida el {1} · presupuesto {2}. El encargo reserva el importe bruto. La entrega de mañana reserva una plaza para su regreso.
+attended_wait,Consulta del día {0} · recogida el {1} · fondos del comprador presente {2}. Para firmar se necesita un comprador de acabados con fondos en el mostrador y una fecha de recogida libre.
+attended_pickup,Vengo a recoger el encargo que acordamos. ¿Puedes abrir la carpeta?
+attended_receipt,Visita el día {0} · recogida el {1} · aún reservado {2} · pago del comprador {3} · saldo del comprador {4}.
+attended_alternative,A este comprador le quedan {0}. Ofrécele una pieza similar en el mostrador a su precio habitual.
+attended_purchase,Última pieza alternativa n.º {0} · gasto en alternativas {1} · saldo del comprador {2}.
+enamel_title,Banco de esmalte Turquesa del puerto
+enamel_market,"Oferta habitual: {0} por dosis apta, con una comisión del {1} %. Todas las pinturas sueltas comparten un cupo de cuatro dosis cada tres días."
+enamel_transferred,Último trasvase al bote de trabajo: {0} dosis con un coste de {1} créditos en pigmento y aglutinante. Sin movimiento de caja.
+enamel_missing_kit,"Trae el equipo con licencia a la tienda para procesar el pigmento o instalar el tamiz. Si has perdido el equipo, puedes reponerlo en la papelería."
+enamel_supply_hint,El artesano jubilado trae cuatro dosis de pigmento seco por visita. Dos dosis cuestan 3.
+enamel_name,Turquesa del puerto de calidad clasificada
+enamel_buyer,Comerciante presente: presupuesto {0} · demanda de pintura suelta restante {1} · ha comprado {2} dosis clasificadas por {3}.
+enamel_stores,Pigmento seco {0}/4 dosis · pintura clasificada {1}/{2} dosis · coste del contenido del bote {3} · efectivo {4}.
+enamel_basic,Tamiz manual · dos dosis por turno. Se pierde una dosis gruesa de cada cuatro. El aglutinante cuesta 2 por cada dos dosis.
+enamel_meter,Tamiz dosificador instalado · hasta cuatro dosis por turno. Recupera la dosis gruesa. El aglutinante cuesta 1 por cada dos dosis.
+enamel_source,Existencias del artesano jubilado: {0} dosis. Dos dosis cuestan 3. En un bote con depósito caben cuatro dosis.
+enamel_buy,Comprar {0} dosis de pigmento por {1}
+enamel_sold_out,El pigmento se ha agotado en esta visita.
+enamel_feed_full,El compartimento de pigmento seco está lleno.
+enamel_feed_funds,Dos dosis de pigmento cuestan 3. Falta efectivo.
+enamel_install,Instalar el tamiz dosificador permanente por {0}
+enamel_incompatible,El bote con depósito ya contiene pintura recuperada. Vende o refina ese lote antes de llenarlo de esmalte.
+enamel_full,No cabe toda la tanda. Vende algo de pintura o viértela antes en el bote del equipo de mano.
+enamel_recipe,Este turno consume {0} dosis secas y {1} créditos de aglutinante. Obtienes {2} dosis aptas y pierdes {3} dosis gruesas. Accionamiento manual.
+enamel_mix,Tamizar y llenar el bote
+enamel_bid,Fondos del comerciante {0}. Oferta por {1} dosis: bruto {2} · comisión {3} ({7} % del bruto) · cobro {4} · coste de producción {5} · beneficio {6}.
+enamel_sell,Vender {0} dosis aptas
+enamel_hold,La pintura sigue en tu bote. El comerciante que venga comprará según su presupuesto y lo que aún necesite. Expón una recarga sellada para atraerlo.
+enamel_pour,Pasar {0} dosis al bote de trabajo
+enamel_receipt,Última venta: {0} dosis · pago {1} · comisión {2} · pigmento y aglutinante {3} · beneficio de explotación {4}. El equipo y el depósito reembolsable se contabilizan aparte.
+shelf_name,Bote de Turquesa del puerto
+shelf_desc,Esmalte clasificado de fabricación propia. Ponlo en el expositor para atraer comerciantes de pintura. Usa el bote para ver el contenido y el depósito.
+shelf_contents,Bote n.º {0} · {1}/4 dosis aptas · coste de producción {2} · depósito reembolsable {3}.
+shelf_hint,Envasa el esmalte clasificado para exponerlo o venderlo. Conservas los botes expuestos. Una muestra puede atraer un pedido de hasta cuatro dosis envasadas adicionales. Los comerciantes se llevan el stock del estante por orden de número de bote.
+shelf_stock,En el estante · {0} dosis aptas · coste {1} · depósitos {2}. Los botes vacíos se reutilizan en el siguiente llenado.
+shelf_pack,Envasar {0} dosis para el estante · depósito {1}
+shelf_quote,Presupuesto {0} · {1} dosis por {2} · comisión {3} · coste {4} · beneficio {5} · dosis sin vender {6}. Conservas los botes.
+shelf_sell,Vender {0} dosis de {1} botes del estante
+shelf_displayed,"Pasa este bote a la zona de venta para vender o trasvasar su contenido, o para devolverlo vacío."
+shelf_manage,Vierte la pintura en el bote del banco para usarla o venderla allí. Devuelve el bote vacío para recuperar el depósito.
+shelf_unpack,Devolver {0} dosis al bote del banco
+shelf_return,Devolver este bote vacío por {0}
+enamel_screen_compare,Mejora del tamiz · dosis por turno 2 → 4 · dosis aptas de cada cuatro 3 → 4 · coste de aglutinante por cuatro dosis 4 → 2.
+shelf_no_room,Haz sitio en la zona de venta para el bote. La pintura y el depósito siguen en el banco.
+mixer_name,Módulo mezclador de circuito cerrado
+mixer_desc,Instala este cartucho en el equipo de mano. Guarda la receta de un bote lleno de Turquesa del puerto de calidad clasificada. El mezclador puede comprar pigmento seco al artesano jubilado cuando venga y llenar dos botes para el estante.
+mixer_tray,Contrabandista de Hypertech · bandeja de pintura
+mixer_offer,Un cartucho mezclador de circuito cerrado por {0}. Efectivo {1}. Cierra la bandeja para ver el mostrador principal. Puedes volver a abrirla desde la carpeta durante esta visita.
+mixer_buy,Comprar el cartucho mezclador
+mixer_sold,Vendido en esta visita
+mixer_delivered,Cartucho entregado en la zona de venta. Úsalo para instalarlo en el equipo de mano.
+mixer_unavailable,Comprueba el efectivo y haz sitio para el cartucho antes de comprarlo.
+mixer_fit,Instalar en el equipo de pintura
+mixer_reference_hint,"Guarda la receta de Turquesa del puerto de un bote lleno de fabricación propia, en el estante o el expositor. Sus cuatro dosis siguen en el bote."
+mixer_save,Guardar la receta del bote n.º {0} · Turquesa del puerto
+mixer_terms,"Referencia n.º {0} · dos llenados. En cada visita disponible del artesano, comprar cuatro dosis secas por {1} y una carga de motor por {3}, y gastar {2} en aglutinante y un turno. Reutilizar un bote vacío o depositar {4}. Cada llenado rinde cuatro dosis clasificadas. Las muestras siguen expuestas."
+mixer_status,Botes pendientes: {0} · última tanda: día {1}.
+mixer_not_started,Botes pendientes: {0} · aún sin iniciar.
+mixer_queue,Autorizar dos llenados automáticos
+mixer_cancel,Cancelar los llenados pendientes
+mixer_retry,Reintentar la entrega de este proveedor
+mixer_wait,"La orden queda pendiente. El mezclador necesita el equipo, cuatro dosis del proveedor, efectivo, un turno libre y sitio para un bote."
+case_name,Caja de transporte de Turquesa del puerto
+case_desc,Caja retornable de Turquesa del puerto. Admite cuatro botes normales o hasta doce pequeños de concentrado con el cabezal dosificador. Úsala para fijar las condiciones de venta o como muestra de exposición.
+case_display_space,"En el expositor inicial (7 × 5), guarda el letrero y expón solo la caja de muestra (6 × 4). El expositor I (precio base 200) mide 8 × 6 y admite también el letrero (4 × 2). El letrero atrae visitas. La muestra determina el presupuesto mayorista."
+case_concentrate,Concentrado industrial de Turquesa del puerto
+case_concentrate_lot,Caja n.º {0} · {1} · {2}/12 botes pequeños · {4} · {6} · coste de existencias {3} · depósito {5}
+case_line_offer,"Por {0}, el artesano jubilado monta en el mezclador un cabezal dosificador y una guía de envasado de tres vías. Podrás llenar hasta doce botes pequeños de concentrado por turno. El equipo se ofrece tras cerrar una venta de calidad comercial."
+case_line_fit,Pagar el cabezal dosificador y la instalación
+case_line_unlock,Cierra una venta mayorista de calidad comercial con una receta guardada para acceder al cabezal dosificador del artesano jubilado.
+case_line_hint,Reserva de pigmento: {0} paquetes. Fija la calidad y la orden permanente en la caja de venta. Primero prepara una caja de muestra de concentrado. Retira su orden y ponla en el expositor. Autoriza una segunda caja para la venta. La muestra atrae compradores de ruta si queda una plaza normal libre.
+case_line_shell,Tomar una caja vacía en préstamo · depósito {0}
+case_line_grade,Programar llenados recurrentes de {0}
+case_line_terms,"Caja n.º {0} · {1}. Cada bote consume {2} paquetes de cuatro dosis a 6 cada uno, {3} de aglutinante y {4} de energía. Oferta bruta habitual: {5} por bote. Indica el mínimo bruto y la cantidad que quieres mantener. Cada llenado ocupa un turno libre. Al visitar el proveedor se compra material para un máximo de tres turnos. El precio se fija al reservar el comprador. Conservas la muestra y las existencias sin anunciar."
+case_line_authorize,Autorizar el llenado hasta {0}
+case_line_active,Orden permanente n.º {0} · {1} · mínimo bruto {2} · reponer hasta {3} botes · reserva de pigmento {4} paquetes
+case_line_reserved,Esta caja tiene una orden permanente. Retírala para conservar el contenido o recuperar el depósito de la caja vacía.
+case_line_cancel,Retirar la autorización de la caja n.º {0}
+case_line_retry,Reintentar la producción de este turno
+case_line_bid,"El pedido de ruta de hoy es de hasta {1} botes pequeños de concentrado a {0} cada uno. Al comprador le quedan {2}. Si falta la caja designada o la has retirado, puedes ofrecer otra a la venta de la misma calidad."
+case_line_greeting,"Reservé hasta {0} botes de concentrado de la caja designada. Si no está disponible, puedes ofrecerme otra que tengas a la venta de la misma calidad."
+case_substitute,Ofrecer la caja n.º {0} · {1} botes por {2} brutos
+case_line_spend,"Por cada bote del objetivo autorizas hasta {0} en material para tres turnos al venir el proveedor, más {1} de procesado por bote que se llene. Una muestra incompleta limita el tamaño del pedido."
+case_title,Mostrador mayorista de pinturas
+case_buyer,Mayorista de pintura de la estación
+case_buyer_talk,Me llevaré hasta cuatro botes como los expuestos si acordamos precio y me llega el presupuesto.
+case_unlock,Vende ocho dosis aptas para abrir el mostrador mayorista. Dosis cobradas: {0}/8.
+case_standard,Turquesa del puerto estándar
+case_commercial,Turquesa del puerto de calidad comercial
+case_lot,Caja n.º {0} · {1} · {2}/4 botes · {4} · {6} · coste de existencias {3} · depósito reembolsable {5}
+case_single_floor,Venta puntual · mínimo {0}/bote
+case_single_off,Sin venta puntual
+case_repeat_floor,Venta permanente · mínimo {0}/bote
+case_repeat_off,Sin orden permanente
+case_supply,Pigmento seco en la tienda: {0}/16 dosis. Dosis a granel en el mostrador: {1}. Precio por saco: {2}.
+case_buy,Comprar un saco de 16 dosis
+case_equipment,Instala el mezclador de circuito cerrado y guarda la referencia de un bote lleno de Turquesa del puerto para procesar el pigmento a granel.
+case_recipe,{0} · un turno compartido: 16 dosis → cuatro botes de 4 dosis. Aglutinante {1} · energía del motor prepagada {2} · oferta habitual desde {3} por bote · depósito de una caja nueva {4}.
+case_pack,Mezclar y envasar · {0}
+case_wait,Comprueba la receta guardada y haz sitio en la zona de venta. El material permanece en la tienda hasta el envasado.
+case_instruction,"Expón una muestra y fija un mínimo bruto por bote. Los compradores normales se llevan hasta cuatro botes según su presupuesto, por orden de número de caja. El comprador de ruta recoge de la caja reservada hasta la cantidad acordada al abrir. El precio se fija al reservar. La muestra sigue en el expositor y el depósito de las cajas vacías es reembolsable."
+case_receipt,Día {0} · {1} · {2} botes · pago del comprador {3} · comisión {4} · coste de producción {5} · beneficio realizado {6} · saldo del comprador {7}.
+case_sample,"El stock expuesto está protegido. Pasa esta caja a la tienda para anunciarla o retirarla de la venta. Si ya tenía un precio mínimo, volverá a aplicarse cuando regrese."
+case_list,Poner la caja en venta · mínimo {0} por bote
+case_unlist,Retirar esta caja de la venta
+case_refund,Devolver la caja vacía por {0}
+case_paid,El mayorista recogió {0} botes por {1}. La tienda cobró {2} tras la comisión.
+case_wallet,"Comprador presente: {0} de efectivo · oferta de {1} por bote estándar o {2} por bote comercial, según las calidades solicitadas al abrir."
+case_custom_hint,Mínimo bruto por bote (número entero positivo de créditos)
+case_custom_list,Poner la caja en venta al mínimo indicado
+rank_sign_desc,Placa plateada con dos barras. Expón el letrero para atraer clientela del gremio. La tienda conserva la tarifa de especialista aunque lo guardes.
+rank_registered,Registrado
+rank_skilled,Especialista
+rank_paid,registrado
+rank_pending,pendiente
+rank_progress,"{0} · comisión de ofertas nuevas {1} % | Días rentables {2}/3 · pintura apta cobrada o pieza del cliente aceptada: {3}. Con el rango de especialista, el proveedor trae ocho dosis de pigmento por visita."
+rank_fees,Bruto {0} · base {1} × {2} % = comisión {3} · cobro de la tienda {4} · beneficio de explotación {5}.
+rank_master,Maestro
+rank_master_progress,"{0} · comisión de ofertas nuevas {1} % | Rango de maestro: {2}/8 días rentables, de los cuales {3}/2 con pintura apta cobrada o trabajo aceptado. En el rango de maestro, el letrero y la mercancía expuestos pueden atraer a un habitual con más presupuesto."
+master_sign_desc,Placa con corona dorada. Expón el letrero junto a una muestra de pintura para atraer a habituales con más presupuesto. Al guardar el letrero se conserva la tarifa de maestro.
+master_paint_regular,Comerciante de pintura habitual
+master_craft_regular,Cliente habitual del taller
+master_paint_greeting,Me llevo la pintura de siempre. Esta vez traigo algo más de dinero.
+master_craft_greeting,Traigo más presupuesto para piezas pintadas como la de tu expositor.
+depot_energy_margin,"Bruto y base {0} · comisión del {1} %: {2} · {8} {3}. La firma consume 0 de efectivo y {4} puntos de carga. A {5} crédito por punto, el beneficio estimado es {6}. {7}"
+depot_day_counts,"Con este margen, el cobro cuenta como un día rentable."
+depot_day_excluded,Este margen no cuenta como día rentable.
+depot_shared_estimate,Compartir los tres turnos da una oferta bruta de {0} y un cobro de {1}. Beneficio estimado contando la energía almacenada: {2}.
+depot_cash_quote,importe por cobrar
+depot_cash_received,importe cobrado
+gift_wait,Haz sitio en el mostrador trasero para el resto del equipo.
+gift_delivered,Entregado en el mostrador trasero: {0}.
+slip_see,Ver el encargo
+slip_greeting,Para hoy · pongo el cúter y la pintura turquesa. Me gustaría conservar la franja naranja.
+slip_stock,Ofrecer existencias
+slip_stock_hint,Armas cuerpo a cuerpo en el mostrador de venta.
+slip_stock_scope,Compro armas cuerpo a cuerpo. Me quedan {0}. Pon una en el mostrador.
+slip_heading,{0} · recogida hoy · día {1}
+slip_keep,Con franja naranja · pintar todo
+slip_full,Mango completo · dejar franja
+slip_money,Pago {0} · consumibles {1} · comisión {2} · neto {3}
+slip_sign,Aceptar el encargo
+slip_decline,Ofrecer existencias
+slip_start,Empezar en la bandeja
+slip_apply,Aplicar una capa
+slip_deliver,Entregar y cobrar
+slip_filed,Cúter del cliente · día {0}
+slip_paid,Pagado · cobro neto {0}
+slip_records,Citas y archivo
+slip_empty,Sin recogidas reservadas
+slip_no_stock,No hay piezas que encajen en el estante.
+slip_bid,{0} · oferta actual de hasta {1}
+slip_trade,Volver al mostrador de venta
+slip_settings,Ajustes del taller
+slip_worker,Estibadora
+slip_referral_greeting,Me hablaron de tu taller. Traigo mi cúter y mi pintura. ¿Podrías conservar la franja naranja?
+slip_signature,Firma de la tienda
+slip_status,Licencia de taller · {0}
+slip_licensed,Taller con licencia
+slip_unlicensed,Taller sin licencia
+slip_left,El cliente se ha ido del mostrador.
+slip_ready,Capa aplicada. La pieza está lista para recoger.
+form_unsigned,POR FIRMAR
+form_signed,FIRMADO
+form_ready,POR RECOGER
+form_paid,PAGADO
+form_index,ARCHIVADO
+form_property,El cliente aporta el cúter y la pintura. Recogida hoy.
+form_returned_goods,Cúter devuelto a su dueño. Pago recibido.
+form_quote,Bruto {0}  −  consumibles {1}  −  comisión {2}
+form_account,Acordado {0} + propina {1} − consumibles {2} − comisión {3}
+form_net,Neto {0}
+form_received,Cobrado {0}
+form_cancel,Cancelar el encargo
+form_open_job,Día {0} · abrir el encargo firmado
+form_archive_row,Día {0} · cúter pagado · neto {1}
+form_old_sample,Día {0} · muestra archivada · desgaste {1}
+form_appointments,Citas con clientes
+bench_loaded,Listo para pintar
+bench_coated,Capa aplicada
+bench_handed,Entrega completada
+bench_idle,Bandeja lista
+bench_cup_full,Copa · Turquesa del puerto (cliente)
+bench_cup_empty,Depósito del aerógrafo · vacío
+bench_reserve,Reserva de la tienda · {0}/8
+bench_clip,Pinza puesta · conservar franja
+bench_no_clip,Pinza quitada · mango completo
+bench_collected,Cúter recogido
+bench_no_piece,Sin pieza en la bandeja
+bench_handover,Abrir el resguardo de recogida
+bench_receipt,Abrir el recibo de pago
+form_page,Página {0} de {1}
+form_prev,Anterior
+form_next,Siguiente
+form_signed_note,Una capa · sin cobro
+form_filed_note,Efectivo {0} → {1}
+form_archive_tab,Archivo
+form_current_tab,Encargo actual
+form_no_files,Aún no hay recibos archivados.
+wb_shelf,Piezas en el banco
+wb_preview,Vista previa del acabado
+wb_office,Mesa de encargos
+wb_series,Compras en serie
+wb_depot,Contratos del depósito
+wb_mix,Mezclar esmalte
+wb_strip,Pintura y decapado
+wb_palette,Paleta
+wb_jig,Guía de alineación
+desk_date,Día {0}
+agenda_0,Hoy
+agenda_1,Próximas
+agenda_2,Cobradas
+agenda_no_future,No hay recogidas futuras.
+agenda_due,Día {0} · {1}
+album_wear,Desgaste {0}
+desk_units,Solicitud · {0} piezas
+desk_budget,Fondos del comprador · {0}
+desk_no_buyer,Sin comprador en el mostrador
+desk_stock,Selección del estante · {0} aptas
+desk_display_value,Valor expuesto · piezas pintadas {0} / pintura suelta {1}
+desk_forecast,Con plaza libre\nVisita diaria: {0} %
+desk_referral_pending,Puede venir un cliente recomendado si queda una plaza.
+desk_referral_full,Hoy no quedan plazas. El cliente recomendado esperará.
+desk_referral_unavailable,Hoy no cabe otro encargo. El cliente recomendado esperará.
+desk_seats,Plazas normales libres al repartir · {0}
+desk_before_seats,Aún no se han contado las plazas normales de hoy.
+desk_arrived,En el mostrador · {0}
+desk_queued,En la cola · {0}
+desk_no_visit,No hay compradores del gremio citados hoy.
+desk_pick,Elegir existencias del estante
+agenda_no_settled,No hay encargos cobrados en el archivo.
+desk_sign,Letrero del taller · {0}
+desk_request,Solicitud de herramientas
+desk_for_pickup,Pendiente de entrega
+desk_substitution,Consultando existencias
+desk_receipted,Recibo de liquidación
+proof_title,Prueba de acabado
+proof_receipt,Pieza terminada
+proof_reserve,Pintura de la tienda · {0}/{1} dosis
+proof_cost,Al confirmar: {0} dosis de la tienda · un turno hoy · desgaste {1}
+proof_unmask,Quitar la pinza de enmascarar
+pair_due,Recogida · día {0}
+pair_remit,Pago previsto por la pareja {0} − comisión {1} = abono previsto {2}
+case_seal,Caja n.º {0}
+case_load,{0} / {1} botes
+case_standing,Autorización permanente
+case_listed,Venta puntual
+case_held,Reservada por la tienda
+case_price_tag,Mínimo por bote · {0}
+case_no_floor,Sin mínimo fijado
+pair_setup,Pago ahora {0} · {1} dosis · {2} turnos
+sheet_cash,Efectivo de la tienda · {0}
+sheet_offer,Encargo del cliente
+sheet_range,Oferta {0}–{1} · límite {2}
+sheet_job,Banco de encargos
+sheet_work,Pasadas {0} · desgaste {1} · bruto previsto {2}
+sheet_blend,Mezcla elegida · {0}
+sheet_imprint,Registro de estampado
+sheet_pick_pair,Existencias para el coleccionista
+sheet_chosen,Primera pieza · n.º {0}
+sheet_pick_first,Elige la primera pieza de la pareja.
+sheet_pair_record,Registro de recogida de la pareja
+sheet_paid,Pagado · {0}
+sheet_zero,Devuelto · pago 0
+sheet_due,Importe acordado {0} · recogida el día {1}
+sheet_display,Reserva de escaparate
+sheet_broker,Oferta del intermediario
+sheet_bid_floor,Precio garantizado {0} · con prima {1} · recogida al precio garantizado el día {2}
+sheet_no_guest,Sin comerciante de pintura en el mostrador
+sheet_strip,Bandeja de recuperación de pintura
+sheet_strip_cost,Coste {0} · recupera hasta {1} dosis
+sheet_hand,Tamiz manual
+sheet_metered,Tamiz dosificador
+sheet_yield,Dosis secas {2} · rendimiento del turno {0} · aglutinante {1}
+sheet_jar,Bote n.º {0} · {1}/{2} dosis
+sheet_jar_cost,Coste de la pintura {0} · depósito {1}
+sheet_fit,Instalación del mezclador
+sheet_dispatch,Cajas a la venta {0} · paquetes de pigmento {1} · efectivo {2}
+sheet_authority,Autorización de llenado recurrente
+sheet_limit,Hasta {0} botes · oferta habitual {1} por bote
+sheet_preset,Muestra firmada el día {0} · {1} piezas
+sheet_series,Adelanto {0} · abono previsto {1} · recogida el día {2}
+sheet_replace,Sustituciones del estante
+sheet_bid,Tasación actual · {0}
+sheet_series_record,Registro de recogida de la serie
+sheet_leaf,Muestra {0} de {1}
+sheet_signed,Firmado · día {0}
+sheet_pair_paid,Pago por la pareja {0} · saldo del comprador {1}
+sheet_estimate,Tasación · {0}
+sheet_pair_tab,Parejas a juego
+sheet_fill_net,Beneficio previsto a la oferta habitual · {0}
+sheet_shop_received,La tienda cobró {0}
+sheet_depot_stock,Muestra del día {0} · {1} piezas · {2} dosis del cliente
+sheet_depot_due,Al cierre del día {0} · hasta {1}
+sheet_unpaid,Pago del comprador 0 · comisión 0 · cobro de la tienda 0.
+jig_resources,{0} dosis de turquesa · {1} créditos · 1 turno
+jobs_blocked,Trabajo no disponible
+stock_tools,Compro herramientas de mano o armas cuerpo a cuerpo. Me quedan {0}.
+stock_firearms,Compro armas de fuego. Me quedan {0}. Pon una en el mostrador.
+crew_walkin_budget,"Si dejamos el encargo, puedo comprar herramientas de mano o armas cuerpo a cuerpo. Tengo {0}."
+crew_native_counter,Ver otras ofertas en el mostrador
+crew_index,Cuadrilla · firma día {0} · recogida día {1}
+crew_buyer_left,Saldo del comprador {0}
+crew_deposit_applied,La señal de {0} está incluida en el pago del encargo.
+crew_deposit_released,La señal de {0} se ha devuelto al presupuesto del cliente.
+crew_attended,El cliente acudió el día {0}.
+crew_no_ready_lot,Ninguna entrega a su alcance
+crew_client_estimate,Tras pintar: bruto {0} · cobro {1}
+crew_lot_estimate,{0} en stock · oferta {1} · cobro {2}
+section_market,Mercado
+section_weights,Pesos de los acabados
+section_pricing,Precios
+section_wear,Desgaste
+section_development,Diagnóstico
+debug_pool_rise,Provocar una subida para una categoría de armas
+debug_pool_fall,Provocar una bajada para una categoría de armas
+debug_finish_rise,Provocar una subida para un acabado
+debug_finish_fall,Provocar una bajada para un acabado
+mod_description,"Compra y vende artículos pintados. Para aceptar encargos, compra una licencia de taller a Wild y recoge las herramientas y el letrero en el mostrador trasero. Consulta los encargos y recibos en la carpeta, y las cotizaciones de los acabados en el periódico y el calendario."
+cfg_invalid_short,Revisa los ajustes
+cfg_random,Aleatorio
+bench_workshop,Taller
+guide_name,Manual de pintura
+guide_title_1,El primer encargo
+guide_body_1,"Compra la licencia a Wild. Recoge carpeta, bandeja y letrero al fondo. Expón el letrero antes de abrir.\n\nEstibadora: «Ver el encargo». Deja la franja naranja. Ella trae cúter y pintura.\n\n«Aceptar el encargo» → «Empezar en la bandeja» → «Aplicar una capa». Vuelve a la hoja: «Entregar y cobrar»."
+guide_title_2,La carpeta
+guide_body_2,"Abre «Citas con clientes». En un encargo pulsa antes «Archivo» y en un recibo, «Citas y archivo».\n\nMira quién aporta la pieza y la pintura y cuándo hay que entregar. Firma cuando el cliente se siente.\n\nEntrega antes de despedirlo para cobrar. Tras leer un recibo vuelve con «Encargo actual»."
+guide_title_3,¿Falta pintura?
+guide_body_3,"«Citas con clientes» → «Expositor y clientela». El artesano jubilado viene cada 3 días. Compra turquesa al terminar la charla. El comerciante compra pintura.\n\nMarca 8848 a mano. Luego usa la marcación rápida bajo el teléfono. Una recarga diaria por 12, entrega en el mostrador del fondo.\n\nDoble clic en el inventario principal. Deja 4 de 8 huecos para la lata entera."
+guide_title_4,Preparar pintura
+guide_body_4,Con el artesano presente abre «Banco de esmalte Turquesa del puerto» en la bandeja o «Taller de pintura» → «Mezclar esmalte».\n\nCompra pigmento y deja el depósito del bote. Reserva turno y aglutinante. «Tamizar y llenar el bote».\n\n«Pasar … dosis al bote de trabajo» para pintar. El tamiz dosificador admite 4 por turno.
+guide_title_5,Pintar mercancía propia
+guide_body_5,Pon un cúter sin pintar en el inventario principal. En la bandeja abre «Taller de pintura». Elige el cúter y «Vista previa del acabado».\n\nPinta el mango entero o conserva la franja naranja con la pinza. Probar es gratis. Confirmar consume 4 dosis y el turno de hoy.\n\nVéndelo o exponlo para atraer clientes.
+guide_title_6,Del bote a la caja
+guide_body_6,"Monta el módulo mezclador de circuito cerrado del contrabandista en la bandeja. Guarda la receta de un bote lleno de pintura propia de calidad. Conserva el bote.\n\nAutoriza la reposición. Reserva dinero, turno y espacio para la visita del artesano.\n\nExpón una muestra. Ofrece otra caja con un mínimo por bote. Cada cliente compra lo que pueda pagar."
+note_read,Pulsa la nota para leer el manual.
+note_folder,"Al llegar la estibadora, «Ver el encargo». Elige el acabado antes de firmar. Consulta fechas en «Citas con clientes»."
+note_tray,"Tras firmar, «Aplicar una capa» en la bandeja. Vuelve a la carpeta para entregar y cobrar. La pintura del cliente no consume la tuya."
+note_refill,Compra una recarga de Turquesa del puerto al artesano jubilado o llama al 8848. Deja 4 dosis libres. Doble clic en el inventario principal.
+note_enamel,"Compra pigmento al artesano jubilado. Pide un bote, tamiza y llénalo. Luego vierte el esmalte en el bote de trabajo."
+note_mixer,Guarda la receta de un bote lleno de tu esmalte de calidad. Conserva la muestra y autoriza la reposición para la visita del artesano.
+note_case,Expón una muestra. Pon otra caja a la venta desde el inventario principal. El mínimo es por bote.
+note_line,"Elige calidad, mínimo por bote y cantidad a reponer. La autorización permanente solo afecta a esta caja."
+note_visits,Expón el letrero antes de abrir. Los clientes de pintura necesitan una plaza ordinaria libre. El artesano tiene cita aparte.
+note_empty,Recarga del artesano o del 8848.\nDoble clic en inventario principal.
+note_stock,Pon un cúter sin pintar en el inventario principal. La vista previa es gratis. Confirmar gasta 4 dosis de la tienda y el turno de hoy.
+paint_phone_card,Tarjeta del proveedor de pintura
+paint_phone_desc,Marca 8848 para pedir Turquesa del puerto. El número se guarda tras llamar. Recoge la lata en el mostrador del fondo y haz doble clic en el inventario principal.
+paint_phone_name,Proveedor de pintura
+paint_phone_quote,Una recarga de Turquesa del puerto de 4 dosis cuesta 12 con envío al mostrador del fondo. Solo una al día. ¿La pides?
+paint_phone_buy,Pedir por 12
+paint_phone_cancel,"No, gracias"
+paint_phone_done,Entregada en el mostrador del fondo. Has pagado 12.
+paint_phone_limit,Ya has hecho un pedido hoy. Vuelve a llamar mañana.
+paint_phone_full,Haz sitio en el mostrador del fondo y vuelve a llamar. Sin cargo.
+paint_phone_cash,Necesitas 12 para el pedido. No se ha cobrado nada.
+paint_phone_locked,Compra primero la licencia de Camo Crafter a Wild.
+paint_phone_retry,"Vuelve a llamar, por favor. No se ha cobrado nada."

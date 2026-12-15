@@ -15,7 +15,10 @@ namespace CsSkin.Mod
         internal const string FolderSprite="work_order_folder", TraySprite="portable_coating_tray";
         private const string Issued="order_book_issued_v1";
         internal const string Sign="cs_skin_coating_workshop_sign", Kit="cs_skin_starter_hand_kit";
-        private static readonly string[] Bundle={Id,Sign,Kit};
+        internal const string PhoneCard="cs_skin_paint_phone_card";
+        private const string CardSprite="paint_phone_card";
+        private static PaperUI? contact;
+        private static readonly string[] Bundle={Id,Sign,Kit,PhoneCard};
         private static string IssuedKey(string id)=>id==Id?Issued:id+"_issued_v1";
         private static bool PreviouslyIssued(string id)=>ModHelper.GetModData(ModEntry.Id,IssuedKey(id),"")=="1";
         private static bool MayClaimBook=>HandKit.ArtisanOpen || PreviouslyIssued(Id) || HandKit.HasOrderHistory ||
@@ -48,6 +51,7 @@ namespace CsSkin.Mod
         }
         internal static void Disable()
         {
+            CloseContact();
             ModHook.OnGameLoadedInit-=BeginLoad;
             ModHook.OnModItemDirectoryInit-=Register;
             foreach(var id in Bundle)directory?.Remove(id);
@@ -68,7 +72,37 @@ namespace CsSkin.Mod
             items.Set(TradeCase.Id,TradeCase.Create);
             items.Set(Sign,()=>CreateEquipment(true));
             items.Set(Kit,()=>CreateEquipment(false));
+            items.Set(PhoneCard,CreateContact);
             directory=items;
+        }
+        private static GameItem CreateContact()
+        {
+            var item=ItemDirectory.CreateEmptyItem(PhoneCard).SetSpriteAndShapeFromMod(ModEntry.Id,CardSprite);
+            item.name=MarketPanel.L("paint_phone_card");
+            item.shortDescription=MarketPanel.L("paint_phone_desc");
+            item.unitValue=0;
+            item.SetGameItemType("DOCUMENT");
+            item.EnableTag("DOCUMENT",false);
+            item.EnableTag("IMPORTANT_TAG",false);
+            AudioHelper.InitCartonCard(item);
+            item.mayStackItemFunc=(a,b)=>false;
+            // As with CardMining, reading the card never initiates a call.
+            item.canActivateSlotItemFunc=item.mayActivateSlotItemFunc=(card,inventory,slot)=>true;
+            item.onActivateSlotItemFunc=(card,inventory,slot)=>{
+                if(contact==null || !contact.IsAlive)
+                    contact=PaperUI.Create(ModEntry.Id+":paint_contact",ModEntry.Id+":paint_phone_flyer",480,240,ModEntry.Id)
+                        .SetChrome(true,true,false,false)
+                        .AddPage(MarketPanel.L("paint_phone_name"))
+                        .AddLocalizedText(99,20,191,25,"paint_phone_name","title","supplier","left",15)
+                        .AddLocalizedText(99,55,202,85,"paint_phone_desc","body","instructions","left",11);
+                contact.Show();
+            };
+            return item;
+        }
+        private static void CloseContact()
+        {
+            if(contact?.IsAlive==true)contact.Close();
+            contact=null;
         }
         private static GameItem Create()
         {
@@ -144,6 +178,7 @@ namespace CsSkin.Mod
                 case Id: nameKey="book_name";descriptionKey="book_desc";break;
                 case Sign: nameKey="licence_sign";descriptionKey=SignDescription;break;
                 case Kit: nameKey="licence_kit";descriptionKey="licence_kit_desc";break;
+                case PhoneCard: nameKey="paint_phone_card";descriptionKey="paint_phone_desc";break;
                 case TradeCase.Id: nameKey="case_name";descriptionKey="case_desc";break;
                 case ShelfJar.Id: nameKey="shelf_name";descriptionKey="shelf_desc";break;
                 case LoopMixer.Id: nameKey="mixer_name";descriptionKey="mixer_desc";break;
@@ -152,7 +187,7 @@ namespace CsSkin.Mod
             }
             name=MarketPanel.L(nameKey);description=MarketPanel.L(descriptionKey);return true;
         }
-        internal static bool Protected(GameItem item)=>item!=null && (IsBook(item) || item.identifier==Kit || item.identifier==Sign || item.identifier==ShelfJar.Id || item.identifier==TradeCase.Id);
+        internal static bool Protected(GameItem item)=>item!=null && (IsBook(item) || item.identifier==Kit || item.identifier==Sign || item.identifier==PhoneCard || item.identifier==ShelfJar.Id || item.identifier==TradeCase.Id);
         internal static bool ContainsBook(GameItem item)=>Protected(item) || item!=null && item.FindAllChildItems().Any(Protected);
         private static bool Present(string id)=>PlayerStore.Instance.FindAllItem(false).Any(item=>item.identifier==id);
         internal static bool HasOwnedKit=>PlayerStore.Instance.FindAllItem(false).Any(item=>
@@ -161,7 +196,7 @@ namespace CsSkin.Mod
             EmporiumEntry.Instance!=null && WorkshopInventory.Main!=null &&
             (ItemMouseDragHandler.current==null || !ItemMouseDragHandler.current.IsDraggingItem);
 
-        private static void BeginLoad(){ForgetStationery();ClearWaitingGifts();pending=false;retryScheduled=false;observedLicence=false;displayedRate=0;}
+        private static void BeginLoad(){CloseContact();ForgetStationery();ClearWaitingGifts();pending=false;retryScheduled=false;observedLicence=false;displayedRate=0;}
         internal static void ResetDelivery(string _){ClearWaitingGifts();RetryDelivery();}
         internal static void RetryDelivery(){retryScheduled=false;pending=true;}
         internal static void LicencePurchased(){RetryDelivery();Tick();}
@@ -200,6 +235,7 @@ namespace CsSkin.Mod
             foreach(string id in Bundle)
             {
                 if(PreviouslyIssued(id) || !(id==Id?MayClaimBook:HandKit.ArtisanOpen))continue;
+                if(id==PhoneCard && PaintPhone.Conflicting)continue;
                 string result=Deliver(id,true);
                 if(result=="gift_wait" || result=="book_wait")
                 {
@@ -220,7 +256,7 @@ namespace CsSkin.Mod
             issuing=true;
             try
             {
-                if(!Bundle.Contains(id))return "book_wait";
+                if(!Bundle.Contains(id) || (id==PhoneCard && !gift))return "book_wait";
                 if(Present(id))
                 {
                     if(waitingGifts.TryGetValue(id,out var unused))
@@ -313,7 +349,7 @@ namespace CsSkin.Mod
             builder.AddLabel(MarketPanel.L("book_collect_hint"),"claim_status");
             foreach(string id in Bundle)
             {
-                if(!PreviouslyIssued(id) || (id!=Id && !HandKit.ArtisanOpen) || Present(id))continue;
+                if(id==PhoneCard || !PreviouslyIssued(id) || (id!=Id && !HandKit.ArtisanOpen) || Present(id))continue;
                 builder.AddButton(MarketPanel.L(id==Id?"book_claim":id==Sign?"licence_claim_sign":"licence_claim_kit"),()=>{
                     if(!Here() || !panel.IsVisible)return;
                     string message=MarketPanel.L(Claim(id));

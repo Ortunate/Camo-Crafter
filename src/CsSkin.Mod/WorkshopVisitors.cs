@@ -114,6 +114,7 @@ namespace CsSkin.Mod
 
         internal static void Enable()
         {
+            PaintPhone.Enable();
             foreach(string id in new[]{Collector,Merchant,Artisan,WholesaleBuyer})
                 StoreClientListDict.storeClientDict[id]=()=>Create(id);
             StoreClientListDict.storeClientDict[CrewDesk.Pickup]=CrewDesk.CreatePickup;
@@ -123,6 +124,7 @@ namespace CsSkin.Mod
         }
         internal static void Disable()
         {
+            PaintPhone.Disable();
             departedArtisan=null;departedCollector=null;
             StoreClientListDict.storeClientDict.Remove(CrewDesk.Pickup);
             StoreClientListDict.storeClientDict.Remove(DailyVisit.Pickup);

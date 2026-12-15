@@ -231,14 +231,14 @@ pair_returned,Commande close sans paiement ni retrait. Les pièces n° {0} et {1
 pair_pending,Réservé pour le jour {0} · {1} pour la paire. Gardez les n° {2} et {3} disponibles. Annuler libère la réservation de ce cycle.
 pair_book,Vitrine de la station · paires assorties
 wilde_name,Camo Crafter
-wilde_terms,"Votre classeur, votre enseigne et votre plateau de peinture vous attendent sur le comptoir du fond. Un plateau neuf contient 8 doses de Turquoise du port. Ouvrez-le pour voir ce qu’il reste."
+wilde_terms,"Retirez le classeur, l’enseigne, le plateau et la carte du fournisseur de peinture au comptoir du fond. Ouvrez le plateau pour voir le stock. Il contient au départ 8 doses de Turquoise du port."
 wilde_open,Chez Wild · licence Camo Crafter
 licence_subtitle,Licence professionnelle d’atelier
 licence_gate,"Vendez et achetez des objets peints au comptoir. La licence Camo Crafter de Wild vous donne accès aux nouvelles commandes, aux outils et aux fournisseurs de peinture."
 licence_sign,Enseigne d’atelier de peinture
 licence_sign_desc,Enseigne de débutant. Exposez-la en vitrine pour faire connaître votre atelier.
 licence_kit,Plateau de peinture portatif
-licence_kit_desc,Ouvrez le plateau pour voir le Turquoise du port restant. Une nouvelle boutique reçoit 8 doses.
+licence_kit_desc,Ouvrez le plateau pour voir le Turquoise du port restant. Une nouvelle boutique reçoit 8 doses. Cliquez sur le ? de la fenêtre pour lire le guide.
 licence_claim_sign,Retirer l’enseigne de l’atelier
 licence_claim_kit,Retirer le nécessaire de peinture
 sign_delivered,Votre enseigne d’atelier se trouve dans la réserve.
@@ -357,7 +357,7 @@ series_state_0,Total signé {0}. L’acheteur détient encore {1}. Gardez les pi
 series_state_1,Lot retiré · paiement unique {0}. Solde de l’acheteur {1}.
 series_state_2,Contrat clos sans paiement sur l’offre de {0}. L’acheteur garde {1}. Les pièces restent en boutique.
 book_name,Classeur de commandes
-book_desc,"Ouvrez-le pour consulter les commandes et les reçus de la boutique. En cas de perte, la papeterie vous le remplace gratuitement."
+book_desc,"Ouvrez-le pour consulter les commandes et les reçus de la boutique. En cas de perte, la papeterie vous le remplace gratuitement. Cliquez sur le ? de la fenêtre pour lire le guide."
 book_counter,Papeterie
 book_claim,Retirer un classeur de commandes gratuit
 book_collect_hint,Retirez vos premiers cadeaux au comptoir du fond de la boutique. La papeterie remplace le matériel perdu après livraison.
@@ -381,7 +381,7 @@ visits_merchant_talk,"J’achète les bidons scellés de Turquoise du port. Pour
 visits_collector,Collectionneur de finitions
 visits_collector_talk,J’aimerais voir vos pièces peintes. Qu’avez-vous à vendre ?
 visits_refill,Recharge de Turquoise du port
-visits_refill_desc,Quatre doses utilisables. Exposez ou vendez le bidon scellé. Utilisez-le depuis la réserve pour verser les quatre doses dans le nécessaire. Sans consigne.
+visits_refill_desc,Bidon scellé à exposer ou vendre. Sans consigne. Libérez au moins 4 doses dans le pot du plateau. Double-cliquez dans l’inventaire principal pour verser les 4 doses à la fois.
 visits_today,L’artisan retraité figure parmi les fournisseurs attendus aujourd’hui.
 crew_title,Commandes de l’équipe d’entretien
 crew_name,Acheteur de l’équipe d’entretien
@@ -744,3 +744,39 @@ mod_description,"Achetez et vendez des pièces peintes. Pour prendre des command
 cfg_invalid_short,Vérifiez les réglages
 cfg_random,Aléatoire
 bench_workshop,Atelier
+guide_name,Guide de l’atelier
+guide_title_1,Première commande
+guide_body_1,"Achetez la licence à Wild. Prenez classeur, plateau et enseigne au fond. Exposez l’enseigne avant d’ouvrir.\n\nDockeuse : « Voir la commande ». Gardez la bande orange. Elle apporte cutter et peinture.\n\n« Prendre la commande » → « Ouvrir le plateau » → « Appliquer une couche ». Sur la fiche, « Livrer et encaisser »."
+guide_title_2,Le classeur
+guide_body_2,"Ouvrez « Rendez-vous clients ». Depuis une commande, passez par « Archives ». Depuis un reçu, « Rendez-vous et archives ».\n\nQui fournit la pièce et la peinture ? Quand livrer ? Attendez que le client soit assis pour signer.\n\nLivrez avant son départ pour encaisser. « Commande en cours » vous ramène à la fiche."
+guide_title_3,Besoin de peinture ?
+guide_body_3,"« Rendez-vous clients » → « Vitrine et clientèle ». L’artisan retraité vient tous les 3 jours. Achetez la turquoise après le dialogue. Le marchand achète.\n\nComposez le 8848 à la main, puis utilisez le raccourci sous le téléphone. Une recharge par jour, 12 livrée au comptoir du fond.\n\nDouble-clic dans l’inventaire principal. Libérez 4 places sur 8 pour le bidon entier."
+guide_title_4,Préparer l’émail
+guide_body_4,"Artisan présent, ouvrez l’« Établi d’émail Turquoise du port » sur le plateau ou « Atelier de peinture » → « Préparer l’émail ».\n\nAchetez du pigment et versez la consigne du pot. Prévoyez une séance et du liant. « Tamiser et remplir le pot ».\n\nPour peindre, « Verser … doses dans le pot de travail ». Le tamis doseur traite 4 doses par séance."
+guide_title_5,Peindre vos articles
+guide_body_5,"Placez un cutter brut dans l’inventaire principal. Sur le plateau, ouvrez « Atelier de peinture ». Choisissez le cutter puis « Aperçu de la finition ».\n\nManche entier ou pince pour garder la bande orange ? L’aperçu est gratuit. Valider prend 4 doses et la séance du jour.\n\nVendez le cutter ou exposez-le."
+guide_title_6,Du pot à la caisse
+guide_body_6,"Montez le module mélangeur en circuit fermé du contrebandier sur le plateau. Enregistrez la recette d’un pot plein de votre émail de qualité. Gardez le pot.\n\nAutorisez les achats. Prévoyez argent, temps et place pour la visite de l’artisan.\n\nExposez un échantillon. Proposez une autre caisse au prix plancher par pot. Les clients achètent selon leurs moyens."
+note_read,Cliquez sur la note pour lire le guide.
+note_folder,"À l’arrivée de la dockeuse, « Voir la commande ». Choisissez la finition avant de signer. Dates dans « Rendez-vous clients »."
+note_tray,"Après signature, « Appliquer une couche » sur le plateau. Livrez depuis le classeur pour encaisser. La peinture fournie épargne votre stock."
+note_refill,Achetez la recharge de Turquoise du port à l’artisan retraité ou appelez le 8848. Libérez 4 doses. Double-cliquez dans l’inventaire principal.
+note_enamel,"Achetez les pigments à l’artisan retraité. Prenez un pot, tamisez et remplissez-le. Versez ensuite l’émail dans le pot de travail."
+note_mixer,Enregistrez la recette d’un pot plein de votre émail de qualité. Gardez le pot et autorisez les achats pour la visite de l’artisan.
+note_case,Exposez un échantillon. Mettez en vente une autre caisse de l’inventaire principal. Prix plancher par pot.
+note_line,"Choisissez qualité, prix plancher par pot et quantité à refaire. L’autorisation permanente ne vaut que pour cette caisse."
+note_visits,Exposez l’enseigne avant d’ouvrir. Les clients de l’atelier ont besoin d’une place ordinaire libre. L’artisan vient sur rendez-vous.
+note_empty,Recharge chez l’artisan ou 8848.\nDouble-clic en inventaire principal.
+note_stock,Cutter brut dans l’inventaire principal. Aperçu gratuit. Valider consomme 4 doses de la boutique et la séance du jour.
+paint_phone_card,Carte du fournisseur de peinture
+paint_phone_desc,Appelez le 8848 pour la Turquoise du port. Le premier appel mémorise le numéro. Retirez le bidon au comptoir du fond et double-cliquez dessus dans l’inventaire principal.
+paint_phone_name,Fournisseur de peinture
+paint_phone_quote,"La recharge de Turquoise du port de 4 doses coûte 12, livraison au comptoir du fond comprise. Une par jour. Vous commandez ?"
+paint_phone_buy,Commander pour 12
+paint_phone_cancel,Non merci
+paint_phone_done,La recharge est au comptoir du fond. Vous avez payé 12.
+paint_phone_limit,Vous avez déjà commandé aujourd’hui. Rappelez demain.
+paint_phone_full,Faites de la place au comptoir du fond et rappelez. Aucun frais.
+paint_phone_cash,Il vous faut 12 pour commander. Aucun frais.
+paint_phone_locked,Achetez d’abord la licence de Camo Crafter auprès de Wild.
+paint_phone_retry,Merci de rappeler. Aucun frais.

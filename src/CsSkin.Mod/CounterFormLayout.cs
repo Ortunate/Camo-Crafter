@@ -66,6 +66,11 @@ namespace CsSkin.Mod
             paper.sprite=CustomUIManager.Instance.GetModSprite(ModEntry.Id,texture??(layout!=null?"workshop_bench":bench?"spray_bench":"workshop_folio"));
             paper.raycastTarget=false;
             int width=layout!=null?pageWidth:bench?342:400,height=layout!=null?pageHeight:bench?232:260;
+            // Business desks can be built inside a scrolling column. The note always belongs
+            // to the fixed paper, below the draggable title and the native close button.
+            var note=new CustomUIBuilder(CustomUIManager.Instance,page.Handle);
+            bool hasNote=AddWorkshopNote(note);
+            if(hasNote)StyleWorkshopNote(note.Last,width,height);
             // Native Spawn names direct children after the element kind and public control ID.
             // Only address controls built for this state; Get logs a warning for missing controls.
             var slots=layout??(bench?BenchLayout:FolderLayout);
@@ -94,7 +99,9 @@ namespace CsSkin.Mod
                 if(rect==null)continue;
 
                 rect.anchorMin=new Vector2((float)slot.X/width,1f-(float)(slot.Y+slot.H)/height);
-                rect.anchorMax=new Vector2((float)(slot.X+slot.W)/width,1f-(float)slot.Y/height);
+                int right=slot.X+slot.W;
+                if(hasNote && slot.Y<36)right=Mathf.Min(right,width-35);
+                rect.anchorMax=new Vector2((float)right/width,1f-(float)slot.Y/height);
                 rect.offsetMin=Vector2.zero;rect.offsetMax=Vector2.zero;
                 if(slot.Id=="body")
                 {
@@ -138,6 +145,41 @@ namespace CsSkin.Mod
                 }
             }
             if(show)page.Show();
+        }
+
+        private static void StyleWorkshopNote(CustomUIElement note,int width,int height)
+        {
+            const int w=23,h=24;
+            var rect=note.Rect;
+            rect.anchorMin=new Vector2((width-30f)/width,1-32f/height);
+            rect.anchorMax=new Vector2((width-7f)/width,1-8f/height);
+            rect.offsetMin=rect.offsetMax=Vector2.zero;
+            var button=rect.GetComponentInChildren<Button>(true);
+            if(button!=null)
+            {
+                if(button.targetGraphic is Image face){face.sprite=null;face.type=Image.Type.Simple;face.color=Color.white;}
+                var colors=button.colors;
+                colors.normalColor=new Color32(246,209,125,255);
+                colors.highlightedColor=new Color32(255,236,168,255);
+                colors.selectedColor=colors.normalColor;
+                colors.pressedColor=new Color32(219,171,94,255);
+                button.transition=Selectable.Transition.ColorTint;
+                button.colors=colors;
+            }
+            if(note.text!=null)
+            {
+                var t=note.text;
+                if(t.rectTransform!=rect)
+                {
+                    t.rectTransform.anchorMin=Vector2.zero;t.rectTransform.anchorMax=Vector2.one;
+                    t.rectTransform.offsetMin=new Vector2(1,1);t.rectTransform.offsetMax=new Vector2(-1,-2);
+                }
+                t.enableAutoSizing=false;t.fontSize=17;t.alignment=TextAlignmentOptions.Center;
+                t.color=new Color32(55,55,40,255);
+            }
+            // A strip of turquoise tape and a turned corner. These details never receive clicks.
+            Mark(rect,5,0,13,3,w,h,new Color32(52,117,107,255));
+            for(int i=0;i<5;i++)Mark(rect,w-1-i,h-5+i,i+1,1,w,h,new Color32(167,114,62,255));
         }
 
         private static void Mark(RectTransform parent,int x,int y,int w,int h,int width,int height,Color32 color)

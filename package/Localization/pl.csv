@@ -1,0 +1,782 @@
+finish,Malowanie: {0}
+none,Brak
+no_wear,Zużycie: nie dotyczy
+wear,Zużycie: {0} ({1})
+tier_0,Fabrycznie nowy
+tier_1,Lekkie zużycie
+tier_2,Po testach bojowych
+tier_3,Mocne zużycie
+tier_4,Po ciężkich walkach
+skin_rust,Rdza
+skin_fade,Gradient
+skin_sapphire,Doppler — Szafir
+skin_mesh,Siatka safari
+skin_elite,Elitarne dzieło
+skin_redline,Czerwona linia
+skin_sand,Piaskowa wydma
+skin_navy,Anodowany granat
+skin_nitro,Nitro
+cfg_chance,Szansa na malowanie (%)
+cfg_new_only,Dotyczy nowo tworzonych przedmiotów. Istniejące malowania pozostają bez zmian.
+cfg_logging,Włącz diagnostykę losowania
+cfg_logging_help,Zapisuj wyniki losowań i przyczyny pominięcia (do 200 wpisów na sesję).
+cfg_details,Pokaż stan malowania w podpowiedziach
+cfg_details_help,"Rozróżnia stany UNASSIGNED, ROLLED_NONE i błędny zapis. Nie modyfikuje przedmiotów."
+cfg_fixed,Stałe zużycie nowych malowań
+cfg_wear,"Stałe zużycie (0–10000; 1234 oznacza 0,1234)"
+market_title,Rynek malowań
+market_scope,Zmiany dotyczą wartości malowania. Wycena całego przedmiotu uwzględnia też jego wartość bazową. Otwarte oferty zachowują pierwotne warunki.
+market_unavailable,Dane rynku niedostępne. Sprawdź dziennik moda.
+market_summary,Przedmiot: {0}\nWartość malowania: {1}\nPozostało dni: {2}
+market_broad_supply,Zmiana cen farb. Dostawy klientów trwają jak zwykle.
+market_focused_supply,Klienci przynoszą więcej rzeczy z tym malowaniem.
+heat_pool_rise,Handlarze podbijają ceny: {0}
+heat_pool_fall,Handlarze obniżają ceny: {0}
+heat_finish_rise,Kolekcjonerzy poszukują: {0}
+heat_finish_fall,Nadpodaż na stacji: {0}
+heat_calendar,{0} {1}
+heat_terms,Premia za malowanie {0} zmienia się o {1} od dnia {2} do dnia {3} włącznie.
+heat_supply,Klienci przynoszą więcej rzeczy z tym malowaniem.
+workshop_title,Warsztat malarski
+pool_0,Malowania broni białej
+pool_1,Malowania broni palnej
+pool_2,Malowania pozostałej broni
+close,Zamknij
+cfg_base_share,Udział ceny bez malowania (%)
+cfg_next_trade,Od następnej transakcji. Wyższy udział zmniejsza wpływ malowania na cenę.
+cfg_market_key,Skrót ustawień warsztatu
+cfg_market_key_help,Skrót ustawień warsztatu: {0}. Zmień go lub wyłącz w Opcje → Klawisze.
+cfg_market_key_enabled,Włącz skrót ustawień warsztatu
+cfg_market_key_toggle_help,"Wyłącz i zatwierdź, aby zachować klawisz bez otwierania ustawień. Włącz i zatwierdź, aby go przywrócić."
+cfg_market_key_off,Wył.
+key_upgrade,Poprzedni klawisz ustawień: {0}. Obecny skrót: {1}.
+key_use,Użyj {0}
+key_restore,Przywróć {0}
+cfg_skin,Wymuś malowanie nowych przedmiotów
+cfg_skin_help,Tylko do testów. Wybór działa w odpowiedniej kategorii. Losowanie zachowuje zwykłe zasady.
+cfg_fixed_seed,Stałe ziarno wzoru
+cfg_seed,Ziarno wzoru
+dialog_seller_0,Warto przyjrzeć się temu malowaniu: {0}.
+dialog_seller_1,Płacisz za broń i za malowanie.
+dialog_seller_2,Zachowałem tę sztukę dla malowania.
+dialog_seller_3,"Sprawdź zużycie, zanim podasz cenę."
+dialog_buyer_0,Masz coś z malowaniem {0}?
+dialog_buyer_1,To malowanie wpadło mi w oko.
+dialog_buyer_2,Najpierw obejrzę malowanie.
+dialog_buyer_3,To będzie do mojej kolekcji.
+dialog_new,Fabrycznie nowy? To rozumiem!
+dialog_scarred,Farba ma najlepsze dni za sobą.
+dialog_hot,Ostatnio wszyscy pytają o {0}.
+dialog_cold,Ostatnio na rynku pełno rzeczy z malowaniem {0}.
+cfg_dialogue,Szansa na rozmowę o malowaniu (%)
+cfg_dialogue_help,Najwyżej raz na wizytę zwykłego handlarza bronią. Nie przerywa rozmowy.
+cfg_cache,Limit pamięci grafik (MiB)
+cfg_cache_help,"Wygenerowane piksele zajmują najwyżej 128 MiB. Najpierw usuwa nieużywane grafiki, a po zapełnieniu używa oryginałów. Pamięć tymczasowa liczona osobno."
+cfg_cycle_days,Długość cyklu rynku (dni)
+cfg_broad,Szansa na zmianę całej kategorii (%)
+cfg_positive,Szansa na wzrost cen (%)
+cfg_next_cycle,Obowiązuje od kolejnego cyklu. Bieżąca zmiana cen trwa nadal.
+cfg_weight,{0}: waga względna
+cfg_weights_help,"Wagi muszą być nieujemne, a suma dla kategorii lub rozkładu zużycia dodatnia. Tylko nowe przedmioty."
+cfg_multiplier,{0}: mnożnik (%)
+cfg_discount,{0}: maks. obniżka za zużycie (%)
+cfg_discounts_help,Obniżka może rosnąć wraz ze zużyciem lub pozostać stała. Dla nowych wynosi zero. Od następnej transakcji.
+cfg_invalid,Błędne ustawienia. Zachowano ostatnie poprawne wartości. Sprawdź sumy wag i kolejność obniżek za zużycie.
+rarity_0,Klasa konsumencka
+rarity_1,Klasa przemysłowa
+rarity_2,Klasa wojskowa
+rarity_3,Zastrzeżone
+rarity_4,Poufne
+rarity_5,Tajne
+skin_harbor_teal,Portowy turkus
+kit_title,Przenośna taca malarska
+kit_full,Cała rękojeść
+kit_stripe,Oryginalny pas na rękojeści
+kit_hint,"Użyj tacy, aby pomalować przedmiot. Ustawienia warsztatu: {0}."
+kit_stock,Puszka startowa · pozostało {0}/8 porcji
+kit_choose,Przeciągnij próbkę na niemalowany nożyk lub wybierz go do podglądu.
+kit_target,Wybierz nożyk z zapasów sklepu.
+kit_empty,Umieść w zapasach pojedynczy niemalowany nożyk.
+kit_before,Oryginał
+kit_clip,Załóż osłonę · zachowaj pomarańczowy pas
+kit_cost,"4 porcje · dziś 1 zmiana · zużycie 0,2000 · podgląd gratis"
+kit_apply,Zastosuj wybrany wariant
+kit_cancel,Anuluj podgląd
+kit_invalid,Otwórz tacę ponownie
+kit_unavailable,Potrzebujesz czterech porcji i wolnej zmiany dzisiaj.
+kit_changed,Podgląd wygasł. Otwórz tacę i sprawdź przedmiot.
+kit_receipt,Wykonano: {0} · zużyto 4 porcje · pozostało {1} · zmiana wykorzystana
+jobs_title,Zlecenia klientów
+jobs_owner,Dokerka · pomaluj mój nożyk
+jobs_buyer,Straganiarz · kupię nożyk ze sklepu
+jobs_intro,"Gdy sklep jest otwarty, a stanowisko wolne, możesz przyjąć zlecenie na materiale klienta. Wybierz klienta, aby poznać warunki."
+jobs_service_offer,Mam swój nożyk i sześć porcji portowego turkusu. Pożyczę ci zestaw. Płacę {0} za turkus i {1} więcej za zachowanie starego pasa. Odlicz materiały od wynagrodzenia.
+jobs_stock_offer,Kupię ten nożyk w portowym turkusie za {0} łącznie. Za lekkie zużycie dopłacę {1}. Użyj własnej farby i zapłać za materiały przy rozpoczęciu.
+jobs_options,"Jedna warstwa: 4 porcje, 4 kredyty i odbiór dnia {0}. Dwie: 6 porcji, 8 kredytów i odbiór dnia {1}. Każda warstwa zajmuje dzień."
+jobs_accept,Przyjmij zlecenie
+jobs_signed,Odbiór dnia {0}. Przeciągnij zlecenie na nożyk lub wybierz go do podglądu.
+jobs_swatch,Zlecenie · portowy turkus
+jobs_cutter,Nożyk · podgląd
+jobs_withdraw,Oddaj nierozpoczęte zlecenie
+jobs_abandon,Wycofaj się · przepadną zapłata i poniesione nakłady
+jobs_wait,Odbiór przy otwarciu dnia {0}. Zmieszano {1} porcji. Materiały: {2}.
+jobs_returned,Zamknięto bez zapłaty. Nożyk wraca do właściciela. Niesprzedany towar zostaje w sklepie.
+jobs_recover,"Otwórz zlecenia, aby sprawdzić zamówienie i materiały."
+jobs_no_stock,Do sprzedaży umieść w zapasach własny niemalowany nożyk. Kupujący odbiera pojedynczy egzemplarz bez ograniczeń.
+jobs_next,Nowe oferty pojawią się przy kolejnym otwarciu.
+jobs_closed,"Otwórz sklep, aby przyjmować zamówienia."
+jobs_quote,Uzgodniono {0} + premia {1} − materiały {2} = {3} netto
+jobs_inputs_service,Farba klienta: {0} porcji · zmiany: {1} · zużycie {2} · odbiór dnia {3}. Bez zaliczki.
+jobs_inputs_stock,Farba sklepu: {0} porcji · zmiany: {1} · zużycie {2} · odbiór dnia {3}. Przechowaj nożyk w sklepie do odbioru.
+jobs_unclip,Pomaluj całą rękojeść
+jobs_second,Jutro nałóż drugą warstwę
+jobs_single,Dziś nałóż jedną warstwę
+jobs_confirm,Potwierdź obróbkę i termin
+jobs_paid,Pokwitowanie · uzgodniono {0} + premia {1} − materiały {2} − prowizja {3} = {4} netto
+jobs_service_return,Klient odebrał swój nożyk. Zużyto {0} porcji klienta i {1} zmian. Zapłacono dnia {2}.
+jobs_stock_sold,Kupujący odebrał nożyk sklepu. Zużyto {0} porcji sklepu i {1} zmian. Zapłacono dnia {2}.
+jobs_unavailable,"Sprawdź godziny otwarcia, wolne zmiany i materiały"
+jobs_balances,Kasa na początku: {0} · po odbiorze: {1}
+jobs_stock_today,Nożyk bez farby {0} · zapłać teraz {1} · dziś otrzymasz {2}
+jobs_stock_tomorrow,Nożyk bez farby {0} · zapłać teraz {1} · jutro otrzymasz {2}. Druga warstwa: dodatkowe {3} za 2 porcje i jutrzejszą zmianę.
+jobs_need_advance,Praca na towarze sklepu wymaga co najmniej 4 kredytów na start. Dokerka przynosi własny nożyk i farbę.
+jobs_pickup_missing,Odbiór czeka. Odłóż uzgodniony nożyk do zapasów i zakończ otwartą wycenę przed zamknięciem.
+jobs_pickup_loading,Odbiór czeka na załadowanie zapasów sklepu.
+jobs_retry,Ponów odbiór
+jobs_legacy_unverified,"Nie udało się potwierdzić zapłaty. Zarchiwizuj zlecenie, aby zachować saldo i przyjąć następne w kolejnym cyklu."
+jobs_archive,Zarchiwizuj nierozliczone zlecenie
+jobs_archived,Stare zlecenie w archiwum. Saldo i zapasy zachowane.
+sample_book,Wzornik
+sample_reference,Opłacona próbka · dzień {0}
+sample_empty,Pierwsze wykonane zlecenie doda tu próbkę.
+sample_page,Próbka {0}/{1} · podpisano dnia {2}
+sample_recipe,{0} · zużycie {1} · ziarno {2}
+sample_older,Poprzednia próbka
+sample_newer,Następna próbka
+return_worker,Powrót dokerki · łom do kompletu
+return_signed,Zlecenie z dnia {0}. Przeciągnij je na mój łom lub wybierz łom do podglądu.
+return_crowbar,Łom · porównaj z moim nożykiem
+return_band,Pas oryginalnej farby
+return_full,Pomaluj cały trzon
+return_clip,Załóż osłonę · zachowaj czerwony pas
+return_terms,Przyniosłam łom i dwanaście porcji portowego turkusu. Pamiętasz mój nożyk z dnia {0}? Na próbce jest {1}. Płacę {2} za turkus i {3} więcej za taki sam efekt. Odlicz materiały.
+return_options,"Jedna warstwa: 8 porcji, 4 kredyty i odbiór dnia {0}. Dwie: 12 porcji, 8 kredytów i odbiór dnia {1}. Każda zajmuje dzień."
+return_collected,Dokerka odebrała łom · zużyto {0} jej porcji · zmiany: {1} · zapłacono dnia {2}.
+return_withdrawn,Łom zostaje u dokerki. Zlecenie zamknięte bez zapłaty.
+restore_owner,Straganiarka · zachowaj starą farbę
+restore_piece,Mój łom z wytartym gradientem
+restore_terms,Poleciła mi cię dokerka. Mam stary łom z gradientem i dwanaście porcji turkusu. Dam {0} za turkusowy trzon i {1} więcej za zachowanie wytartej plamy przy haku. Jednolity kolor też przyjmę za stawkę podstawową. Odlicz materiały przy odbiorze.
+restore_before,Stan początkowy · wytarty gradient
+restore_patch,Osłoń fragment gradientu
+restore_uniform,Przemaluj cały trzon
+restore_collected,Straganiarka odebrała łom · zużyto {0} jej porcji · zmiany: {1} · zapłacono dnia {2}.
+restore_withdrawn,Straganiarka zabiera swój łom. Bez zapłaty.
+palette_title,Emerytowany malarz · wkład do mieszania
+palette_intro,Wypróbuj wkład z tymi dwiema puszkami. Wybierz proporcje i obejrzyj korpus przed zmieszaniem. Te resztki dostajesz raz na sklep.
+palette_bid,"Klient przyjmie obie mieszanki, ale woli ciemną siatkę. Mieszanie zajmuje dzień. W dniu malowania sprawdź ofertę i środki kupującego w teczce zleceń."
+daily_walkin,Klient z ulicy · pomaluj mój nożyk
+daily_supplied_owner,Klient daje przedmiot i farbę. Materiały potrącane z zapłaty.
+daily_palette_owner,Klient daje korpus. Farba pochodzi z twojej puszki mieszanki.
+daily_shop_owner,Sprzedajesz własny nożyk z farbą sklepu. Zapłać za materiały na początku.
+daily_offer,Za jedną warstwę {1}. Za wariant „{0}” otrzymasz {2}. Limit zlecenia {3}.
+daily_today,Jeden dzień pracy. Odbiór dnia {0}.
+daily_extended,"Klient zamawia także drugą warstwę. Zajmuje to oba dni pracy, odbiór dnia {0}. Maksymalna zapłata {1}."
+daily_service_cash,Limit zlecenia {0} · zapłata {1} · potrącenie za materiały {2} · wpływ {3}.
+daily_stock_cash,Limit zlecenia {0} · zapłata {1} · dziś wyłóż {2} · wpływ przy odbiorze {3}.
+daily_margin,Wartość towaru {0} + odtworzenie farby {1} + materiały {2}. Zysk operacyjny {3}.
+pair_daily_terms,Limit zlecenia {0} · para {1} + premia za wzór {2} = {3} dnia {4}. Różne stopnie zużycia dają 18 więcej. Dokładne powtórzenie podpisanej kontrastowej próbki daje kolejne 18. Punkt skupu ma osobny budżet.
+pair_daily_margin,Towar przed obróbką {0} + odtworzenie farby {1} + materiały {2}. Zysk {3} przed kosztem szablonu lub {4} po jednym wynajmie.
+palette_lots,"Zapas · Siatka safari: {0} porcji, zanieczyszczenie 0,1000 · Elitarne dzieło: {1}, zanieczyszczenie 0,3800"
+palette_dark,Ciemna siatka · 4 + 4
+palette_light,Jasna siatka · 6 + 2
+palette_recipe,{0} · siatka {1} + elitarne {2} → 6 porcji · zanieczyszczenie {3} · zużycie po jednej warstwie {4}
+palette_piece,Korpus Glocka
+palette_mix,Zmieszaj 6 porcji · zajmie dzień {0} · bez opłaty
+palette_busy,Poczekaj na wolne stanowisko w godzinach otwarcia. Przed mieszaniem zakończ lub anuluj rezerwację.
+palette_jar,Puszka mieszanki · {0} · pozostało {1} porcji
+palette_owner,Emerytowany malarz · pomaluj mój korpus
+palette_terms,Daję korpus. Użyj swojej mieszanki {0}. Płacę {1} i dopłacam {2} za ten kolor. Odlicz materiały przy odbiorze. Reszta mieszanki zostaje u ciebie.
+palette_signed,Rezerwacja na dzień {0}. Przeciągnij mieszankę na mój korpus lub wybierz korpus do podglądu.
+palette_inputs,Z puszki mieszanki · {0} porcji · zmiany: {1} · zużycie {2} · odbiór dnia {3}. Bez zaliczki.
+palette_collected,Malarz odebrał korpus · {0} porcji mieszanki · zmiany: {1} · zapłacono dnia {2}.
+palette_withdrawn,Malarz zatrzymuje korpus. Zlecenie zamknięte bez zapłaty.
+jig_title,Emerytowany malarz · szablon pozycjonujący
+jig_pick,"Wybierz niemalowany nożyk ze sklepu, aby obejrzeć pierwszą sztukę do pary."
+jig_pattern,Pasy stacyjne · szeroki i wąski
+jig_proof,Dzień {0} · 4 porcje turkusu i {1} kredytów za tusz i materiały · jedna zmiana. Nożyk zostaje w sklepie.
+jig_terms,Wynajmij do dnia {0} lub kup na stałe w tej rozgrywce. Opłata przy pobraniu szablonu. Nadruk zlecasz osobno.
+jig_rent,Wynajmij · {0} kredytów
+jig_buy,Kup · {0} kredytów
+jig_owned,Ten szablon należy do sklepu.
+jig_until,Wynajem opłacony do dnia {0}.
+jig_balance,Kasa {0} · portowy turkus: {1} porcji
+jig_apply,Nanieś pasy na nożyk
+jig_done,Nadruk dnia {0} · kasa {1} · pozostało {2} porcji turkusu
+pair_title,Kolekcjoner ze stacji · rezerwacja pary
+pair_pick_cutter,Wybierz nożyk sklepu. Niemalowany wymaga jednej zmiany. Gotowy z pasami stacyjnymi można oddać od razu.
+pair_pick_knife,Wybierz nóż kuchenny do kompletu. Trzy nity rękojeści i ostrze pozostaną odsłonięte.
+pair_empty,Brak odpowiedniej sztuki do tej połowy pary. Sprawdź zapasy sklepu i otwarte wyceny.
+pair_cutter,Nożyk nr {0} · zużycie {1}
+pair_knife,Nóż kuchenny nr {0} · zużycie {1}
+pair_terms,Budżet {0} · cena pary {1} + premia za kontrast zużycia {2} = {3} dnia {4}. Ten gość ma osobny budżet od punktu skupu.
+pair_inputs,Dni pracy: {0}. Porcje turkusu: {1}. Zapłać teraz {2} za materiały. Wyceny bez malowania: {3} i {4}.
+pair_keep,Sztuki nr {0} i {1} należą do sklepu aż do odbioru. Kolekcjoner bierze obie za jedną zapłatą. Brak odbioru oznacza utratę zapłaty i zużytych materiałów.
+pair_polish,Równomierne wykończenie noża kuchennego
+pair_rub,"Przetrzyj nóż kuchenny, aby uzyskać kontrast"
+pair_short_lease,Wynajem kończy się przed drugą zmianą. Wybierz gotową sztukę lub późniejszy termin.
+pair_short,"Sprawdź wolne zmiany, okres wynajmu, kasę i zapas turkusu."
+pair_confirm,Zarezerwuj parę i rozpocznij pracę
+pair_paid,Kolekcjoner zapłacił raz: {0} · niewykorzystany limit {1} · odebrano nożyk nr {2} i nóż nr {3}.
+pair_returned,Zlecenie zamknięte bez zapłaty i odbioru. Sztuki nr {0} i {1} zwolnione z rezerwacji.
+pair_pending,Rezerwacja na dzień {0} · należność za parę {1}. Przygotuj nr {2} i {3}. Wycofanie zużywa rezerwację na ten cykl.
+pair_book,Wystawa stacyjna · dobrane pary
+wilde_name,Camo Crafter
+wilde_terms,"Na tylnej ladzie znajdziesz teczkę zleceń, szyld, tacę malarską i wizytówkę dostawcy farby. Nowa taca zawiera 8 porcji portowego turkusu. Otwórz ją, aby sprawdzić zapas."
+wilde_open,U Wilde’a · licencja Camo Crafter
+licence_subtitle,Licencja warsztatu malarskiego
+licence_gate,"Malowane przedmioty możesz kupować i sprzedawać przy ladzie. Licencja Camo Crafter od Wilde’a daje dostęp do zleceń, narzędzi i dostawców farb."
+licence_sign,Szyld warsztatu malarskiego
+licence_sign_desc,"Podświetlany szyld początkującego warsztatu. Wstaw do gabloty, aby pokazać uprawnienia."
+licence_kit,Przenośna taca malarska
+licence_kit_desc,"Otwórz tacę, aby sprawdzić pozostały turkus. Nowy sklep zaczyna z 8 porcjami. Kliknij ? w oknie, aby otworzyć poradnik."
+licence_claim_sign,Odbierz szyld warsztatu
+licence_claim_kit,Odbierz zestaw ręczny
+sign_delivered,Szyld warsztatu jest w zapasach sklepu.
+kit_delivered,Zestaw malarski jest w zapasach sklepu.
+licence_owned,Wyposażenie jest już w sklepie lub gablocie.
+licence_full,Wyposażenie czeka w stacyjnym sklepie papierniczym. Przygotuj miejsce na szyld 4 × 2 lub zestaw 4 × 3 i odbierz go na miejscu.
+licence_records,Otwórz dokumentację sklepu
+licence_news,Zapytaj Wilde’a o licencję warsztatu.
+window_title,Witryna sklepu
+window_queue,Kolejka: {0} z {1} osób zainteresowanych tą sztuką. Liczą się tylko wizyty podczas dzisiejszej ekspozycji.
+window_repeat_terms,"Widziałem twoją próbkę z dnia {0}: {1}. Mam łom i dwanaście porcji turkusu. Płacę {2}, a za zgodność z próbką dodam {3}."
+pair_broker,Inna rezerwacja · sprzedaj nr {0} pośrednikowi dziś za {1}
+window_choice,"Wywieś opłaconą próbkę przed otwarciem, aby pozyskać zlecenia na kolejny cykl. Sprzedaż pośrednikowi i wystawa towaru wymagają wolnej witryny i rezerwacji."
+window_pin_terms,"Próbka zajmuje witrynę na ten cykl. Pośrednik i wystawa towaru poczekają. Nadal możesz przyjąć zlecenie usługi lub ofertę kolekcjonera, gdy termin jest wolny."
+window_undo,Zdejmij próbkę przed otwarciem
+window_referral,Przyszedł klient zainteresowany wzorem z witryny.
+window_piece,Towar w witrynie nr {0}
+window_terms,Zwykła wycena {0}. Minimum pośrednika {1}. Odbiór z wystawy przed dniem {3} daje {2}.
+window_broker,"Premia przysługuje, gdy zainteresowany gość przybędzie i zabierze towar w dniu wystawy. Następnego dnia obowiązuje minimum. Wycofanie po otwarciu zużywa rezerwację."
+window_reserve_floor,Zarezerwuj za {0} · zapłata przy odbiorze po otwarciu
+window_now,Sprzedaj pośrednikowi teraz · {0}
+window_wait,Zarezerwuj sztukę na wystawę
+window_withdraw,Wycofaj sztukę
+window_empty,Brak odpowiedniej malowanej sztuki lub wolnego terminu.
+window_free,Następna rezerwacja wystawy od dnia {0}.
+window_pin,Wywieś próbkę · zlecenia od dnia {0}
+window_pinned,Próbka zajmuje witrynę na ten cykl. Możesz handlować zapasami i przyjmować zlecenia w wolnym terminie. Poleceni klienci od dnia {0}.
+window_receipt,Sztuka nr {0} · {1} · kwota {2} · pośrednikowi zostało {3}
+window_step_0,na wystawie
+window_step_1,uzgodniona cena minimalna
+window_step_2,premia przy odbiorze tego samego dnia
+window_step_3,odebrano i opłacono
+window_step_4,zwolniono bez zapłaty
+pair_asis,"Dzisiejsze zwykłe wyceny bez obróbki: nożyk {0}, druga sztuka {1}. Pozostałe zmiany: {2}."
+dealer_title,Lada farb i taca do usuwania powłok
+dealer_absent,Przy ladzie nie ma handlarza farbami. Możesz użyć tacy i słoików na odzysk.
+dealer_supplier,Emerytowany malarz na miejscu · turkus: {0} porcji · sprawdzona mieszanka: {1} porcji · otrzymał dziś {2}. Za zamkniętą partię turkusu zapłać przy ladzie.
+dealer_customer,Handlarz farbami na miejscu · budżet {0} · kupi jeszcze {1} przelanych porcji w tym okresie · kupił {2} porcji podczas wizyty.
+dealer_terms,Do dnia {0}: zapas sortowany {1} porcji · kupujący weźmie jeszcze {2} porcji po 2.
+dealer_balance,Kasa {0} · portowy turkus {1}/8 · mieszanka próbna {2}/6
+dealer_jar,Słoik na odzysk {0}/4 · {1} · zanieczyszczenie {2}
+dealer_Buy,Obejrzyj przy ladzie cztery porcje turkusu
+dealer_Sell,Sprzedaj 4 porcje turkusu · otrzymasz 8
+dealer_BuyBlend,Kup 4 porcje sprawdzonej mieszanki · zapłać 12
+dealer_BorrowJar,Weź słoik na 4 porcje odzysku · kaucja 2
+dealer_ReturnJar,Zwróć pusty słoik · odzyskaj 2
+dealer_SellReclaim,Sprzedaj odzysk · 2 za przyjętą porcję
+dealer_Refine,Wymień 2 porcje odzyskanego turkusu na 1 sortowaną
+dealer_done,Transakcja zapisana. Salda poniżej.
+dealer_unavailable,Bez transakcji. Sprawdź kasę i miejsce w słoiku lub poczekaj na kolejną ofertę bądź wolny termin.
+tray_title,Taca do usuwania farby · wybierz towar
+tray_empty,"Brak dostępnego malowanego nożyka, łomu, noża kuchennego lub korpusu próbnego."
+tray_before,Obecna powłoka
+tray_bare,Po usunięciu
+tray_terms,"Dzień {0} · 1 zmiana · koszt 4. Szansa 75% na odzysk {1} porcji, w przeciwnym razie zero. Miejsce w słoiku: {2}."
+tray_quote,Usuwasz obecną farbę. Jej zwykła wycena w tym stanie wynosi {0}.
+tray_full,Odzysk wymaga wydanego słoika z miejscem na całą ilość tej samej farby.
+tray_disposal,Wybrano utylizację. Utracisz do {0} porcji możliwych do odzyskania.
+tray_keep,Wybierz odzysk farby
+tray_discard,Wyrzuć całą odzyskaną farbę
+tray_strip,Potwierdź usunięcie farby
+tray_done,Sztuka nr {0} wróciła bez farby. Odzysk: {1} porcji. Kasa {2}.
+series_title,Stacyjny punkt skupu
+series_candidate,{0} nr {1} · wycena {2}\nZużycie {3} · {4}
+series_knife,Nóż kuchenny
+series_cutter,Nożyk
+series_no_replacement,Na półce nie ma innej odpowiedniej sztuki.
+series_custody,Do wspólnego odbioru {0} pozostają własnością sklepu.
+series_capacity,"Pozostało {0}/{1} miejsc w skupie. Każda dostawa odnawia się po {2} dniach od rezerwacji. W rozwiniętym sklepie pierwsze cztery miejsca dają pełną stawkę, pozostałe cztery po 36 za nowy nadruk. Kolekcjoner i skład mają osobne budżety."
+depot_title,Kontrakt składu · materiał powierzony
+depot_cutters,Dwa nożyki składu · opłacona próbka
+depot_knife,Nóż kuchenny składu · opłacona próbka
+depot_terms,"Odtwórz próbkę z dnia {0}. Trzy niemalowane sztuki należą do składu, który daje 12 porcji. Jedna zmiana stojaka dziennie od dnia {1} do {2}. Kupujący rezerwuje {3} i płaci raz, przy zakończeniu ostatniego dnia."
+depot_shift,Pewna stawka za obróbkę {0} oraz {2} za każdy dzień wyłączności. Użycie turbowzmacniacza tego dnia oznacza utratę premii {2}. Inna produkcja trwa. Maksimum przed prowizją: {1}.
+depot_power,"Podpis zużywa 45 energii turbowzmacniacza nr {0}. Przez trzy dni zlecenia może się ładować, a po odbiorze znów wspomagać inne prace. Pozostałe turbowzmacniacze są dostępne."
+depot_charge,Naładuj własny turbowzmacniacz Hypertech do 45. Zostaw go w sklepie lub w stojącej tam maszynie.
+depot_busy,Zarezerwuj przy otwarciu trzydniowego cyklu. Potrzebne wolny termin i stojak.
+depot_no_contrast,Zlecenie wymaga opłaconej próbki pary o różnym stopniu zużycia.
+depot_contrast,Wybierz kontrastowe zużycie
+depot_standard,Wybierz zwykłe zlecenie
+depot_confirm,Załaduj trzy sztuki i podpisz
+depot_receipt,Gotowe {0}/3 · pozostało farby klienta {1}/12 · wpływ sklepu {2} · saldo składu {3}
+series_demand,Kolejny budżet na tę liczbę sztuk będzie dnia {0}. Inni klienci mogą składać zlecenia.
+series_stale,Wybrana partia się zmieniła. Przywróć automatyczny wybór do ponownej wyceny.
+dealer_luxury,Odzyskany szafir · towar luksusowy
+series_collector,Przetarta para kolekcjonera
+series_sample,Opłacona próbka pasów stacyjnych · dzień {0}. Wybieraj dostępne sztuki sklepu o wartości do {1} za sztukę.
+series_sample_wear,"Zużycie nożyka {0} · noża kuchennego {1}. Tolerancja gotowych pasów: 0,0200."
+series_piece,Nr {0} · zwykła wycena {1} · zużycie {2} · {3}
+series_print,nadruk w jednej warstwie
+series_ready_fee,Ponad wycenę każdej sztuki · {0} za gotowy nadruk lub {1} za nowy.
+series_use,zachowaj obecną powłokę
+series_skip,Wybierz zamiennik nr {0}
+series_terms,Budżet kupującego {0}. Jedna zapłata {1} za partię dnia {2}. Nowe zmiany: {3}.
+series_cost,Farba: {0} porcji ze stojaka + {1} z puszki + dostawa {2} po 3. Osprzęt {3} i materiały {4}. Zapłać teraz {5}.
+series_hold,Podpis rezerwuje wybrane sztuki i zapisuje zasady wyboru towaru i farby. Kupujący odbierze całą partię. Po anulowaniu gotowe nadruki i niewykorzystane opłacone materiały oraz farba zostają w sklepie.
+series_busy,Otwórz sklep i zwolnij termin w tym cyklu.
+series_stock,Brakuje {0} odpowiednich sztuk. Zmień ilość lub limit ceny albo uzupełnij zapasy.
+series_schedule,Pozostałe dni pracy nie wystarczą na tę partię.
+series_paint,Brakuje {0} porcji turkusu. Zezwól na odmierzoną dostawę lub napełnij puszkę.
+series_cash,Do zaliczki brakuje {0} w kasie.
+series_bid,Zamiast zlecenia na nr {0} · pośrednik może zarezerwować {1} na odbiór przy tym otwarciu.
+series_qty,Wielkość partii {0} · zmień
+series_limit,Limit wartości sztuki {0} · zmień
+series_feed,Źródło farby · {0}
+series_feed_0,"stojak, puszka i płatna dolewka"
+series_feed_1,tylko stojak i puszka
+series_feed_2,stojak i płatna dostawa · zachowaj puszkę
+series_card,Wybierz inną opłaconą parę
+series_lease,"Pożycz lub wynajmij · pierwszy kontrakt gratis, potem 9"
+series_buy,Kup komplet osprzętu za 45 · koszt pięciu wynajmów
+series_reset,Przywróć wybór najtańszych sztuk
+series_confirm,Podpisz i zaplanuj partię
+series_summary,Sztuki sklepu {0}. Nadrukowano {1}/{2}. Odbiór dnia {3}.
+series_state_0,Podpisano na {0}. Kupujący nadal ma {1}. Zostaw towar do automatycznej pracy i odbioru.
+series_state_1,Odebrano i zapłacono jednorazowo {0}. Kupującemu zostało {1}.
+series_state_2,Zamknięto bez wypłaty uzgodnionych {0}. Kupujący zachowuje {1}. Towar zostaje w sklepie.
+book_name,Teczka zleceń warsztatu
+book_desc,"Otwórz, by przejrzeć zlecenia i pokwitowania sklepu. Zgubioną teczkę odtworzysz bezpłatnie w stacyjnym sklepie papierniczym. Kliknij ? w oknie, aby otworzyć poradnik."
+book_counter,Stacyjny sklep papierniczy
+book_claim,Odbierz bezpłatną teczkę zleceń
+book_collect_hint,Pierwsze wyposażenie czeka na tylnej ladzie sklepu. Papiernik zastępuje zgubione rzeczy po pierwszym wydaniu.
+book_owned,Sklep ma już teczkę zleceń. Sprawdź zapasy i pojemniki.
+book_delivered,"Teczka jest w zapasach sklepu. Otwórz turkusowy skoroszyt, aby przeczytać zlecenia."
+book_full,Teczka czeka tutaj. Zwolnij miejsce 2 × 3 i odbierz ją.
+book_wait,"Zakończ przenoszenie rzeczy i wróć, gdy zapasy będą gotowe."
+book_newspaper_hint,Aktualne ceny malowań znajdziesz w gazecie.
+book_wait_notice,Czeka bezpłatna teczka zleceń. Zwolnij miejsce 2 × 3 i odbierz ją po godzinach u stacyjnego papiernika.
+visits_title,Gablota i goście
+visits_display,Malowane sztuki {0} · farba luzem {1}. Szyld warsztatu: {2}. Przy wolnym zwykłym miejscu dzienna szansa na zapytanie wynosi {3}%.
+visits_shown,w gablocie
+visits_stored,schowany
+visits_next_open,Emerytowany malarz przyjdzie przy następnym otwarciu. Dostawca ma osobną rezerwację.
+visits_next,Emerytowany malarz przyjdzie dnia {0}. Dostawca ma osobną rezerwację.
+visits_wallet,Budżet wizyty {0} · pozostało {1}
+visits_artisan,Emerytowany malarz
+visits_artisan_talk,Mam cztery porcje portowego turkusu. Zobacz przy ladzie. Wpadam co trzy dni.
+visits_merchant,Handlarz farbami
+visits_merchant_talk,"Kupię zamknięte opakowania turkusu. Otwórz ladę farb, jeśli chcesz sprzedać coś z puszki lub słoika na odzysk."
+visits_collector,Kolekcjoner malowań
+visits_collector_talk,Chętnie obejrzę malowane sztuki. Co masz na sprzedaż?
+visits_refill,Zapas portowego turkusu
+visits_refill_desc,"Zamkniętą puszkę możesz wystawić lub sprzedać. Bez kaucji. Zostaw w puszce roboczej miejsce na co najmniej 4 porcje. Kliknij dwa razy w głównym ekwipunku, by przelać wszystkie 4 naraz."
+visits_today,Emerytowany malarz jest na dzisiejszej liście dostaw.
+crew_title,Zamówienia ekipy remontowej
+crew_name,Zaopatrzeniowiec ekipy remontowej
+crew_talk,"Przychodzę po zamówione narzędzia. Otwórz teczkę, żeby je obejrzeć lub zaoferować zamienniki."
+crew_collector_talk,Kupuję malowane przedmioty. Ekipa remontowa potrzebuje też narzędzi ręcznych. W teczce znajdziesz mój budżet i zamówienie.
+crew_include,Dołącz {0} nr {1} · zwykła oferta {2}
+crew_exclude,Odłóż {0} nr {1} · zwykła oferta {2}
+crew_empty,Na półce nie ma dostępnych narzędzi ręcznych.
+crew_brief,Przygotuj dwa narzędzia dla ekipy. Gotowe narzędzie sklepu: {0} za sztukę; obróbka naszego nożyka: {1}. Cały komplet w wariancie {3} daje premię {2}%.
+crew_terms,Nożyk i cztery porcje farby należą do nas. Do wydania zarezerwuj 4 z naszego budżetu. Obróbka zajmuje dzień i kosztuje sklep 4. Prowizja {0}% dotyczy usługi i wartości dodanej. Zamienniki kupimy po zwykłej cenie.
+crew_sapphire,Szafir
+crew_cool,chłodne malowanie (portowy turkus lub szafir)
+crew_available,Gościowi pozostało {0}.
+crew_now,Podpisz · wydaj dziś (dzień {0})
+crew_later,Podpisz · wydaj jutro (dzień {0})
+crew_letter,Podpisz zapytanie pisemne · jeden odbiór dnia {0}
+crew_refuse,Odmów i pokaż podobne narzędzia
+crew_waiting,Pisemne zapytania przychodzą co trzy dni. Kolekcjoner przy ladzie też może dziś negocjować.
+crew_signed,Podpis dnia {0} · odbiór dnia {1} · dostępne {2} + depozyt {3} · narzędzie klienta: {4} · zużyte materiały sklepu {5}
+crew_prepare,Pomaluj nożyk klienta · koszt 4 i jedna zmiana
+crew_client_piece,nożyk klienta
+crew_quote,{0} · brutto {1} · prowizja {2} · do kasy {3}
+crew_deliver,Wydaj {0}
+crew_fallback,Zwróć materiał klienta i zaoferuj zamienniki
+crew_receipt,Zapłata {0} − prowizja {1} = wpływ {2}. Koszt materiałów {3}.
+crew_alternative,Podobny towar nr {0} · zwykła oferta {1}
+crew_slot_full,Jutrzejszy termin odbioru jest zajęty.
+crew_bare,niemalowany nożyk
+crew_coated_cutter,nożyk w portowym turkusie
+crew_native_receipt,Zakup przy ladzie · klient zapłacił {0}
+crew_returned,Klient odebrał swój przedmiot ({0}) i resztę farby: {1} porcji.
+crew_returned_used,Klient odebrał swój przedmiot ({0}). Jego farbę zużyto w całości.
+crew_full,Cały komplet · {0}
+crew_partial,Część dostawy · {0}
+crew_sub,Zamiennik · {0}
+crew_tomorrow_terms,Za preferowany pełny komplet jutro: premia {0}% za {1}.
+crew_other,Pozostałe zlecenia warsztatu
+crew_settled_days,Podpis dnia {0} · uzgodniony odbiór dnia {1}
+crew_article,Ekipa remontowa dopłaca {0}% za komplet dwóch prawdziwych szafirowych narzędzi z odbiorem podczas tej koniunktury.
+attended_offer,Klient przy ladzie dnia {0} · odbiór dnia {1} · budżet {2}. Zlecenie rezerwuje kwotę brutto. Odbiór jutro zajmuje miejsce na powrót.
+attended_wait,Zapytanie dnia {0} · odbiór dnia {1} · środki obecnego kupującego {2}. Podpis wymaga klienta z budżetem przy ladzie i wolnego terminu.
+attended_pickup,Przychodzę po uzgodnione zlecenie. Otwórz proszę teczkę.
+attended_receipt,Przy ladzie dnia {0} · odbiór dnia {1} · nadal zarezerwowane {2} · klient zapłacił {3} · pozostało mu {4}.
+attended_alternative,Kupującemu pozostało {0}. Zaoferuj przy ladzie podobny przedmiot za zwykłą cenę.
+attended_purchase,Ostatni zamiennik nr {0} · wydano na zamienniki {1} · kupującemu zostało {2}.
+enamel_title,Stanowisko emalii · portowy turkus
+enamel_market,"Zwykła oferta handlarza: {0} za dobrą porcję, prowizja {1}%. Wspólny limit farb luzem: cztery porcje na trzy dni."
+enamel_transferred,Ostatnio przelano do puszki roboczej {0} porcji o koszcie pigmentu i spoiwa {1}. Bez przepływu gotówki.
+enamel_missing_kit,Przynieś licencjonowany zestaw do przerobu pigmentu lub montażu sita. Zgubiony zestaw zastąpi papiernik.
+enamel_supply_hint,Emerytowany malarz przywozi cztery dawki suchego pigmentu na wizytę. Dwie dawki kosztują 3.
+enamel_name,Sortowany portowy turkus
+enamel_buyer,Handlarz na miejscu: budżet {0} · kupi jeszcze {1} porcji luzem · kupiono {2} sortowanych porcji za {3}.
+enamel_stores,Suchy wsad {0}/4 dawek · sortowana farba {1}/{2} porcji · koszt zawartości słoika {3} · kasa {4}.
+enamel_basic,Sito ręczne · dwie dawki na zmianę. Jedna gruba na cztery przepada. Spoiwo kosztuje 2 za dwie dawki.
+enamel_meter,Sito dozujące · do czterech dawek na zmianę. Odzyskuje grubą dawkę. Spoiwo kosztuje 1 za dwie dawki.
+enamel_source,Emerytowany malarz ma {0} dawek. Dwie kosztują 3. Pusty słoik za kaucją mieści cztery porcje.
+enamel_buy,Kup {0} dawek pigmentu za {1}
+enamel_sold_out,Pigment z tej dostawy wyprzedany.
+enamel_feed_full,Zasobnik suchego wsadu jest pełny.
+enamel_feed_funds,Dwie dawki pigmentu kosztują 3. Brakuje gotówki.
+enamel_install,Zamontuj sito dozujące na stałe za {0}
+enamel_incompatible,W słoiku za kaucją jest farba z odzysku. Sprzedaj lub oczyść ją przed wlaniem emalii.
+enamel_full,Partia się nie zmieści. Sprzedaj trochę farby lub przelej ją do puszki roboczej.
+enamel_recipe,Ta zmiana: {0} suchych dawek i spoiwo za {1}. Rozlew: {2} dobrych porcji; odpad: {3} grubych dawek. Napęd ręczny.
+enamel_mix,Przesiej i napełnij słoik
+enamel_bid,Budżet handlarza {0}. Oferta za {1} porcji: brutto {2} · prowizja {3} ({7}% kwoty brutto) · do kasy {4} · koszt produkcji {5} · zysk {6}.
+enamel_sell,Sprzedaj {0} dobrych porcji
+enamel_hold,"Farba zostaje w słoiku. Handlarz kupuje w granicach budżetu i zapotrzebowania. Wystaw zamkniętą puszkę farby, aby go przyciągnąć."
+enamel_pour,Przelej {0} porcji do puszki roboczej
+enamel_receipt,Ostatnia sprzedaż: {0} porcji · zapłata {1} · prowizja {2} · pigment i spoiwo {3} · zysk operacyjny {4}. Sprzęt i zwrotna kaucja osobno.
+shelf_name,Wiaderko portowego turkusu
+shelf_desc,"Sortowana emalia własnej produkcji. Wystaw w gablocie, aby przyciągnąć handlarzy farbą. Otwórz, by sprawdzić zawartość i kaucję."
+shelf_contents,Wiaderko nr {0} · {1}/4 dobrych porcji · koszt produkcji {2} · kaucja zwrotna {3}.
+shelf_hint,Pakuj sortowaną emalię na wystawę lub sprzedaż. Wystawiona próbka pozostaje twoja i przyciąga zamówienia do czterech dodatkowych zapakowanych porcji. Handlarze biorą towar według numerów wiaderek.
+shelf_stock,Półka · {0} dobrych porcji · koszt {1} · kaucje {2}. Puste wiaderka służą do kolejnego rozlewu.
+shelf_pack,Zapakuj {0} porcji na półkę · kaucja {1}
+shelf_quote,Budżet {0} · {1} porcji za {2} · prowizja {3} · koszt {4} · zysk {5} · pozostanie na półce {6}. Wiaderka zostają u ciebie.
+shelf_sell,Sprzedaj {0} porcji z {1} wiaderek
+shelf_displayed,"Przenieś wiaderko z wystawy do sklepu, aby sprzedać lub przelać zawartość albo zwrócić puste opakowanie."
+shelf_manage,"Przelej farbę do słoika na stanowisku, by jej użyć lub ją sprzedać. Zwróć puste wiaderko, aby odzyskać kaucję."
+shelf_unpack,Przelej {0} porcji do słoika roboczego
+shelf_return,Zwróć puste wiaderko za {0}
+enamel_screen_compare,Lepsze sito · dawki na zmianę 2 → 4 · dobre porcje z czterech dawek 3 → 4 · koszt spoiwa na cztery dawki 4 → 2.
+shelf_no_room,Zrób miejsce w sklepie na wiaderko. Farba i kaucja czekają na stanowisku.
+mixer_name,Moduł mieszania w obiegu zamkniętym
+mixer_desc,Zainstaluj moduł w zestawie. Zapisz recepturę z pełnego wiaderka sortowanego turkusu. Mieszalnik może kupować pigment od emerytowanego malarza i napełnić dwa wiaderka na sprzedaż.
+mixer_tray,Przemytnik Hypertechu · sprzęt malarski
+mixer_offer,"Jeden moduł mieszalnika za {0}. W kasie {1}. Zamknij tę tacę, aby obejrzeć główną ladę. Podczas tej wizyty wrócisz tu z teczki zleceń."
+mixer_buy,Kup moduł mieszalnika
+mixer_sold,Sprzedano podczas tej wizyty
+mixer_delivered,"Moduł trafił do sklepu. Użyj go, aby zamontować w zestawie."
+mixer_unavailable,Sprawdź kasę i przygotuj miejsce na moduł.
+mixer_fit,Zamontuj w zestawie
+mixer_reference_hint,"Wybierz pełne wiaderko własnej produkcji z półki lub gabloty, by zapisać recepturę turkusu. Cztery porcje pozostaną w środku."
+mixer_save,Zapisz recepturę turkusu z wiaderka nr {0}
+mixer_terms,Próbka nr {0} · dwa napełnienia. Przy każdej dostępnej wizycie malarza kup 4 dawki za {1} i energię za {3}; użyj spoiwa za {2} i jednej zmiany. Użyj pustego wiaderka lub wpłać kaucję {4}. Każdy cykl daje 4 dobre porcje. Wystawa zostaje na miejscu.
+mixer_status,Do napełnienia: {0} · ostatnia praca dnia {1}.
+mixer_not_started,Do napełnienia: {0} · jeszcze nie rozpoczęto pracy.
+mixer_queue,Zleć dwa automatyczne napełnienia
+mixer_cancel,Anuluj pozostałe napełnienia
+mixer_retry,Ponów dostawę od tego dostawcy
+mixer_wait,"Zamówienie czeka. Potrzebne są zestaw, 4 dawki od dostawcy, gotówka, wolna zmiana i miejsce na wiaderko."
+case_name,Skrzynka transportowa na portowy turkus
+case_desc,"Zwrotna skrzynka na 4 zwykłe puszki lub, po montażu głowicy, do 12 małych puszek koncentratu. Użyj, by ustalić warunki sprzedaży lub wystawić próbkę."
+case_display_space,W początkowej gablocie 7 × 5 schowaj szyld i wystaw samą skrzynkę 6 × 4. Poszerzenie wystawy I (cena bazowa 200) ma 8 × 6 pól i pomieści obok szyld 4 × 2. Szyld przyciąga gości. Próbka wyznacza budżet hurtownika.
+case_concentrate,Przemysłowy koncentrat portowego turkusu
+case_concentrate_lot,Skrzynka nr {0} · {1} · {2}/12 małych puszek · {4} · {6} · koszt {3} · kaucja {5}
+case_line_offer,Emerytowany malarz zamontuje w mieszalniku głowicę dozującą i prowadnicę na trzy rzędy za {0}. Jedna zmiana da do 12 małych puszek koncentratu. Wymagana rozliczona sprzedaż klasy handlowej.
+case_line_fit,Zapłać za głowicę dozującą z montażem
+case_line_unlock,"Sprzedaj partię klasy handlowej w hurcie z zapisaną recepturą mieszalnika, aby malarz zaoferował głowicę."
+case_line_hint,Zapas wsadu: {0} wiązek. Ustaw w skrzynce klasę i stałe zlecenie. Najpierw przygotuj koncentrat w jednej skrzynce. Cofnij jej zlecenie i wystaw próbkę. Upoważnij do sprzedaży drugą skrzynkę. Próbka koncentratu przyciąga stałych hurtowników na wolne zwykłe miejsce.
+case_line_shell,Weź pustą skrzynkę za kaucją {0}
+case_line_grade,Ustaw stały rozlew: {0}
+case_line_terms,"Skrzynka nr {0} · {1}. Na puszkę: {2} wiązek po cztery dawki za 6 każda, spoiwo {3}, energia {4}. Zwykła oferta brutto {5}/puszkę. Podaj minimum brutto i zapas docelowy. Rozlew zajmuje jedną wolną zmianę. Przy dostawie kup wsad na maks. trzy zmiany. Stawka wiąże od rezerwacji klienta. Próbka i towar poza ofertą zostają u ciebie."
+case_line_authorize,Zatwierdź docelowy zapas · {0}
+case_line_active,Stałe zlecenie nr {0} · {1} · minimum brutto {2} · uzupełniaj do {3} puszek · zapas wsadu: {4} wiązek
+case_line_reserved,"Skrzynka podlega stałemu zleceniu. Cofnij je, by zatrzymać zawartość lub odzyskać kaucję za pustą skrzynkę."
+case_line_cancel,Cofnij zgodę dla skrzynki nr {0}
+case_line_retry,Ponów produkcję na tej zmianie
+case_line_bid,"Dzisiejsza rezerwacja: do {1} małych puszek koncentratu po {0}. Klientowi zostało {2}. Jeśli wskazanej skrzynki zabraknie lub ją wycofasz, możesz zaoferować inną wystawioną na sprzedaż skrzynkę tej klasy."
+case_line_greeting,"Mam rezerwację na maksymalnie {0} puszek koncentratu z wybranej skrzynki. Jeśli jej zabrakło, pokaż mi inną na sprzedaż w tej klasie."
+case_substitute,Zaoferuj skrzynkę nr {0} · {1} puszek za {2} brutto
+case_line_spend,Na każdą puszkę planowanego zapasu zatwierdzasz do {0} na wsad na trzy zmiany przy wizycie dostawcy i {1} za obróbkę napełnionej puszki. Niepełna próbka ogranicza wielkość zamówienia.
+case_title,Hurtownia farb
+case_buyer,Stacyjny hurtownik farb
+case_buyer_talk,"Wezmę do czterech puszek takich jak na wystawie, jeśli dogadamy cenę i będzie mnie stać."
+case_unlock,"Sprzedaj osiem dobrych porcji, aby otworzyć hurtownię. Opłacone: {0}/8."
+case_standard,Standardowy portowy turkus
+case_commercial,Portowy turkus klasy handlowej
+case_lot,Skrzynka nr {0} · {1} · {2}/4 puszek · {4} · {6} · koszt {3} · kaucja zwrotna {5}
+case_single_floor,Jednorazowo od {0}/puszkę
+case_single_off,Bez oferty jednorazowej
+case_repeat_floor,Stałe minimum {0}/puszkę
+case_repeat_off,Bez stałego zlecenia
+case_supply,Suche dawki w sklepie: {0}/16. Dawki u dostawcy: {1}. Worek kosztuje {2}.
+case_buy,Kup worek 16 dawek
+case_equipment,"Zamontuj moduł mieszania i zapisz pełną próbkę turkusu, aby przerabiać wsad hurtowy."
+case_recipe,{0} · 16 dawek na jednej wspólnej zmianie → 4 puszki po 4 porcje. Spoiwo {1} · energia opłacona z góry {2} · zwykła oferta od {3}/puszkę · kaucja za nową skrzynkę {4}.
+case_pack,Zmieszaj i zapakuj: {0}
+case_wait,Sprawdź zapisaną recepturę i przygotuj miejsce w sklepie. Wsad zostaje u ciebie do zapakowania.
+case_instruction,"Wystaw próbkę i podaj minimum brutto za puszkę. Zwykły hurtownik kupuje do czterech puszek w granicach budżetu według numerów skrzynek. Stały klient odbiera ze wskazanej skrzynki do liczby uzgodnionej przy otwarciu. Stawka obowiązuje od rezerwacji. Próbka pozostaje twoja, kaucja za puste skrzynki jest zwrotna."
+case_receipt,Dzień {0}: {1} · puszki: {2} · klient zapłacił {3} · prowizja {4} · koszt produkcji {5} · zysk ze sprzedaży {6} · klientowi zostało {7}.
+case_sample,"Towar w gablocie jest chroniony. Zdejmij skrzynkę, aby ją wystawić na sprzedaż lub wycofać. Po powrocie na półkę znów obowiązuje jej dotychczasowa cena minimalna."
+case_list,Oddaj skrzynkę w komis · minimum {0}/puszkę
+case_unlist,Wycofaj skrzynkę z komisu
+case_refund,Zwróć pustą skrzynkę za {0}
+case_paid,Hurtownik odebrał {0} puszek za {1}. Po prowizji sklep otrzymał {2}.
+case_wallet,Kupujący przy ladzie: {0} gotówki · oferta za zamówione klasy: {1} za zwykłą puszkę lub {2} za handlową.
+case_custom_hint,Własne minimum brutto za puszkę (dodatnia liczba całkowita)
+case_custom_list,Wystaw skrzynkę z podanym minimum
+rank_sign_desc,"Srebrna tabliczka z dwiema belkami. Wystaw szyld, aby przyciągnąć klientów. Po schowaniu sklep zachowuje stawkę fachowca."
+rank_registered,Zarejestrowany
+rank_skilled,Fachowiec
+rank_paid,zaliczone
+rank_pending,w toku
+rank_progress,{0} · prowizja nowych ofert {1}% | Dni z zyskiem {2}/3 · rozliczona dobra farba lub odebrana praca: {3}. Dostawca fachowca przywozi osiem dawek pigmentu na wizytę.
+rank_fees,Brutto {0} · podstawa prowizji {1} × {2}% = {3} · wpływ sklepu {4} · zysk operacyjny {5}.
+rank_master,Mistrz
+rank_master_progress,"{0} · prowizja nowych ofert {1}% | Do mistrza: {2}/8 dni z zyskiem, w tym {3}/2 dni z rozliczoną dobrą farbą lub odebraną pracą. Szyld i towar mistrza przyciągają stałych klientów z większym budżetem."
+master_sign_desc,"Tabliczka ze złotą koroną. Wystaw szyld i próbkę, aby przyciągnąć zamożniejszych stałych klientów. Po schowaniu zachowujesz stawkę mistrza."
+master_paint_regular,Stały handlarz farbami
+master_craft_regular,Stały klient warsztatu
+master_paint_greeting,Wezmę farbę jak zwykle. Dziś mam na nią więcej pieniędzy.
+master_craft_greeting,Mam większy budżet na takie malowania jak w twojej gablocie.
+depot_energy_margin,Brutto i podstawa prowizji {0} · prowizja {1}%: {2} · {8}: {3}. Podpis zużywa 0 gotówki i {4} jednostek zgromadzonej energii. Przy cenie {5} za jednostkę szacowany zysk to {6}. {7}
+depot_day_counts,Po zapłacie ta marża zalicza dzień z zyskiem.
+depot_day_excluded,Przy tej marży dzień nie liczy się do dni z zyskiem.
+depot_shared_estimate,Udostępnienie trzech zmian daje ofertę brutto {0} i wpływ {1}. Szacowany zysk po uwzględnieniu energii: {2}.
+depot_cash_quote,gotówka do wypłaty
+depot_cash_received,otrzymana gotówka
+gift_wait,Zwolnij miejsce na tylnej ladzie na pozostałe wyposażenie.
+gift_delivered,Dostarczono na tylną ladę sklepu: {0}.
+slip_see,Obejrzyj zlecenie
+slip_greeting,Na dziś · daję nożyk i turkusową farbę. Zostaw proszę pomarańczowy pas.
+slip_stock,Zaoferuj towar
+slip_stock_hint,Broń biała przy zwykłej ladzie.
+slip_stock_scope,Kupuję broń białą. Mam jeszcze {0}. Połóż coś na ladzie.
+slip_heading,{0} · odbiór dziś · dzień {1}
+slip_keep,Zachowaj pas · zmień na pełną powłokę
+slip_full,Cała rękojeść · przełącz na zachowanie pasa
+slip_money,Zapłata {0} · materiały {1} · prowizja {2} · netto {3}
+slip_sign,Przyjmij zlecenie
+slip_decline,Odmów · pokaż towar
+slip_start,Rozpocznij na tacy
+slip_apply,Nałóż jedną warstwę
+slip_deliver,Wydaj i odbierz zapłatę
+slip_filed,Nożyk klienta · dzień {0}
+slip_paid,Opłacono · sklep otrzymał {0} netto
+slip_records,Rezerwacje i archiwum
+slip_empty,Brak umówionego odbioru
+slip_no_stock,Na półce brak pasującego towaru.
+slip_bid,{0} · obecna oferta do {1}
+slip_trade,Wróć do lady
+slip_settings,Ustawienia warsztatu
+slip_worker,Dokerka
+slip_referral_greeting,Przysyła mnie znajomy. Mam nożyk i farbę. Zostawisz ten pomarańczowy pas?
+slip_signature,Zgoda sklepu
+slip_status,Licencja warsztatu · {0}
+slip_licensed,Warsztat z licencją
+slip_unlicensed,Warsztat bez licencji
+slip_left,Klient odszedł od lady.
+slip_ready,Powłoka gotowa do odbioru.
+form_unsigned,DO PODPISU
+form_signed,PODPISANO
+form_ready,DO ODBIORU
+form_paid,OPŁACONO
+form_index,ARCHIWUM
+form_property,Nożyk i farba klienta. Odbiór dziś.
+form_returned_goods,Nożyk wrócił do właściciela. Zapłata przyjęta.
+form_quote,Brutto {0} − materiały {1} − prowizja {2}
+form_account,Uzgodniono {0} + premia {1} − materiały {2} − prowizja {3}
+form_net,Netto {0}
+form_received,Wpływ {0}
+form_cancel,Anuluj zlecenie
+form_open_job,Dzień {0} · otwórz podpisane zlecenie
+form_archive_row,Dzień {0} · opłacony nożyk · netto {1}
+form_old_sample,Dzień {0} · próbka archiwalna · zużycie {1}
+form_appointments,Rezerwacje klientów
+bench_loaded,Gotowe do natrysku
+bench_coated,Powłoka nałożona
+bench_handed,Wydano klientowi
+bench_idle,Taca gotowa
+bench_cup_full,Kubek · turkus klienta
+bench_cup_empty,Kubek · pusty
+bench_reserve,Zapas sklepu · {0}/8
+bench_clip,Osłona założona · zachowaj pas
+bench_no_clip,Osłona zdjęta · cała rękojeść
+bench_collected,Nożyk odebrany
+bench_no_piece,Brak przedmiotu na tacy
+bench_handover,Otwórz kwit odbioru
+bench_receipt,Otwórz pokwitowanie
+form_page,Strona {0}/{1}
+form_prev,Wstecz
+form_next,Dalej
+form_signed_note,Jedna warstwa · bez wpłaty
+form_filed_note,Kasa sklepu {0} → {1}
+form_archive_tab,Archiwum
+form_current_tab,Bieżące zlecenie
+form_no_files,Brak pokwitowań w archiwum.
+wb_shelf,Towar na stanowisku
+wb_preview,Podgląd malowania
+wb_office,Biuro zleceń
+wb_series,Skup serii
+wb_depot,Kontrakty składu
+wb_mix,Mieszanie emalii
+wb_strip,Farby i odzysk
+wb_palette,Paleta
+wb_jig,Szablon pozycjonujący
+desk_date,Dzień {0}
+agenda_0,Dziś
+agenda_1,Nadchodzące
+agenda_2,Rozliczone
+agenda_no_future,Brak kolejnych rezerwacji odbioru.
+agenda_due,Dzień {0} · {1}
+album_wear,Zużycie {0}
+desk_units,Zamówiono · {0} szt.
+desk_budget,Budżet klienta · {0}
+desk_no_buyer,Brak klienta przy ladzie
+desk_stock,Na półce · pasuje {0}
+desk_display_value,Wartość wystawy · malowania {0} / farba luzem {1}
+desk_forecast,Wolne miejsce\nSzansa wizyty {0}%
+desk_referral_pending,"Klient z polecenia przyjdzie, jeśli będzie miejsce."
+desk_referral_full,Dziś brak miejsc. Polecony klient poczeka.
+desk_referral_unavailable,Dziś nie przyjmiesz nowej pracy. Polecony klient poczeka.
+desk_seats,Wolne zwykłe miejsca przy otwarciu · {0}
+desk_before_seats,Dzisiejsze miejsca nie zostały jeszcze przydzielone.
+desk_arrived,Przy ladzie · {0}
+desk_queued,W kolejce · {0}
+desk_no_visit,Dziś nie zapisano kupca branżowego.
+desk_pick,Wybierz towar z półki
+agenda_no_settled,Brak rozliczonych zleceń w archiwum.
+desk_sign,Szyld licencji · {0}
+desk_request,Zamówienie narzędzi
+desk_for_pickup,Czeka na wykonanie
+desk_substitution,Wybór z zapasów sklepu
+desk_receipted,Pokwitowanie rozliczenia
+proof_title,Próba malowania
+proof_receipt,Gotowy przedmiot
+proof_reserve,Farba sklepu · {0}/{1} porcji
+proof_cost,Po zatwierdzeniu: {0} porcji sklepu · dziś 1 zmiana · zużycie {1}
+proof_unmask,Zdejmij osłonę
+pair_due,Odbiór · dzień {0}
+pair_remit,Przewidywana zapłata za parę {0} − prowizja {1} = wpływ {2}
+case_seal,Skrzynka nr {0}
+case_load,{0}/{1} puszek
+case_standing,Stałe upoważnienie
+case_listed,Oferta jednorazowa
+case_held,Zapas własny
+case_price_tag,Minimum za puszkę · {0}
+case_no_floor,Bez ceny minimalnej
+pair_setup,Zapłać teraz {0} · {1} porcji farby · zmiany: {2}
+sheet_cash,Kasa sklepu · {0}
+sheet_offer,Zlecenie klienta
+sheet_range,Oferta {0}–{1} · limit zlecenia {2}
+sheet_job,Stanowisko zleceń
+sheet_work,Warstwy: {0} · zużycie {1} · przewidywane brutto {2}
+sheet_blend,Wybrana mieszanka · {0}
+sheet_imprint,Rejestr nadruków
+sheet_pick_pair,Towar dla kolekcjonera
+sheet_chosen,Pierwsza sztuka · nr {0}
+sheet_pick_first,Wybierz pierwszą sztukę do pary.
+sheet_pair_record,Rejestr odbiorów par
+sheet_paid,Opłacono · {0}
+sheet_zero,Zwrócono · zapłata 0
+sheet_due,Uzgodniono {0} · odbiór dnia {1}
+sheet_display,Rezerwacja witryny
+sheet_broker,Oferta pośrednika
+sheet_bid_floor,Minimum {0} · z premią {1} · odbiór po cenie minimalnej dnia {2}
+sheet_no_guest,Brak handlarza farbami przy ladzie
+sheet_strip,Taca do odzysku farby
+sheet_strip_cost,Opłata {0} · odzysk do {1} porcji
+sheet_hand,Sito ręczne
+sheet_metered,Sito dozujące
+sheet_yield,Dawki: {2} · uzysk tej zmiany: {0} · spoiwo: {1}
+sheet_jar,Wiaderko nr {0} · {1}/{2} porcji
+sheet_jar_cost,Koszt farby {0} · kaucja {1}
+sheet_fit,Montaż mieszalnika
+sheet_dispatch,Skrzynki na sprzedaż {0} · wiązki wsadu {1} · kasa {2}
+sheet_authority,Stałe zlecenie rozlewu
+sheet_limit,Do {0} puszek · zwykła oferta {1}/puszkę
+sheet_preset,Próbka podpisana dnia {0} · sztuki: {1}
+sheet_series,Zaliczka {0} · przewidywany wpływ {1} · odbiór dnia {2}
+sheet_replace,Zamienniki z półki
+sheet_bid,Bieżąca wycena · {0}
+sheet_series_record,Rejestr odbiorów serii
+sheet_leaf,Próbka {0}/{1}
+sheet_signed,Podpisano · dzień {0}
+sheet_pair_paid,Zapłata za obie: {0} · kupującemu zostało {1}
+sheet_estimate,Wycena · {0}
+sheet_pair_tab,Dobrane pary
+sheet_fill_net,Szacowany zysk przy zwykłej ofercie · {0}
+sheet_shop_received,Wpływ sklepu {0}
+sheet_depot_stock,Próbka dnia {0} · sztuki: {1} · porcje klienta: {2}
+sheet_depot_due,Termin: zamknięcie dnia {0} · do {1}
+sheet_unpaid,Zapłata 0 · prowizja 0 · wpływ sklepu 0.
+jig_resources,Porcje turkusu: {0} · kredyty: {1} · 1 zmiana
+jobs_blocked,Praca niedostępna
+stock_tools,Kupuję narzędzia ręczne i broń białą. Zostało mi {0}.
+stock_firearms,Kupuję broń palną. Mam jeszcze {0}. Połóż coś na ladzie.
+crew_walkin_budget,Zamiast zlecenia dla ekipy mogę kupić narzędzia ręczne lub broń białą. Mam {0}.
+crew_native_counter,Można negocjować przy ladzie
+crew_index,Zlecenie ekipy · podpis dnia {0} · odbiór dnia {1}
+crew_buyer_left,Kupującemu zostało {0}
+crew_deposit_applied,Depozyt {0} wliczono w zapłatę za zlecenie.
+crew_deposit_released,Depozyt {0} wrócił do budżetu klienta.
+crew_attended,Klient przyszedł dnia {0}.
+crew_no_ready_lot,Brak dostawy w budżecie
+crew_client_estimate,Po malowaniu: brutto {0} · do kasy {1}
+crew_lot_estimate,Na stanie {0} · oferta {1} · do kasy {2}
+section_market,Rynek
+section_weights,Częstość powłok
+section_pricing,Wycena
+section_wear,Zużycie
+section_development,Diagnostyka
+debug_pool_rise,Podnieś ceny powłok dla klasy broni
+debug_pool_fall,Obniż ceny powłok dla klasy broni
+debug_finish_rise,Podnieś cenę jednej powłoki
+debug_finish_fall,Obniż cenę jednej powłoki
+mod_description,"Handluj malowanym towarem lub kup u Wilda licencję warsztatową, by przyjmować zlecenia. Narzędzia i szyld odbierzesz z tylnej lady. Zlecenia i pokwitowania znajdziesz w teczce, a notowania powłok w gazecie i kalendarzu."
+cfg_invalid_short,Sprawdź ustawienia
+cfg_random,Losowo
+bench_workshop,Warsztat
+guide_name,Poradnik malarza
+guide_title_1,Pierwsze zlecenie
+guide_body_1,"Kup licencję u Wilda. Z tylnej lady zabierz teczkę, tacę i szyld. Wystaw szyld przed otwarciem.\n\nU dokerki wybierz „Obejrzyj zlecenie”. Zachowaj pomarańczowy pas. Nożyk i farbę da klientka.\n\n„Przyjmij zlecenie” → „Rozpocznij na tacy” → „Nałóż jedną warstwę”. Na karcie „Wydaj i odbierz zapłatę”."
+guide_title_2,Teczka zleceń
+guide_body_2,"Otwórz „Rezerwacje klientów”. Na karcie zlecenia wybierz najpierw „Archiwum”, na rachunku „Rezerwacje i archiwum”.\n\nSprawdź, kto daje przedmiot i farbę oraz kiedy jest odbiór. Podpisz, gdy klient usiądzie.\n\nWydaj towar przed pożegnaniem, by dostać zapłatę. Z rachunku wrócisz przez „Bieżące zlecenie”."
+guide_title_3,Brak farby?
+guide_body_3,"„Rezerwacje klientów” → „Gablota i goście”. Emerytowany malarz wraca co 3 dni. Kup turkus po rozmowie. Handlarz skupuje farbę.\n\nWybierz ręcznie 8848, potem korzystaj ze skrótu pod telefonem. Jedna puszka dziennie za 12 z dostawą na tylną ladę.\n\nKliknij dwa razy w głównym ekwipunku. Cała puszka zajmie 4 z 8 miejsc."
+guide_title_4,Jak mieszać farby
+guide_body_4,"Gdy malarz jest przy ladzie, na tacy wybierz „Stanowisko emalii · portowy turkus” lub „Warsztat malarski” → „Mieszanie emalii”.\n\nKup pigment, wpłać kaucję za słoik. Zostaw zmianę i pieniądze na spoiwo. „Przesiej i napełnij słoik”.\n\nDo malowania „Przelej … porcji do puszki roboczej”. Sito dozujące przerabia 4 dawki na zmianę."
+guide_title_5,Malowanie towaru
+guide_body_5,"Włóż niepomalowany nożyk do głównego ekwipunku. Z tacy otwórz „Warsztat malarski”, wybierz nożyk i „Podgląd malowania”.\n\nPomaluj całą rękojeść lub osłoń pomarańczowy pas. Podgląd jest darmowy. Dopiero potwierdzenie zużyje 4 porcje i dzisiejszą zmianę.\n\nSprzedaj nożyk lub wystaw go, by przyciągnąć klientów."
+guide_title_6,Od puszki do skrzynki
+guide_body_6,"Na tacy zamontuj moduł mieszania w obiegu zamkniętym od przemytnika. Zapisz recepturę z pełnego wiaderka własnej dobrej farby. Zachowaj wzór.\n\nZezwól na zakupy. Zostaw pieniądze, czas i miejsce na wizytę malarza.\n\nPokaż wzór w gablocie. Wystaw inną skrzynkę z ceną minimalną za puszkę. Klient kupi tyle, na ile go stać."
+note_read,"Kliknij kartkę, by otworzyć poradnik."
+note_folder,"Gdy przyjdzie dokerka, wybierz „Obejrzyj zlecenie”. Ustal wzór przed podpisaniem. Terminy: „Rezerwacje klientów”."
+note_tray,Po podpisaniu na tacy wybierz „Nałóż jedną warstwę”. W teczce wydaj towar i odbierz zapłatę. Farba klienta oszczędza twój zapas.
+note_refill,Kup zapas portowego turkusu u emerytowanego malarza lub zadzwoń pod 8848. Zostaw miejsce na 4 porcje. Kliknij puszkę dwa razy w głównym ekwipunku.
+note_enamel,"Kup pigment od emerytowanego malarza. Weź słoik, przesiej i napełnij go. Potem przelej emalię do puszki roboczej."
+note_mixer,Zapisz recepturę z pełnego wiaderka własnej dobrej farby. Zachowaj wzór i zezwól na zakupy podczas wizyty malarza.
+note_case,Wystaw wzór w gablocie. Sprzedawaj inną skrzynkę z głównego ekwipunku. Cena minimalna dotyczy jednej puszki.
+note_line,"Wybierz jakość, cenę minimalną za puszkę i liczbę do uzupełnienia. Stała zgoda dotyczy tylko tej skrzynki."
+note_visits,Wystaw szyld przed otwarciem. Klient malarski potrzebuje zwykłego wolnego miejsca. Malarz ma osobną rezerwację.
+note_empty,U malarza lub pod 8848.\nKliknij 2× w głównym ekwipunku.
+note_stock,Włóż niepomalowany nożyk do głównego ekwipunku. Podgląd jest darmowy. Potwierdzenie zużyje 4 porcje ze sklepu i dzisiejszą zmianę.
+paint_phone_card,Wizytówka dostawcy farby
+paint_phone_desc,Zadzwoń pod 8848 po portowy turkus. Numer zapisze się po pierwszym połączeniu. Odbierz puszkę z tylnej lady i kliknij ją dwa razy w głównym ekwipunku.
+paint_phone_name,Dostawca farby
+paint_phone_quote,Puszka portowego turkusu (4 porcje) kosztuje 12 z dostawą na tylną ladę. Jedna dziennie. Zamawiasz?
+paint_phone_buy,Zamów za 12
+paint_phone_cancel,"Nie, dziękuję"
+paint_phone_done,Puszka jest na tylnej ladzie. Pobrano 12.
+paint_phone_limit,Dzisiejsze zamówienie już złożono. Zadzwoń jutro.
+paint_phone_full,Zrób miejsce na tylnej ladzie i zadzwoń ponownie. Bez opłat.
+paint_phone_cash,Potrzebujesz 12 na zamówienie. Bez opłat.
+paint_phone_locked,Najpierw kup u Wilda licencję Camo Crafter.
+paint_phone_retry,Zadzwoń ponownie. Bez opłat.

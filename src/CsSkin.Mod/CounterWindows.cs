@@ -124,8 +124,8 @@ namespace CsSkin.Mod
             }
             internal void Close(){if(Handle!=null && Handle.IsAlive)Handle.Close();}
         }
-        internal static void CheckPaperVisitors(){folder.CheckVisitor();tray.CheckVisitor();RefreshCrewIndex();}
-        internal static void ClosePapers(){folder.Close();tray.Close();diagnostics.Close();workshopBench.Close();appointments.Close();album.Close();attendance.Close();purchase.Close();treatment.Close();collectorQuote.Close();pairAlbum.Close();caseLabel.Close();foreach(var page in businessPages.Values)page.Close();}
+        internal static void CheckPaperVisitors(){folder.CheckVisitor();tray.CheckVisitor();RefreshTrayStock();RefreshCrewIndex();}
+        internal static void ClosePapers(){CloseGuide();folder.Close();tray.Close();diagnostics.Close();workshopBench.Close();appointments.Close();album.Close();attendance.Close();purchase.Close();treatment.Close();collectorQuote.Close();pairAlbum.Close();caseLabel.Close();foreach(var page in businessPages.Values)page.Close();}
         internal static void ReadPhysicalFolder(){if(!folder.FocusCurrent())OpenFiledBook();}
     }
 }
