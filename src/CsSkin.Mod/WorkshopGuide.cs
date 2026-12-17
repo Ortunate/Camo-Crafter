@@ -2,6 +2,25 @@ namespace CsSkin.Mod
 {
     internal static partial class HandKit
     {
+        // Unqualified chrome icons can miss the native paper catalog. Bind the
+        // sprites on these two documents only, after their final SetChrome call.
+        internal static PaperUI BindPaperIcons(PaperUI paper)
+        {
+            foreach(var button in paper.Data.chrome)
+            {
+                switch(button.action)
+                {
+                    case "close":
+                    case "zoom":
+                    case "flip_left":
+                    case "flip_right":
+                        button.sprite=ModEntry.Id+":paper_"+button.action;
+                        break;
+                }
+            }
+            return paper;
+        }
+
         // Bound into the existing dossier-compatible folder. Reading is independent
         // of the desk, ticket, visitor and current shop inventory.
         private static PaperUI? guide;
@@ -58,7 +77,7 @@ namespace CsSkin.Mod
                 }
                 book.AddLocalizedText(40,132,250,235,"guide_body_"+suffix,"body","body_"+suffix,"left",11);
             }
-            return book;
+            return BindPaperIcons(book);
         }
     }
 }

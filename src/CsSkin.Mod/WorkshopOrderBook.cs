@@ -90,8 +90,8 @@ namespace CsSkin.Mod
             item.canActivateSlotItemFunc=item.mayActivateSlotItemFunc=(card,inventory,slot)=>true;
             item.onActivateSlotItemFunc=(card,inventory,slot)=>{
                 if(contact==null || !contact.IsAlive)
-                    contact=PaperUI.Create(ModEntry.Id+":paint_contact",ModEntry.Id+":paint_phone_flyer",480,240,ModEntry.Id)
-                        .SetChrome(true,true,false,false)
+                    contact=HandKit.BindPaperIcons(PaperUI.Create(ModEntry.Id+":paint_contact",ModEntry.Id+":paint_phone_flyer",480,240,ModEntry.Id)
+                        .SetChrome(true,true,false,false))
                         .AddPage(MarketPanel.L("paint_phone_name"))
                         .AddLocalizedText(99,20,191,25,"paint_phone_name","title","supplier","left",15)
                         .AddLocalizedText(99,55,202,85,"paint_phone_desc","body","instructions","left",11);
