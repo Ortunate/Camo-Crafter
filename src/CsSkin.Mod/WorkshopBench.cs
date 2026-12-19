@@ -1,5 +1,6 @@
 using System;
 using System.Linq;
+using CsSkin.Core;
 using UnityEngine.EventSystems;
 
 namespace CsSkin.Mod
@@ -21,27 +22,47 @@ namespace CsSkin.Mod
             new FormSlot("status",316,265,153,32,13)
         };
 
+        private static GameItem[] BenchStock(bool occupied)
+        {
+            var grid=WorkshopInventory.Main;
+            return grid==null || !ArtisanOpen || occupied
+                ? Array.Empty<GameItem>() : grid.childItems.Where(i=>FreeOnShelf(i,grid)).ToArray();
+        }
+
         private static void OpenWorkbench()
         {
-            var list=WorkshopInventory.Main?.childItems.Where(FreeEligible).ToArray()??Array.Empty<GameItem>();
+            bool occupied=WorkshopTicket.HoldsDailyBench(tickets);
+            DrawWorkbench(BenchStock(occupied),WorkshopOrderBook.HasOwnedKit,occupied);
+        }
+
+        private static void DrawWorkbench(GameItem[] list,bool owned,bool occupied)
+        {
+            var data=tickets.Data;
+            int day=tickets.Day;
             int index=Array.FindIndex(list,i=>i.uniqueId==benchSelection);
             if(index<0)index=0;
             var piece=list.Length==0?null:list[index];
             if(piece!=null)benchSelection=piece.uniqueId;
-            var b=workshopBench.Open("workshop_title",502,356);
-            bool valid=CsSkin.Core.HandKitStock.Read(Ledger(),out var stock);
+            var name=piece?.name;
+            var spriteName=piece?.spritePath;
+            var b=workshopBench.Open("workshop_title",502,356,passiveRefresh);
+            bool valid=HandKitStock.Read(Ledger(),out var stock);
+            bool current()=>workshopBench.Current(b) && ArtisanOpen && ReferenceEquals(data,tickets.Data) && day==tickets.Day;
             b.AddLabel(valid?L("kit_stock",stock.Marks):L("kit_invalid"),"stock");
             void preview()
             {
-                if(piece!=null && FreeEligible(piece)){Select(piece);return;}
-                OpenWorkbench();
+                if(!current() || !owned || !valid || piece==null)return;
+                if(piece.uniqueId==benchSelection && piece.spritePath==spriteName && FreeEligible(piece) && WorkshopOrderBook.HasOwnedKit)
+                    Select(piece);
+                else RefreshBusinessDesks();
             }
             b.AddButton(L("skin_harbor_teal"),preview,"swatch");
+            b.Last.SetInteractable(piece!=null && valid && owned);
             Register(b.Last,EventTriggerType.BeginDrag,()=>dragging=true);
             Register(b.Last,EventTriggerType.Drag,()=>{});
             Register(b.Last,EventTriggerType.EndDrag,()=>dragging=false);
             b.AddLabel(L("wb_shelf"),"shelf").AddLabel((piece==null?0:index+1)+" / "+list.Length,"position");
-            if(piece==null)b.AddLabel(L("wb_empty"),"empty");
+            if(piece==null)b.AddLabel(L(occupied?"wb_occupied":"wb_empty"),"empty");
             else
             {
                 var sprite=RenderHandler.LoadFromAtlas(piece.spriteAtlasPath,piece.spritePath);
@@ -50,11 +71,14 @@ namespace CsSkin.Mod
             }
             void step(int delta)
             {
-                if(list.Length>0)benchSelection=list[(index+delta+list.Length)%list.Length].uniqueId;
+                if(!current() || list.Length<=1)return;
+                benchSelection=list[(index+delta+list.Length)%list.Length].uniqueId;
                 OpenWorkbench();
+                if(treatment.WatchesShelf)treatment.CheckShelf!(WorkshopOrderBook.HasOwnedKit);
             }
             b.AddButton("<",()=>step(-1),"prev");b.Last.SetInteractable(list.Length>1);
-            b.AddButton(L("wb_preview"),preview,"apply");b.Last.SetInteractable(piece!=null && valid);
+            b.AddButton(L("wb_preview"),preview,"apply");b.Last.SetInteractable(piece!=null && valid && owned);
+            if(!owned)b.Last.SetTooltip(L("enamel_missing_kit"));
             Register(b.Last,EventTriggerType.Drop,()=>{if(dragging)preview();});
             b.AddButton(">",()=>step(1),"next");b.Last.SetInteractable(list.Length>1);
             b.AddLabel(L("wb_office"),"trade").AddButton(L("jobs_title"),ShowTickets,"jobs")
@@ -65,7 +89,15 @@ namespace CsSkin.Mod
             if(CsSkin.Core.MeshPalette.Unlocked(tickets.SampleBook))b.AddButton(L("wb_palette"),()=>OpenPalette(CsSkin.Core.MeshTint.Dark),"palette");
             if(CsSkin.Core.RegistrationJig.Unlocked(tickets.SampleBook))b.AddButton(L("wb_jig"),OpenJig,"jig");
             if(Settings.Invalid)b.AddLabel(L("cfg_invalid_short"),"status");
-            ShowForm(b,true,layout:WorkshopLayout);
+            ShowForm(b,true,layout:WorkshopLayout,show:!passiveRefresh);
+            workshopBench.CheckShelf=hasKit=>{
+                if(!ReferenceEquals(data,tickets.Data) || !ArtisanOpen){b.Handle.Close();return;}
+                bool held=WorkshopTicket.HoldsDailyBench(tickets);
+                var next=BenchStock(held);
+                if(owned!=hasKit || occupied!=held || day!=tickets.Day || valid!=HandKitStock.Read(Ledger(),out _) ||
+                    piece?.name!=name || piece?.spritePath!=spriteName || piece!=null && piece.uniqueId!=benchSelection ||
+                    !list.SequenceEqual(next))DrawWorkbench(next,hasKit,held);
+            };
         }
     }
 }

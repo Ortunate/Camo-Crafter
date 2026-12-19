@@ -85,7 +85,7 @@ namespace CsSkin.Mod
             {
                 if (state?.SkinId == BoxCutterTreatment.Finish)
                     builder.AddLine(MarketPanel.L(state.RegisterBars ? "jig_pattern" : state.KeepStripe ? "kit_stripe" : "kit_full"));
-                else if (skin==null) builder.AddLine(MarketPanel.L("kit_hint", WorkshopShortcut.Status));
+                else if (skin==null && HandKit.FreeHint(item,Raw(item)) is string hint) builder.AddLine(hint);
             }
 
         }

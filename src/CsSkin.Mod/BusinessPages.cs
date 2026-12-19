@@ -72,14 +72,16 @@ namespace CsSkin.Mod
         {
             if(!PlayerStore.HasInstance || !HeatRuntime.Ready || passiveRefresh)return;
             businessPages.TryGetValue(23,out var dealer);
+            businessPages.TryGetValue(24,out var stripper);
             businessPages.TryGetValue(25,out var enamel);
             businessPages.TryGetValue(29,out var dispatch);
             businessPages.TryGetValue(31,out var terms);
             bool hasProduction=enamel?.Refresh!=null || dispatch?.Refresh!=null || terms?.Refresh!=null || caseLabel.Refresh!=null;
-            if(!hasProduction && dealer?.Refresh==null && purchase.Refresh==null && attendance.Refresh==null && appointments.Refresh==null)return;
+            bool watchShelf=workshopBench.WatchesShelf || treatment.WatchesShelf || stripper?.WatchesShelf==true || dealer?.WatchesShelf==true;
+            if(!watchShelf && !hasProduction && dealer?.Refresh==null && purchase.Refresh==null && attendance.Refresh==null && appointments.Refresh==null)return;
             bool forecastVisible=attendance.Refresh!=null && attendance.Handle?.IsVisible==true;
             bool caseVisible=caseLabel.Revision!=null && caseLabel.Handle?.IsVisible==true;
-            bool physical=forecastVisible || caseVisible;
+            bool physical=forecastVisible || caseVisible || watchShelf;
             if(frame && physical)
             {
                 long now=System.Diagnostics.Stopwatch.GetTimestamp();
@@ -97,6 +99,16 @@ namespace CsSkin.Mod
                     terms?.UpdateIfChanged(revision);
                 }
                 if(dealer?.Refresh!=null)dealer.UpdateIfChanged(DealerRevision());
+                if(physical && watchShelf && EmporiumEntry.Instance!=null)
+                {
+                    // All visible papers share one ownership scan on the existing
+                    // five-Hz inventory clock. Commits still check synchronously.
+                    bool owned=ArtisanOpen && WorkshopOrderBook.HasOwnedKit;
+                    if(workshopBench.WatchesShelf)workshopBench.CheckShelf!(owned);
+                    if(treatment.WatchesShelf)treatment.CheckShelf!(owned);
+                    if(dealer?.WatchesShelf==true)dealer.CheckShelf!(owned);
+                    if(stripper?.WatchesShelf==true)stripper.CheckShelf!(owned);
+                }
                 if(appointments.Refresh!=null)appointments.UpdateIfChanged(AgendaRevision());
                 if(purchase.Refresh!=null)purchase.UpdateIfChanged(CrewRevision());
                 if(physical && forecastVisible)attendance.UpdateIfChanged(ForecastRevision());

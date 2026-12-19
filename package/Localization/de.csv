@@ -92,7 +92,7 @@ skin_harbor_teal,Hafentürkis
 kit_title,Tragbare Lackierwanne
 kit_full,Voll lackiert
 kit_stripe,Originalstreifen
-kit_hint,Bearbeite ein Stück in der Lackierwanne. Werkstattoptionen: {0}.
+kit_hint,Leg das Stück einzeln ins Hauptinventar. Zum Lackieren in der tragbaren Lackierwanne brauchst du {0} Portionen Lack.
 kit_stock,Startdose · noch {0}/8 Portionen
 kit_choose,Zieh das Farbmuster oder klick für die Vorschau.
 kit_target,Wähle ein unlackiertes Stück im Hauptinventar.
@@ -104,7 +104,7 @@ kit_apply,Lackierung auftragen
 kit_cancel,Schließen
 kit_invalid,Wanne erneut öffnen
 kit_unavailable,Du brauchst {0} Portionen Lack und heute eine freie Schicht.
-kit_changed,Diese Vorschau ist abgelaufen. Öffne die Wanne und prüfe das Werkstück erneut.
+kit_changed,Vorschau abgelaufen. Öffne die Wanne erneut.
 kit_receipt,{0} · {2} verbraucht · {1} übrig · Schicht belegt
 jobs_title,Kundenaufträge
 jobs_owner,Hafenarbeiterin · eigenes Teppichmesser lackieren lassen
@@ -242,7 +242,7 @@ licence_kit_desc,"Öffne die Wanne, um deinen Vorrat an Hafentürkis zu sehen. E
 licence_claim_sign,Werkstattschild abholen
 licence_claim_kit,Handwerkzeug abholen
 sign_delivered,Das Werkstattschild ist im Ladenbestand.
-kit_delivered,Das Handwerkzeug ist im Ladenbestand.
+kit_delivered,Die tragbare Lackierwanne liegt im Hauptinventar.
 licence_owned,Diese Ausrüstung steht schon im Laden oder im Schaufenster.
 licence_full,Die Ausrüstung wartet beim Schreibwarenladen der Station. Für das Schild 4 × 2 oder das Werkzeug 4 × 3 Felder freimachen und dort abholen.
 licence_records,Vorhandene Ladenunterlagen öffnen
@@ -290,7 +290,7 @@ dealer_Refine,2 Portionen Alttürkis gegen 1 Portion geprüftes Türkis
 dealer_done,Handel verbucht. Neuer Stand unten.
 dealer_unavailable,Kein Handel. Prüfe Kasse und Dosenplatz oder warte auf das nächste Angebot oder eine freie Schicht.
 tray_title,Entlackungswanne · Ladenware wählen
-tray_empty,"Kein frei verfügbares lackiertes Teppichmesser, Brechstange, Küchenmesser oder Versuchsgehäuse vorhanden."
+tray_empty,"Nichts zum Entlacken im Hauptinventar. Möglich sind Teppichmesser, Küchenmesser, Brechstange, Rohr und Glock-Gehäuse."
 tray_before,Aktuelle Lackierung
 tray_bare,Nach dem Entlacken
 tray_terms,"Tag {0} · 1 Schicht · Kosten 4. Mit 75 % Wahrscheinlichkeit {1} Portionen zurück, sonst keine. Platz in der Dose: {2}."
@@ -431,7 +431,7 @@ enamel_title,Mischplatz für Hafentürkis
 enamel_market,"Übliches Händlergebot: {0} je geprüfter Portion, Verkaufsgebühr {1}%. Für losen Lack gilt ein gemeinsames Limit von vier Portionen je drei Tage."
 enamel_transferred,Zuletzt in die Arbeitsdose gefüllt: {0} Portionen mit Pigment- und Binderkosten von {1}. Keine Barzahlung.
 enamel_missing_kit,"Bringe die lizenzierte Ausrüstung in den Laden, um Pigment zu verarbeiten oder das Sieb einzubauen. Ersatz erhältst du am Schreibwarentresen."
-enamel_supply_hint,Der Lackierer bringt pro Besuch vier Portionen Trockenpigment. Zwei kosten 3.
+enamel_supply_hint,Beim Lackierer kosten zwei Portionen Trockenpigment 3. Ins Fach passen vier.
 enamel_name,Geprüftes Hafentürkis
 enamel_buyer,Lackhändler: Budget {0} · Restbedarf an losem Lack {1} · {2} geprüfte Portionen für {3} gekauft.
 enamel_stores,Trockenpigment {0}/4 · geprüfter Lack {1}/{2} · Materialwert in der Dose {3} · Kasse {4}.
@@ -623,6 +623,7 @@ form_archive_tab,Archiv
 form_current_tab,Aktueller Auftrag
 form_no_files,Noch keine Quittungen archiviert.
 wb_empty,"Unlackiert: Teppichmesser, Küchenmesser, Brechstange oder Rohr."
+wb_occupied,Werkbank reserviert.\nSchau in die Auftragsmappe.
 wb_shelf,Werkstück auf der Werkbank
 wb_preview,Lackierung ansehen
 wb_office,Auftragsstelle
@@ -663,7 +664,7 @@ desk_receipted,Abrechnung
 proof_title,Probe am Werkstück
 proof_receipt,Fertiges Werkstück
 proof_reserve,Ladenlack · {0}/{1} Portionen
-proof_cost,Bei Bestätigung: {0} Portionen Ladenlack · heute eine Schicht · Abnutzung {1}
+proof_cost,{0} Portionen Ladenlack · heute 1 Schicht · Abnutzung {1}
 proof_unmask,Klemme abnehmen
 pair_due,Abholung · Tag {0}
 pair_remit,Paarpreis vsl. {0} − Gebühr {1} = Gutschrift vsl. {2}
@@ -748,17 +749,17 @@ cfg_random,Zufällig
 bench_workshop,Werkstatt
 guide_name,Handbuch der Lackiererei
 guide_title_1,Der erste Auftrag
-guide_body_1,"Kauf bei Wild die Lizenz. Hol Mappe, Wanne und Schild hinten am Tresen. Stell das Schild vor Ladenöffnung aus.\n\nBei der Hafenarbeiterin „Auftrag ansehen“. Orangen Streifen lassen. Messer und Lack bringt sie mit.\n\n„Auftrag annehmen“ → „In der Wanne beginnen“ → „Einmal lackieren“. Am Beleg „Übergeben und kassieren“."
+guide_body_1,"Kauf bei Wild die Lizenz. Hol Mappe, Wanne, Schild und die Karte des Lacklieferanten hinten am Tresen ab. Stell das Schild vor Ladenöffnung aus.\n\nBei der Hafenarbeiterin „Auftrag ansehen“. Orangen Streifen lassen. Messer und Lack bringt sie mit.\n\n„Auftrag annehmen“ → „In der Wanne beginnen“ → „Einmal lackieren“. Am Beleg „Übergeben und kassieren“."
 guide_title_2,Die Auftragsmappe
-guide_body_2,"Öffne „Kundentermine“. Im Auftrag erst „Archiv“ wählen, bei einer Quittung „Termine und Archiv“.\n\nWer stellt Werkstück und Lack? Wann ist Abholung? Unterschreib erst, wenn der Kunde sitzt.\n\nÜbergib die Ware vor dem Abschied, dann gibt es Geld. Vom Beleg führt „Aktueller Auftrag“ zurück."
+guide_body_2,"Öffne „Kundentermine“. Im Auftrag erst „Archiv“ wählen, bei einer Quittung „Termine und Archiv“.\n\nWer stellt Werkstück und Lack? Wann ist Abholung? Am Tresen warten, bis der Kunde sitzt. Bei einer schriftlichen Anfrage der Wartungscrew kannst du die Abholung für morgen buchen.\n\nÜbergib die Ware vor dem Abschied, dann gibt es Geld. Vom Beleg führt „Aktueller Auftrag“ zurück."
 guide_title_3,Kein Lack mehr?
 guide_body_3,"„Kundentermine“ → „Schaufenster und Besucher“: Der Lackierer kommt alle 3 Tage. Nach dem Gespräch Hafentürkis kaufen. Der Händler kauft an.\n\n8848 einmal von Hand wählen, danach Kurzwahl unter dem Telefon. Eine Dose pro Tag für 12, Lieferung zum hinteren Tresen.\n\nIm Hauptinventar doppelklicken. Für die ganze Dose 4 von 8 Portionen frei lassen."
 guide_title_4,Lack mischen
 guide_body_4,"Ist der Lackierer da? In der Wanne „Mischplatz für Hafentürkis“ oder „Lackierwerkstatt“ → „Lack mischen“ wählen.\n\nPigment kaufen, Pfanddose holen. Zeit und Binder einplanen. „Sieben und Dose füllen“.\n\nZum Lackieren „… Portionen in die Arbeitsdose füllen“. Das Dosiersieb schafft 4 Portionen je Schicht."
 guide_title_5,Eigene Ware lackieren
-guide_body_5,"Leg ein unlackiertes Stück aus dem Laden einzeln ins Hauptinventar. Öffne die Werkstatt über die Wanne. Wähle das Stück mit den Pfeilen und dann „Lackierung ansehen“.\n\nGanz in Hafentürkis oder einen Streifen abdecken? Teppichmesser und Küchenmesser brauchen je 4 Portionen, Brechstange und Rohr je 8.\n\nDie Vorschau ist gratis. Erst beim Bestätigen verbrauchst du Lack und die heutige Schicht. Verkaufe das Stück oder stell es aus."
+guide_body_5,"Leg ein unlackiertes Stück aus dem Laden einzeln ins Hauptinventar. Öffne die Werkstatt über die Wanne. Wähle das Stück mit den Pfeilen und dann „Lackierung ansehen“.\n\nGanz in Hafentürkis oder einen Streifen abdecken? Teppichmesser und Küchenmesser brauchen je 4 Portionen, Brechstange und Rohr je 8.\n\nVorschau gratis. Bestätigen kostet Lack und die heutige Schicht. Für eigene Ware gibt es keinen Lohn. Verkaufe sie oder stell sie aus."
 guide_title_6,Von der Dose zur Kiste
-guide_body_6,"Bau das Kreislauf-Mischmodul vom Schmuggler in die Wanne ein. Sichere das Rezept einer vollen Dose eigenen geprüften Lacks. Behalte die Dose.\n\nErlaube Nachschub. Für den Besuch des Lackierers Geld, Zeit und Platz einplanen.\n\nStell ein Muster aus. Biete eine andere Kiste zum Mindestpreis je Dose an. Käufer bleiben im Budget."
+guide_body_6,"Bau das Kreislauf-Mischmodul vom Schmuggler in die Wanne ein. Sichere das Rezept einer vollen Dose eigenen geprüften Lacks. Behalte die Dose.\n\nErlaube Nachschub. Für den Besuch des Lackierers Geld, Zeit und Platz einplanen.\n\nSobald du insgesamt 8 Portionen eigenen geprüften Lacks verkauft hast, öffnet der Großhandel. Stell eine Kiste aus und biete eine andere zum Mindestpreis je Dose an. Käufer bleiben im Budget."
 note_read,Klick auf den Zettel für das Handbuch.
 note_folder,Bei der Hafenarbeiterin „Auftrag ansehen“. Vor der Unterschrift das Muster wählen. Abholungen unter „Kundentermine“ prüfen.
 note_tray,Nach der Unterschrift in der Wanne „Einmal lackieren“. In der Mappe übergeben und kassieren. Kundenlack schont den Vorrat.

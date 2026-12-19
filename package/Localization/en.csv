@@ -92,7 +92,7 @@ skin_harbor_teal,Harbor Teal
 kit_title,Portable coating tray
 kit_full,Full coat
 kit_stripe,Original stripe
-kit_hint,Use your coating tray to work on an item. Workshop settings: {0}.
+kit_hint,"Place this item in the main inventory, unstacked. Use the portable coating tray to apply {0} marks of paint."
 kit_stock,Starter tin · {0}/8 marks remaining
 kit_choose,Drag the swatch or click to preview.
 kit_target,Choose a plain item in the main inventory.
@@ -104,7 +104,7 @@ kit_apply,Apply selected treatment
 kit_cancel,Cancel preview
 kit_invalid,Reopen the tray to retry.
 kit_unavailable,Needs {0} marks of shop paint and a free shift today.
-kit_changed,This preview has expired. Reopen the coating tray to check the workpiece.
+kit_changed,Preview expired. Reopen the coating tray.
 kit_receipt,{0} · {2} marks used · {1} left · shift used
 jobs_title,Customer tickets
 jobs_owner,Dock worker · coat my box cutter
@@ -242,7 +242,7 @@ licence_kit_desc,Open the tray to see your remaining Harbor Teal. A new shop sta
 licence_claim_sign,Collect workshop sign
 licence_claim_kit,Collect hand kit
 sign_delivered,Your coating workshop sign is in shop storage.
-kit_delivered,Your coating hand kit is in shop storage.
+kit_delivered,Your portable coating tray is in the main inventory.
 licence_owned,This equipment is already in shop storage or the showcase.
 licence_full,Workshop equipment is waiting at station stationery. Clear space for the 4 × 2 sign or 4 × 3 kit and collect it there.
 licence_records,Open existing shop records
@@ -290,7 +290,7 @@ dealer_Refine,Exchange 2 reclaimed teal for 1 graded teal
 dealer_done,Trade posted. Balances below.
 dealer_unavailable,No trade. Check cash and jar room or wait for the next offer or free booking.
 tray_title,Stripping tray · choose shop stock
-tray_empty,"No loose coated cutter, crowbar, kitchen knife or trial receiver is available."
+tray_empty,"No box cutter, kitchen knife, crowbar, pipe or Glock receiver in the main inventory is ready for stripping."
 tray_before,Current coat
 tray_bare,After stripping
 tray_terms,Day {0} · 1 bench session · pay 4. Recovery 75% for {1} marks or zero. Jar room {2}.
@@ -431,7 +431,7 @@ enamel_title,Harbor Teal enamel bench
 enamel_market,Normal merchant bid: {0} per qualified mark with a {1}% sale fee. Loose paints share a four-mark allowance per three-day period.
 enamel_transferred,Last transfer to the working tin: {0} marks carrying {1} credits in pigment and binder. No cash changed hands.
 enamel_missing_kit,Bring the licensed hand kit to the shop to process pigment or fit the screen. A lost kit can be reclaimed at the stationery counter.
-enamel_supply_hint,The retired artisan brings four dry pigment doses per visit. Two doses cost 3.
+enamel_supply_hint,The retired artisan sells two doses of dry pigment for 3. The hopper holds four doses.
 enamel_name,Graded Harbor Teal
 enamel_buyer,Visiting merchant: wallet {0} · loose-paint demand remaining {1} · graded marks bought {2} for {3}.
 enamel_stores,Dry feed {0}/4 doses · graded paint {1}/{2} marks · jar contents cost {3} · shop cash {4}.
@@ -623,6 +623,7 @@ form_archive_tab,Archive
 form_current_tab,Current order
 form_no_files,No filed receipts yet.
 wb_empty,"Main inventory: plain box cutter, kitchen knife, crowbar or pipe."
+wb_occupied,Bench reserved.\nCheck your order folder.
 wb_shelf,Stock on the bench
 wb_preview,Preview coating
 wb_office,Order desk
@@ -663,7 +664,7 @@ desk_receipted,Settlement receipt
 proof_title,Workpiece proof
 proof_receipt,Finished workpiece
 proof_reserve,Shop paint · {0}/{1} marks
-proof_cost,On confirmation: {0} marks of shop paint · one shift today · wear {1}
+proof_cost,{0} marks of shop paint · 1 shift today · wear {1}
 proof_unmask,Remove masking clip
 pair_due,Pickup · day {0}
 pair_remit,Expected pair payment {0} − fee {1} = expected deposit {2}
@@ -748,17 +749,17 @@ cfg_random,Random
 bench_workshop,Workshop
 guide_name,Camo Crafter’s Handbook
 guide_title_1,Your first job
-guide_body_1,"Buy a licence from Wilde. Get the folder, tray and sign at the back counter. Display the sign before opening.\n\nWhen the dock worker sits down, select “See the job”. Keep the orange stripe. She brings the cutter and paint.\n\n“Take the job” → “Start work on the tray” → “Apply one coat”. Back on the slip, “Hand over and collect”."
+guide_body_1,"Buy a licence from Wilde. Pick up the folder, tray, sign and paint supplier card at the back counter. Display the sign before opening.\n\nWhen the dock worker sits down, select “See the job”. Keep the orange stripe. She brings the cutter and paint.\n\n“Take the job” → “Start work on the tray” → “Apply one coat”. Back on the slip, “Hand over and collect”."
 guide_title_2,Using the folder
-guide_body_2,"Open “Customer appointments”. From a job, use “Archive” first. From a receipt, use “Appointments and filed records”.\n\nCheck who supplies the item and paint, and when it’s due. Wait for the customer to sit down before signing.\n\nDeliver before they leave to get paid. After checking a receipt, use “Current order” to return."
+guide_body_2,"Open “Customer appointments”. From a job, use “Archive” first. From a receipt, use “Appointments and filed records”.\n\nCheck who supplies the item and paint, and when it’s due. For walk-ins, wait until the customer sits down. A letter from the maintenance crew lets you book pickup for tomorrow.\n\nDeliver before they leave to get paid. After checking a receipt, use “Current order” to return."
 guide_title_3,Out of paint?
 guide_body_3,"“Customer appointments” → “Showcase and visitors”: the retired crafter comes every 3 days. Buy Harbor Teal after he speaks. The merchant buys paint.\n\nDial 8848 by hand once, then use speed dial below the phone. One refill a day, 12 delivered to the back counter.\n\nDouble-click it in the main inventory. The whole refill goes in. Leave 4 of 8 marks free."
 guide_title_4,Mixing paint
 guide_body_4,"With the retired crafter at the counter, open the tray’s “Harbor Teal enamel bench” or “Coating workshop” → “Mix enamel”.\n\nBuy dry pigment, pay the jar deposit and save a shift and binder money. “Sieve and fill the jar”.\n\n“Move … marks to the working tin” to paint. A metered sieve handles 4 doses per shift."
 guide_title_5,Painting your stock
-guide_body_5,"Put an unpainted item from your shop in the main inventory, unstacked. Open the workshop from the tray. Use the arrows to pick an item and select “Preview coating”.\n\nApply Harbor Teal all over or mask a stripe. A box cutter or kitchen knife takes 4 marks, a crowbar or pipe takes 8.\n\nPreview for free. Confirm to spend paint and today’s shift. Sell or display the result."
+guide_body_5,"Put an unpainted item from your shop in the main inventory, unstacked. Open the workshop from the tray. Use the arrows to pick an item and select “Preview coating”.\n\nApply Harbor Teal all over or mask a stripe. A box cutter or kitchen knife takes 4 marks, a crowbar or pipe takes 8.\n\nPreview for free. Confirm to spend paint and today’s shift. You earn no wages for painting your own stock. Sell or display the result."
 guide_title_6,From jar to case
-guide_body_6,"Fit the smuggler’s closed-loop mixer module to your tray. Save the recipe from a full jar of your own graded paint. Keep the jar.\n\nAllow restocking. Leave cash, time and space for the crafter’s visits.\n\nDisplay a sample. List another case at a minimum per jar. Buyers take what they can afford."
+guide_body_6,"Fit the smuggler’s closed-loop mixer module to your tray. Save the recipe from a full jar of your own graded paint. Keep the jar.\n\nAllow restocking. Leave cash, time and space for the crafter’s visits.\n\nSell 8 marks of your own graded paint in total to unlock wholesale. Display one case and list another. Set a minimum per jar. Buyers take what they can afford."
 note_read,Click the note to read the handbook.
 note_folder,"When the dock worker arrives, pick “See the job”. Choose a style before signing. Check “Customer appointments” for pickups."
 note_tray,"Once signed, “Apply one coat” on the tray. Deliver from the folder to get paid. Customer paint leaves your supply untouched."

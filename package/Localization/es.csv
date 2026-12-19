@@ -92,7 +92,7 @@ skin_harbor_teal,Turquesa del puerto
 kit_title,Bandeja de pintura portátil
 kit_full,Pintura completa
 kit_stripe,Franja original
-kit_hint,Usa la bandeja para pintar un objeto. Ajustes del taller: {0}.
+kit_hint,Pon la pieza sin apilar en el inventario principal. La bandeja de pintura portátil usa {0} dosis.
 kit_stock,Bote de muestra · quedan {0}/8 dosis
 kit_choose,Arrastra la muestra o pulsa para ver el acabado.
 kit_target,Elige una pieza sin pintar del inventario principal.
@@ -102,9 +102,9 @@ kit_clip,Cubrir una franja
 kit_cost,Vista previa gratis · 4 u 8 dosis · un turno hoy
 kit_apply,Aplicar el acabado elegido
 kit_cancel,Cerrar vista previa
-kit_invalid,Sin vista previa. Vuelve a abrir la bandeja.
+kit_invalid,Reabre la bandeja.
 kit_unavailable,Necesitas {0} dosis de pintura y un turno libre hoy.
-kit_changed,Esta vista previa ha caducado. Abre de nuevo la bandeja para comprobar la pieza.
+kit_changed,La vista previa ha caducado. Reabre la bandeja.
 kit_receipt,{0} · {2} dosis usadas · quedan {1} · turno usado
 jobs_title,Órdenes de trabajo
 jobs_owner,Estibadora · pinta mi cúter
@@ -242,7 +242,7 @@ licence_kit_desc,Abre la bandeja para consultar las dosis de Turquesa del puerto
 licence_claim_sign,Recoger el letrero del taller
 licence_claim_kit,Recoger el equipo de pintura
 sign_delivered,El letrero del taller está en el almacén de la tienda.
-kit_delivered,El equipo de pintura está en el almacén de la tienda.
+kit_delivered,La bandeja de pintura portátil está en el inventario principal.
 licence_owned,Este equipo ya está en el almacén o en el expositor.
 licence_full,El equipo te espera en la papelería de la estación. Haz sitio para el letrero (4 × 2) o el equipo (4 × 3) y pasa a recogerlo.
 licence_records,Consultar el archivo de la tienda
@@ -290,7 +290,7 @@ dealer_Refine,Cambiar 2 dosis de turquesa recuperada por 1 de calidad clasificad
 dealer_done,Operación registrada. Los saldos figuran abajo.
 dealer_unavailable,"No se ha realizado la operación. Comprueba el efectivo y el espacio del bote, o espera a la próxima oferta o a que quede una reserva libre."
 tray_title,Bandeja de decapado · elegir una pieza de la tienda
-tray_empty,"No hay ningún cúter, palanca, cuchillo de cocina ni armazón de prueba pintados que estén sueltos y disponibles."
+tray_empty,"No hay piezas para decapar en el inventario principal. Se admiten cúteres, cuchillos de cocina, palancas, tubos y armazones de Glock."
 tray_before,Acabado actual
 tray_bare,Tras el decapado
 tray_terms,"Día {0} · 1 turno · cuesta 4. Hay un 75 % de probabilidad de recuperar {1} dosis, si no, ninguna. Espacio en el bote: {2}."
@@ -431,7 +431,7 @@ enamel_title,Banco de esmalte Turquesa del puerto
 enamel_market,"Oferta habitual: {0} por dosis apta, con una comisión del {1} %. Todas las pinturas sueltas comparten un cupo de cuatro dosis cada tres días."
 enamel_transferred,Último trasvase al bote de trabajo: {0} dosis con un coste de {1} créditos en pigmento y aglutinante. Sin movimiento de caja.
 enamel_missing_kit,"Trae el equipo con licencia a la tienda para procesar el pigmento o instalar el tamiz. Si has perdido el equipo, puedes reponerlo en la papelería."
-enamel_supply_hint,El artesano jubilado trae cuatro dosis de pigmento seco por visita. Dos dosis cuestan 3.
+enamel_supply_hint,El artesano vende dos dosis de pigmento seco por 3. En la tolva caben cuatro.
 enamel_name,Turquesa del puerto de calidad clasificada
 enamel_buyer,Comerciante presente: presupuesto {0} · demanda de pintura suelta restante {1} · ha comprado {2} dosis clasificadas por {3}.
 enamel_stores,Pigmento seco {0}/4 dosis · pintura clasificada {1}/{2} dosis · coste del contenido del bote {3} · efectivo {4}.
@@ -622,6 +622,7 @@ form_archive_tab,Archivo
 form_current_tab,Encargo actual
 form_no_files,Aún no hay recibos archivados.
 wb_empty,"Sin pintar: cúter, cuchillo de cocina, palanca o tubo."
+wb_occupied,Banco reservado.\nConsulta la carpeta.
 wb_shelf,Piezas en el banco
 wb_preview,Vista previa del acabado
 wb_office,Mesa de encargos
@@ -662,7 +663,7 @@ desk_receipted,Recibo de liquidación
 proof_title,Prueba de acabado
 proof_receipt,Pieza terminada
 proof_reserve,Pintura de la tienda · {0}/{1} dosis
-proof_cost,Al confirmar: {0} dosis de la tienda · un turno hoy · desgaste {1}
+proof_cost,Pintura de la tienda · {0} dosis · 1 turno hoy · desgaste {1}
 proof_unmask,Quitar la pinza de enmascarar
 pair_due,Recogida · día {0}
 pair_remit,Pago previsto por la pareja {0} − comisión {1} = abono previsto {2}
@@ -747,17 +748,17 @@ cfg_random,Aleatorio
 bench_workshop,Taller
 guide_name,Manual de pintura
 guide_title_1,El primer encargo
-guide_body_1,"Compra la licencia a Wild. Recoge carpeta, bandeja y letrero al fondo. Expón el letrero antes de abrir.\n\nEstibadora: «Ver el encargo». Deja la franja naranja. Ella trae cúter y pintura.\n\n«Aceptar el encargo» → «Empezar en la bandeja» → «Aplicar una capa». Vuelve a la hoja: «Entregar y cobrar»."
+guide_body_1,"Compra la licencia a Wild. Recoge la carpeta, la bandeja, el letrero y la tarjeta del proveedor de pintura en el mostrador del fondo. Expón el letrero antes de abrir.\n\nEstibadora: «Ver el encargo». Deja la franja naranja. Ella trae cúter y pintura.\n\n«Aceptar el encargo» → «Empezar en la bandeja» → «Aplicar una capa». Vuelve a la hoja: «Entregar y cobrar»."
 guide_title_2,La carpeta
-guide_body_2,"Abre «Citas con clientes». En un encargo pulsa antes «Archivo» y en un recibo, «Citas y archivo».\n\nMira quién aporta la pieza y la pintura y cuándo hay que entregar. Firma cuando el cliente se siente.\n\nEntrega antes de despedirlo para cobrar. Tras leer un recibo vuelve con «Encargo actual»."
+guide_body_2,"Abre «Citas con clientes». En un encargo pulsa antes «Archivo» y en un recibo, «Citas y archivo».\n\nMira quién aporta la pieza y la pintura y cuándo hay que entregar. En el mostrador, espera a que el cliente se siente. Si te escribe la cuadrilla de mantenimiento, puedes concertar la recogida para mañana.\n\nEntrega antes de despedirlo para cobrar. Tras leer un recibo vuelve con «Encargo actual»."
 guide_title_3,¿Falta pintura?
 guide_body_3,"«Citas con clientes» → «Expositor y clientela». El artesano jubilado viene cada 3 días. Compra turquesa al terminar la charla. El comerciante compra pintura.\n\nMarca 8848 a mano. Luego usa la marcación rápida bajo el teléfono. Una recarga diaria por 12, entrega en el mostrador del fondo.\n\nDoble clic en el inventario principal. Deja 4 de 8 huecos para la lata entera."
 guide_title_4,Preparar pintura
 guide_body_4,Con el artesano presente abre «Banco de esmalte Turquesa del puerto» en la bandeja o «Taller de pintura» → «Mezclar esmalte».\n\nCompra pigmento y deja el depósito del bote. Reserva turno y aglutinante. «Tamizar y llenar el bote».\n\n«Pasar … dosis al bote de trabajo» para pintar. El tamiz dosificador admite 4 por turno.
 guide_title_5,Pintar mercancía propia
-guide_body_5,"Pon una pieza sin pintar y sin apilar en el inventario principal. Abre el taller desde la bandeja. Usa las flechas para elegir la pieza y pulsa «Vista previa del acabado».\n\nPinta todo de turquesa del puerto o tapa una franja. Cada cúter o cuchillo de cocina usa 4 dosis, cada palanca o tubo, 8.\n\nLa vista previa es gratis. Confirmar consume pintura y el turno de hoy. Vende la pieza o exponla."
+guide_body_5,"Pon una pieza sin pintar y sin apilar en el inventario principal. Abre el taller desde la bandeja. Usa las flechas para elegir la pieza y pulsa «Vista previa del acabado».\n\nPinta todo de turquesa del puerto o tapa una franja. Cada cúter o cuchillo de cocina usa 4 dosis, cada palanca o tubo, 8.\n\nLa vista previa es gratis. Confirmar consume pintura y el turno de hoy. No cobras por pintar tu mercancía. Véndela o exponla."
 guide_title_6,Del bote a la caja
-guide_body_6,"Monta el módulo mezclador de circuito cerrado del contrabandista en la bandeja. Guarda la receta de un bote lleno de pintura propia de calidad. Conserva el bote.\n\nAutoriza la reposición. Reserva dinero, turno y espacio para la visita del artesano.\n\nExpón una muestra. Ofrece otra caja con un mínimo por bote. Cada cliente compra lo que pueda pagar."
+guide_body_6,"Monta el módulo mezclador de circuito cerrado del contrabandista en la bandeja. Guarda la receta de un bote lleno de pintura propia de calidad. Conserva el bote.\n\nAutoriza la reposición. Reserva dinero, turno y espacio para la visita del artesano.\n\nVende en total 8 dosis de tu propia pintura clasificada para abrir el mostrador mayorista. Expón una caja y ofrece otra con un mínimo por bote. Cada cliente compra lo que pueda pagar."
 note_read,Pulsa la nota para leer el manual.
 note_folder,"Al llegar la estibadora, «Ver el encargo». Elige el acabado antes de firmar. Consulta fechas en «Citas con clientes»."
 note_tray,"Tras firmar, «Aplicar una capa» en la bandeja. Vuelve a la carpeta para entregar y cobrar. La pintura del cliente no consume la tuya."

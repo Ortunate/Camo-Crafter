@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using CsSkin.Core;
 
 namespace CsSkin.Mod
@@ -53,14 +54,23 @@ namespace CsSkin.Mod
                 b.Last.SetInteractable(Available());
             }
             b.AddLabel(L("tray_title"));
-            int count=0;
-            foreach(var item in FinishedStock())
+            var data=tickets.Data;
+            var pieces=FinishedStock().ToArray();
+            var page=businessPages[23];
+            foreach(var item in pieces)
             {
-                count++;b.AddButton(item.name+" #"+item.uniqueId,()=>TrayCard(item,false));
+                b.AddButton(item.name+" #"+item.uniqueId,()=>{
+                    if(page.Current(b) && ArtisanOpen && ReferenceEquals(data,tickets.Data) && day==tickets.Day)
+                        TrayCard(item,false);
+                });
             }
-            if(count==0) b.AddLabel(L("tray_empty"));
+            if(pieces.Length==0) b.AddLabel(L("tray_empty"));
             b.AddButton(L("kit_title"),Open).AddButton(L("close"),b.Handle.Close,"workshop_close").ShowBusiness(23);
             Observe();
+            page.CheckShelf=_=>{
+                if(!ReferenceEquals(data,tickets.Data) || !ArtisanOpen){b.Handle.Close();return;}
+                if(!pieces.SequenceEqual(FinishedStock()))DealerCard(notice);
+            };
         }
     }
 }

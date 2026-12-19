@@ -174,7 +174,7 @@ namespace CsSkin.Mod
                 if(pending==0)RunMixer(guest);
                 EnamelCard();
             });
-            if(pending>0 && WorkshopVisitors.PigmentPairs(guest)==2)
+            if(pending>0 && WorkshopVisitors.PigmentPairs(guest)>=2)
                 b.AddButton(L("mixer_retry"),()=>{
                     if(Live())EnamelCard(RunMixer(guest)?"":"mixer_wait");
                 });

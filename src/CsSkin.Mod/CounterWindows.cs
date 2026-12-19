@@ -50,6 +50,10 @@ namespace CsSkin.Mod
             private bool departed;
             internal CustomUIBuilder? Builder;
             internal Action? Refresh;
+            internal Action<bool>? CheckShelf;
+            internal bool WatchesShelf=>CheckShelf!=null && Handle?.IsAlive==true && Handle.IsVisible;
+            internal bool Current(CustomUIBuilder page)=>Builder==page && Handle==page.Handle &&
+                page.Handle.IsAlive && page.Handle.IsVisible;
             internal int Seen;
             internal Func<int>? Revision;
             private float scrollOffset=-1;
@@ -57,6 +61,7 @@ namespace CsSkin.Mod
             internal PaperSurface(string id,int offset){this.id=id;this.offset=offset;}
             internal CustomUIBuilder Open(string title,int width,int height,bool reuse=false)
             {
+                CheckShelf=null;
                 scrollOffset=-1;
                 if(reuse && Builder!=null && Handle!=null && Handle.IsAlive && Handle.IsVisible)
                 {
@@ -78,7 +83,7 @@ namespace CsSkin.Mod
                 if(this==folder)crewBooking=CrewDesk.Booking?.Proof;
                 page.OnClose(()=>{
                     if(!ReferenceEquals(owner,Handle))return;
-                    Handle=null;visitor=null;Builder=null;Refresh=null;Revision=null;
+                    Handle=null;visitor=null;Builder=null;Refresh=null;Revision=null;CheckShelf=null;
                     foreach(string key in Pins)SpriteRenderer.Unpin(key);
                     Pins.Clear();
                 });

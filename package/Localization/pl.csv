@@ -92,7 +92,7 @@ skin_harbor_teal,Portowy turkus
 kit_title,Przenośna taca malarska
 kit_full,Cała powierzchnia
 kit_stripe,Oryginalny pas
-kit_hint,"Użyj tacy, aby pomalować przedmiot. Ustawienia warsztatu: {0}."
+kit_hint,Umieść przedmiot w głównym ekwipunku poza stosem. Do malowania na przenośnej tacy potrzebujesz {0} porcji farby.
 kit_stock,Puszka startowa · pozostało {0}/8 porcji
 kit_choose,"Przeciągnij próbkę lub kliknij, by zobaczyć podgląd."
 kit_target,Wybierz niepomalowany przedmiot z głównego ekwipunku.
@@ -242,7 +242,7 @@ licence_kit_desc,"Otwórz tacę, aby sprawdzić pozostały turkus. Nowy sklep za
 licence_claim_sign,Odbierz szyld warsztatu
 licence_claim_kit,Odbierz zestaw ręczny
 sign_delivered,Szyld warsztatu jest w zapasach sklepu.
-kit_delivered,Zestaw malarski jest w zapasach sklepu.
+kit_delivered,Przenośna taca malarska jest w głównym ekwipunku.
 licence_owned,Wyposażenie jest już w sklepie lub gablocie.
 licence_full,Wyposażenie czeka w stacyjnym sklepie papierniczym. Przygotuj miejsce na szyld 4 × 2 lub zestaw 4 × 3 i odbierz go na miejscu.
 licence_records,Otwórz dokumentację sklepu
@@ -290,7 +290,7 @@ dealer_Refine,Wymień 2 porcje odzyskanego turkusu na 1 sortowaną
 dealer_done,Transakcja zapisana. Salda poniżej.
 dealer_unavailable,Bez transakcji. Sprawdź kasę i miejsce w słoiku lub poczekaj na kolejną ofertę bądź wolny termin.
 tray_title,Taca do usuwania farby · wybierz towar
-tray_empty,"Brak dostępnego malowanego nożyka, łomu, noża kuchennego lub korpusu próbnego."
+tray_empty,"W głównym ekwipunku nie ma z czego zdjąć farby. Nadają się nożyk, nóż kuchenny, łom, rura i korpus Glocka."
 tray_before,Obecna powłoka
 tray_bare,Po usunięciu
 tray_terms,"Dzień {0} · 1 zmiana · koszt 4. Szansa 75% na odzysk {1} porcji, w przeciwnym razie zero. Miejsce w słoiku: {2}."
@@ -431,7 +431,7 @@ enamel_title,Stanowisko emalii · portowy turkus
 enamel_market,"Zwykła oferta handlarza: {0} za dobrą porcję, prowizja {1}%. Wspólny limit farb luzem: cztery porcje na trzy dni."
 enamel_transferred,Ostatnio przelano do puszki roboczej {0} porcji o koszcie pigmentu i spoiwa {1}. Bez przepływu gotówki.
 enamel_missing_kit,Przynieś licencjonowany zestaw do przerobu pigmentu lub montażu sita. Zgubiony zestaw zastąpi papiernik.
-enamel_supply_hint,Emerytowany malarz przywozi cztery dawki suchego pigmentu na wizytę. Dwie dawki kosztują 3.
+enamel_supply_hint,U malarza dwie dawki suchego pigmentu kosztują 3. Zasobnik mieści cztery.
 enamel_name,Sortowany portowy turkus
 enamel_buyer,Handlarz na miejscu: budżet {0} · kupi jeszcze {1} porcji luzem · kupiono {2} sortowanych porcji za {3}.
 enamel_stores,Suchy wsad {0}/4 dawek · sortowana farba {1}/{2} porcji · koszt zawartości słoika {3} · kasa {4}.
@@ -622,6 +622,7 @@ form_archive_tab,Archiwum
 form_current_tab,Bieżące zlecenie
 form_no_files,Brak pokwitowań w archiwum.
 wb_empty,"W głównym ekwipunku: nożyk, nóż kuchenny, łom lub rura bez farby."
+wb_occupied,Stanowisko zajęte.\nSprawdź teczkę zleceń.
 wb_shelf,Towar na stanowisku
 wb_preview,Podgląd malowania
 wb_office,Biuro zleceń
@@ -747,17 +748,17 @@ cfg_random,Losowo
 bench_workshop,Warsztat
 guide_name,Poradnik malarza
 guide_title_1,Pierwsze zlecenie
-guide_body_1,"Kup licencję u Wilda. Z tylnej lady zabierz teczkę, tacę i szyld. Wystaw szyld przed otwarciem.\n\nU dokerki wybierz „Obejrzyj zlecenie”. Zachowaj pomarańczowy pas. Nożyk i farbę da klientka.\n\n„Przyjmij zlecenie” → „Rozpocznij na tacy” → „Nałóż jedną warstwę”. Na karcie „Wydaj i odbierz zapłatę”."
+guide_body_1,"Kup licencję u Wilda. Z tylnej lady zabierz teczkę, tacę, szyld i wizytówkę dostawcy farby. Wystaw szyld przed otwarciem.\n\nU dokerki wybierz „Obejrzyj zlecenie”. Zachowaj pomarańczowy pas. Nożyk i farbę da klientka.\n\n„Przyjmij zlecenie” → „Rozpocznij na tacy” → „Nałóż jedną warstwę”. Na karcie „Wydaj i odbierz zapłatę”."
 guide_title_2,Teczka zleceń
-guide_body_2,"Otwórz „Rezerwacje klientów”. Na karcie zlecenia wybierz najpierw „Archiwum”, na rachunku „Rezerwacje i archiwum”.\n\nSprawdź, kto daje przedmiot i farbę oraz kiedy jest odbiór. Podpisz, gdy klient usiądzie.\n\nWydaj towar przed pożegnaniem, by dostać zapłatę. Z rachunku wrócisz przez „Bieżące zlecenie”."
+guide_body_2,"Otwórz „Rezerwacje klientów”. Na karcie zlecenia wybierz najpierw „Archiwum”, na rachunku „Rezerwacje i archiwum”.\n\nSprawdź, kto daje przedmiot i farbę oraz kiedy jest odbiór. Przy ladzie poczekaj, aż klient usiądzie. List od ekipy remontowej pozwala umówić odbiór na jutro.\n\nWydaj towar przed pożegnaniem, by dostać zapłatę. Z rachunku wrócisz przez „Bieżące zlecenie”."
 guide_title_3,Brak farby?
 guide_body_3,"„Rezerwacje klientów” → „Gablota i goście”. Emerytowany malarz wraca co 3 dni. Kup turkus po rozmowie. Handlarz skupuje farbę.\n\nWybierz ręcznie 8848, potem korzystaj ze skrótu pod telefonem. Jedna puszka dziennie za 12 z dostawą na tylną ladę.\n\nKliknij dwa razy w głównym ekwipunku. Cała puszka zajmie 4 z 8 miejsc."
 guide_title_4,Jak mieszać farby
 guide_body_4,"Gdy malarz jest przy ladzie, na tacy wybierz „Stanowisko emalii · portowy turkus” lub „Warsztat malarski” → „Mieszanie emalii”.\n\nKup pigment, wpłać kaucję za słoik. Zostaw zmianę i pieniądze na spoiwo. „Przesiej i napełnij słoik”.\n\nDo malowania „Przelej … porcji do puszki roboczej”. Sito dozujące przerabia 4 dawki na zmianę."
 guide_title_5,Malowanie towaru
-guide_body_5,"Włóż niepomalowany towar sklepu do głównego ekwipunku poza stosem. Z tacy otwórz warsztat. Wybierz przedmiot strzałkami i kliknij „Podgląd malowania”.\n\nUżyj portowego turkusu na całej powierzchni lub osłoń pasek. Nożyk i nóż kuchenny wymagają po 4 porcje, łom i rura po 8.\n\nPodgląd jest darmowy. Potwierdzenie zużywa farbę i dzisiejszą zmianę. Sprzedaj towar lub wystaw go w gablocie."
+guide_body_5,"Włóż niepomalowany towar sklepu do głównego ekwipunku poza stosem. Z tacy otwórz warsztat. Wybierz przedmiot strzałkami i kliknij „Podgląd malowania”.\n\nUżyj portowego turkusu na całej powierzchni lub osłoń pasek. Nożyk i nóż kuchenny wymagają po 4 porcje, łom i rura po 8.\n\nPodgląd jest darmowy. Potwierdzenie zużywa farbę i dzisiejszą zmianę. Za malowanie własnego towaru nie dostajesz zapłaty. Sprzedaj go lub wystaw w gablocie."
 guide_title_6,Od puszki do skrzynki
-guide_body_6,"Na tacy zamontuj moduł mieszania w obiegu zamkniętym od przemytnika. Zapisz recepturę z pełnego wiaderka własnej dobrej farby. Zachowaj wzór.\n\nZezwól na zakupy. Zostaw pieniądze, czas i miejsce na wizytę malarza.\n\nPokaż wzór w gablocie. Wystaw inną skrzynkę z ceną minimalną za puszkę. Klient kupi tyle, na ile go stać."
+guide_body_6,"Na tacy zamontuj moduł mieszania w obiegu zamkniętym od przemytnika. Zapisz recepturę z pełnego wiaderka własnej dobrej farby. Zachowaj wzór.\n\nZezwól na zakupy. Zostaw pieniądze, czas i miejsce na wizytę malarza.\n\nSprzedaj łącznie 8 porcji własnej sortowanej farby, by otworzyć hurtownię. Pokaż jedną skrzynkę w gablocie. Inną wystaw na sprzedaż z ceną minimalną za puszkę. Klient kupi tyle, na ile go stać."
 note_read,"Kliknij kartkę, by otworzyć poradnik."
 note_folder,"Gdy przyjdzie dokerka, wybierz „Obejrzyj zlecenie”. Ustal wzór przed podpisaniem. Terminy: „Rezerwacje klientów”."
 note_tray,Po podpisaniu na tacy wybierz „Nałóż jedną warstwę”. W teczce wydaj towar i odbierz zapłatę. Farba klienta oszczędza twój zapas.

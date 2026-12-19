@@ -92,7 +92,7 @@ skin_harbor_teal,Turquoise du port
 kit_title,Plateau de peinture portatif
 kit_full,Peinture intégrale
 kit_stripe,Bande d’origine
-kit_hint,Utilisez le plateau pour peindre un objet. Réglages de l’atelier : {0}.
+kit_hint,Placez la pièce à part dans l’inventaire principal. Le plateau de peinture portatif utilise {0} doses.
 kit_stock,Pot d’essai · {0}/8 doses restantes
 kit_choose,Faites glisser la couleur ou cliquez pour un aperçu.
 kit_target,Choisissez une pièce brute dans l’inventaire principal.
@@ -102,7 +102,7 @@ kit_clip,Masquer une bande
 kit_cost,Aperçu gratuit · 4 ou 8 doses · une séance aujourd’hui
 kit_apply,Appliquer la finition choisie
 kit_cancel,Annuler l’aperçu
-kit_invalid,Aperçu indisponible. Rouvrez le plateau.
+kit_invalid,Rouvrez le plateau.
 kit_unavailable,Il faut {0} doses de peinture et une séance libre aujourd’hui.
 kit_changed,Cet aperçu a expiré. Rouvrez le plateau pour vérifier la pièce.
 kit_receipt,{0} · {2} doses utilisées · reste {1} · séance prise
@@ -242,7 +242,7 @@ licence_kit_desc,Ouvrez le plateau pour voir le Turquoise du port restant. Une n
 licence_claim_sign,Retirer l’enseigne de l’atelier
 licence_claim_kit,Retirer le nécessaire de peinture
 sign_delivered,Votre enseigne d’atelier se trouve dans la réserve.
-kit_delivered,Votre nécessaire de peinture se trouve dans la réserve.
+kit_delivered,Le plateau de peinture portatif est dans l’inventaire principal.
 licence_owned,Cet équipement se trouve déjà dans la réserve ou en vitrine.
 licence_full,"Votre matériel vous attend à la papeterie. Faites de la place pour l’enseigne (4 × 2) ou le nécessaire (4 × 3), puis passez le prendre."
 licence_records,Consulter les archives de la boutique
@@ -290,7 +290,7 @@ dealer_Refine,Échanger 2 doses de turquoise récupérées contre 1 dose classé
 dealer_done,Transaction enregistrée. Les soldes figurent ci-dessous.
 dealer_unavailable,"Aucune transaction. Vérifiez les fonds et la place dans le pot, ou attendez la prochaine offre ou un créneau libre."
 tray_title,Bac de décapage · choisir une pièce du stock
-tray_empty,"Aucun cutter, pied-de-biche, couteau de cuisine ou boîtier d’essai peint n’est disponible à l’unité."
+tray_empty,"Rien à décaper dans l’inventaire principal. Pièces admises : cutter, couteau de cuisine, pied-de-biche, tuyau ou boîtier de Glock."
 tray_before,Finition actuelle
 tray_bare,Après décapage
 tray_terms,"Jour {0} · 1 séance · coût 4. 75 % de chances de récupérer {1} doses, sinon aucune. Place dans le pot : {2}."
@@ -431,7 +431,7 @@ enamel_title,Établi d’émail Turquoise du port
 enamel_market,"Offre courante du marchand : {0} par dose conforme, commission de {1} %. Toutes les peintures en vrac partagent un quota de quatre doses par période de trois jours."
 enamel_transferred,"Dernier transfert au pot de travail : {0} doses, dont le pigment et le liant ont coûté {1} crédits. Aucun mouvement de caisse."
 enamel_missing_kit,Apportez le nécessaire sous licence à la boutique pour traiter le pigment ou installer le tamis. La papeterie remplace un nécessaire perdu.
-enamel_supply_hint,L’artisan retraité apporte quatre doses de pigment sec par visite. Deux doses coûtent 3.
+enamel_supply_hint,L’artisan vend deux doses de pigment sec pour 3. Le bac en contient quatre.
 enamel_name,Turquoise du port classé
 enamel_buyer,Marchand présent : budget {0} · demande de vrac restante {1} · a acheté {2} doses classées pour {3}.
 enamel_stores,Pigment sec {0}/4 doses · peinture classée {1}/{2} doses · coût du contenu du pot {3} · caisse {4}.
@@ -622,6 +622,7 @@ form_archive_tab,Archives
 form_current_tab,Commande en cours
 form_no_files,Aucun reçu archivé.
 wb_empty,"Pièces brutes : cutter, couteau de cuisine, pied-de-biche ou tuyau."
+wb_occupied,Poste réservé.\nConsultez le classeur.
 wb_shelf,Pièces sur l’établi
 wb_preview,Aperçu de la finition
 wb_office,Bureau des commandes
@@ -661,8 +662,8 @@ desk_substitution,Examine le stock de la boutique
 desk_receipted,Reçu de règlement
 proof_title,Épreuve de la pièce
 proof_receipt,Pièce terminée
-proof_reserve,Peinture de la boutique · {0}/{1} doses
-proof_cost,À la confirmation : {0} doses de la boutique · une séance aujourd’hui · usure {1}
+proof_reserve,Ma peinture · {0}/{1} doses
+proof_cost,Ma peinture · {0} doses · 1 séance aujourd’hui · usure {1}
 proof_unmask,Retirer la pince de masquage
 pair_due,Retrait · jour {0}
 pair_remit,Prix prévu pour la paire {0} − commission {1} = encaissement prévu {2}
@@ -747,17 +748,17 @@ cfg_random,Aléatoire
 bench_workshop,Atelier
 guide_name,Guide de l’atelier
 guide_title_1,Première commande
-guide_body_1,"Achetez la licence à Wild. Prenez classeur, plateau et enseigne au fond. Exposez l’enseigne avant d’ouvrir.\n\nDockeuse : « Voir la commande ». Gardez la bande orange. Elle apporte cutter et peinture.\n\n« Prendre la commande » → « Ouvrir le plateau » → « Appliquer une couche ». Sur la fiche, « Livrer et encaisser »."
+guide_body_1,"Achetez la licence à Wild. Prenez le classeur, le plateau, l’enseigne et la carte du fournisseur de peinture au comptoir du fond. Exposez l’enseigne avant d’ouvrir.\n\nDockeuse : « Voir la commande ». Gardez la bande orange. Elle apporte cutter et peinture.\n\n« Prendre la commande » → « Ouvrir le plateau » → « Appliquer une couche ». Sur la fiche, « Livrer et encaisser »."
 guide_title_2,Le classeur
-guide_body_2,"Ouvrez « Rendez-vous clients ». Depuis une commande, passez par « Archives ». Depuis un reçu, « Rendez-vous et archives ».\n\nQui fournit la pièce et la peinture ? Quand livrer ? Attendez que le client soit assis pour signer.\n\nLivrez avant son départ pour encaisser. « Commande en cours » vous ramène à la fiche."
+guide_body_2,"Ouvrez « Rendez-vous clients ». Depuis une commande, passez par « Archives ». Depuis un reçu, « Rendez-vous et archives ».\n\nQui fournit la pièce et la peinture ? Quand livrer ? Au comptoir, attendez que le client soit assis. Si l’équipe d’entretien vous écrit, vous pouvez fixer le retrait au lendemain.\n\nLivrez avant son départ pour encaisser. « Commande en cours » vous ramène à la fiche."
 guide_title_3,Besoin de peinture ?
 guide_body_3,"« Rendez-vous clients » → « Vitrine et clientèle ». L’artisan retraité vient tous les 3 jours. Achetez la turquoise après le dialogue. Le marchand achète.\n\nComposez le 8848 à la main, puis utilisez le raccourci sous le téléphone. Une recharge par jour, 12 livrée au comptoir du fond.\n\nDouble-clic dans l’inventaire principal. Libérez 4 places sur 8 pour le bidon entier."
 guide_title_4,Préparer l’émail
 guide_body_4,"Artisan présent, ouvrez l’« Établi d’émail Turquoise du port » sur le plateau ou « Atelier de peinture » → « Préparer l’émail ».\n\nAchetez du pigment et versez la consigne du pot. Prévoyez une séance et du liant. « Tamiser et remplir le pot ».\n\nPour peindre, « Verser … doses dans le pot de travail ». Le tamis doseur traite 4 doses par séance."
 guide_title_5,Peindre vos articles
-guide_body_5,"Placez une pièce brute hors pile dans l’inventaire principal. Sur le plateau, ouvrez l’atelier. Choisissez la pièce avec les flèches puis « Aperçu de la finition ».\n\nAppliquez le turquoise du port partout ou masquez une bande. Comptez 4 doses par cutter ou couteau de cuisine, 8 par pied-de-biche ou tuyau.\n\nAperçu gratuit. Valider consomme la peinture et la séance du jour. Vendez ou exposez la pièce."
+guide_body_5,"Placez une pièce brute hors pile dans l’inventaire principal. Sur le plateau, ouvrez l’atelier. Choisissez la pièce avec les flèches puis « Aperçu de la finition ».\n\nAppliquez le turquoise du port partout ou masquez une bande. Comptez 4 doses par cutter ou couteau de cuisine, 8 par pied-de-biche ou tuyau.\n\nAperçu gratuit. Valider consomme la peinture et la séance du jour. Vous ne touchez pas de salaire pour vos articles. Vendez-les ou exposez-les."
 guide_title_6,Du pot à la caisse
-guide_body_6,"Montez le module mélangeur en circuit fermé du contrebandier sur le plateau. Enregistrez la recette d’un pot plein de votre émail de qualité. Gardez le pot.\n\nAutorisez les achats. Prévoyez argent, temps et place pour la visite de l’artisan.\n\nExposez un échantillon. Proposez une autre caisse au prix plancher par pot. Les clients achètent selon leurs moyens."
+guide_body_6,"Montez le module mélangeur en circuit fermé du contrebandier sur le plateau. Enregistrez la recette d’un pot plein de votre émail de qualité. Gardez le pot.\n\nAutorisez les achats. Prévoyez argent, temps et place pour la visite de l’artisan.\n\nVendez au total 8 doses de votre peinture classée pour ouvrir le comptoir de gros. Exposez une caisse et proposez-en une autre au prix plancher par pot. Les clients achètent selon leurs moyens."
 note_read,Cliquez sur la note pour lire le guide.
 note_folder,"À l’arrivée de la dockeuse, « Voir la commande ». Choisissez la finition avant de signer. Dates dans « Rendez-vous clients »."
 note_tray,"Après signature, « Appliquer une couche » sur le plateau. Livrez depuis le classeur pour encaisser. La peinture fournie épargne votre stock."

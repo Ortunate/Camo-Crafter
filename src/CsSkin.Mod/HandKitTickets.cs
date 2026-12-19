@@ -29,19 +29,6 @@ namespace CsSkin.Mod
                 get => ModHelper.GetModData(ModEntry.Id,"workshop_sample_book_v1","");
                 set => ModHelper.SetModData(ModEntry.Id,"workshop_sample_book_v1",value);
             }
-            internal static GameItem? Find(int id,string sprite=BoxCutterTreatment.SpriteName)
-            {
-                var grid = WorkshopInventory.Main;
-                if (grid == null) return null;
-                foreach (var i in grid.childItems)
-                    if (i != null && i.uniqueId == id && LooseStock(i,grid,sprite)) return i;
-                return null;
-            }
-            private static bool LooseStock(GameItem i,GameGridInventory grid,string sprite) =>
-                        i.parentInventory == grid && i.spritePath == sprite && i.spriteAtlasPath == (sprite==MeshPalette.Sprite?MeshPalette.Atlas:BoxCutterTreatment.Atlas) &&
-                        i.unitCount == 1 && !i.isDebugMenu && GeneralHelper.IsItemOwned(i) && !i.IsTag(GeneralHelper.DISPLAY_ONLY_TAG) &&
-                        !Transactions.IsQuoted(i) && !ContrabandHelper.IsContraband(i) && !StolenHelper.IsStolenItem(i) && i.MayRemove() &&
-                        i.FindAllChildItems().Count == 0;
             public string? PairItem(int id,string sprite) => Find(id,sprite) is GameItem item ? ModEntry.Raw(item) : null;
             public int PairBareBid(int id,string sprite)
             {
