@@ -8,8 +8,11 @@ namespace CsSkin.Core
         public static readonly BalanceProfile Default=new BalanceProfile(new[]{65,30,5,55,35,10,60,30,10},new[]{1.25m,1.5m,1.8m,2.4m,3.2m,4.5m},new[]{10,25,40,15,10},new[]{0m,.1m,.25m,.4m,.6m});
         private readonly int[] skinWeights,wearWeights;
         private readonly decimal[] rarityMultipliers,discounts;
-        public BalanceProfile(int[] skins,decimal[] rarities,int[] wear,decimal[] upperDiscounts)
+        private readonly int studioWeight;
+        public BalanceProfile(int[] skins,decimal[] rarities,int[] wear,decimal[] upperDiscounts,int studioWeight=1)
         {
+            if(studioWeight<0 || studioWeight>1000000) throw new ArgumentOutOfRangeException(nameof(studioWeight));
+            this.studioWeight=studioWeight;
             if(skins.Length!=9 || rarities.Length!=6 || wear.Length!=5 || upperDiscounts.Length!=5) throw new ArgumentException("Invalid balance table length.");
             for(int pool=0;pool<3;pool++)
             {
@@ -28,7 +31,7 @@ namespace CsSkin.Core
         public int SkinWeight(Skin skin)
         {
             int index=Array.IndexOf(SkinCatalog.All,skin);
-            return index < 0 ? 0 : skinWeights[index];
+            return index >= 0 ? skinWeights[index] : Array.IndexOf(SkinCatalog.Studio,skin)>=0 ? studioWeight : 0;
         }
         public int WearWeight(int tier) => wearWeights[tier];
         public decimal Multiplier(Skin skin) => rarityMultipliers[(int)skin.Rarity]*(skin.Id=="rust"?.7m:skin.Id=="sapphire"?1.5m:1m);

@@ -16,10 +16,15 @@ namespace CsSkin.Core
         {
             if(width<=0 || height<=0 || (long)width*height!=source.Length)throw new ArgumentException("Invalid image dimensions.");
             if(context.Category==CoatingCategory.Unsupported || context.Category==CoatingCategory.Armor)return (CosmeticPixel[])source.Clone();
+            if(StudioRenderer.Index(state.SkinId)>=0)return StudioPortrait.Paint(source,width,height,state,context);
             if(context.Role==CoatingSurfaceRole.MountedComponent)
                 return AttachmentSurface.Find(context.Atlas,context.Name,width,height)?.Render(source,state,context) ?? (CosmeticPixel[])source.Clone();
             return Render(source,width,height,state,context.Name,context.Atlas);
         }
+        // Legacy motif comparison for offline rendering checks.
+        public static CosmeticPixel[] RenderStudio(CosmeticPixel[] source,int width,int height,
+            ItemSkinState state,CoatingSurfaceContext context,int enabledFamilies,out int painted,out int signature)
+            => StudioRenderer.Render(source,width,height,state,context,enabledFamilies,out painted,out signature);
         private static float Noise(uint seed,int x,int y)
         {
             unchecked { uint n=seed^(uint)x*73856093u^(uint)y*19349663u; n^=n>>16; n*=0x7feb352du; n^=n>>15; return (n&65535)/65535f; }
@@ -40,6 +45,9 @@ namespace CsSkin.Core
         public static CosmeticPixel[] Render(CosmeticPixel[] source,int width,int height,ItemSkinState state,string? spriteName=null,string? atlas=null)
         {
             if(width<=0 || height<=0 || (long)width*height!=source.Length) throw new ArgumentException("Invalid image dimensions.");
+            if(StudioRenderer.Index(state.SkinId)>=0)
+                return StudioPortrait.Paint(source,width,height,state,new CoatingSurfaceContext(
+                    CoatingCategory.OtherWeapon,CoatingSurfaceRole.Host,atlas??"",spriteName??""));
             if(state.SkinId==BoxCutterTreatment.Finish)
             {
                 if (state.OldPatch==null && atlas==BoxCutterTreatment.Atlas && spriteName==StationPair.Mate && width==80 && height==16)

@@ -1,0 +1,133 @@
+// Generated from data/finishes.json; see tools/generate_catalog.py.
+namespace CsSkin.Core
+{
+    internal static class StudioCatalog
+    {
+        internal readonly struct Entry
+        {
+            internal readonly string Id;
+            internal readonly CosmeticPixel Body,Ink,Accent;
+            private static CosmeticPixel R(int c)=>new CosmeticPixel(((c>>16)&255)/255f,((c>>8)&255)/255f,(c&255)/255f);
+            internal Entry(string id,int body,int ink,int accent)
+            { Id=id; Body=R(body); Ink=R(ink); Accent=R(accent); }
+        }
+        internal static readonly Entry[] Entries={
+            new Entry("iron_amber",0x50352D, 0xA45636, 0xE29159),
+            new Entry("iron_juniper",0x233C39, 0x446755, 0x89A67D),
+            new Entry("iron_nacre",0x38445A, 0x617A97, 0xACBED5),
+            new Entry("iron_rose",0x593B43, 0x905A65, 0xCC8591),
+            new Entry("iron_ochre",0x59462D, 0x978044, 0xBEA25B),
+            new Entry("iron_lagoon",0x213751, 0x3C6486, 0x78A5C5),
+            new Entry("iron_plum",0x392C49, 0x65517E, 0xA688B4),
+            new Entry("iron_ice",0x30434A, 0x55747D, 0x97B7B9),
+            new Entry("cer_salt",0x82908E, 0x435752, 0xBFCBC6),
+            new Entry("cer_coral",0x80524B, 0xA45F57, 0xD37966),
+            new Entry("cer_celadon",0x4D7669, 0x789B86, 0xC0CAB0),
+            new Entry("cer_cobalt",0xA3B4BD, 0x718CA7, 0x35537F),
+            new Entry("cer_honey",0x9C633D, 0x60452F, 0xC99654),
+            new Entry("cer_lilac",0x705C79, 0x9682A3, 0xC2ABCC),
+            new Entry("cer_ink",0x30394A, 0x1F2736, 0xD4D3BA),
+            new Entry("cer_tea",0x805838, 0x9E7554, 0xD0BE98),
+            new Entry("grid_cinder",0x302B35, 0x574047, 0xB5694D),
+            new Entry("grid_moss",0x313C34, 0x496450, 0x89A36D),
+            new Entry("grid_drift",0x594837, 0x806044, 0xCCAA7F),
+            new Entry("grid_fog",0x444E59, 0x62727B, 0xAEBFC2),
+            new Entry("grid_lichen",0x4B564C, 0x748273, 0xB8BE91),
+            new Entry("grid_tide",0x273C50, 0x406580, 0x83C1C8),
+            new Entry("grid_brick",0x573740, 0x854D49, 0xBA7362),
+            new Entry("grid_ash",0x363A45, 0x848C98, 0xC5C6B9),
+            new Entry("sig_beacon",0x383B46, 0x554855, 0xD65C55),
+            new Entry("sig_metro",0x363D3B, 0x5B6C65, 0xC49B4B),
+            new Entry("sig_sonar",0x2F3A4C, 0x40566D, 0x56ABC1),
+            new Entry("sig_lime",0x363F3C, 0x52635A, 0x96A65D),
+            new Entry("sig_magenta",0x413A4C, 0x615076, 0xA86BA8),
+            new Entry("sig_clay",0x413A3C, 0x665257, 0xCD815F),
+            new Entry("sig_ivory",0x333D53, 0x4B5770, 0xC3BEA6),
+            new Entry("sig_arctic",0x2E3F46, 0x48666A, 0x78B8AF),
+            new Entry("lam_onion",0x473346, 0x8F526C, 0xD6979D),
+            new Entry("lam_tidewood",0x303F37, 0x626747, 0xB49A67),
+            new Entry("lam_chipboard",0x493527, 0x896143, 0xCAA171),
+            new Entry("lam_vinyl",0x282935, 0x555361, 0x9B8C9C),
+            new Entry("lam_fault",0x414351, 0x767D85, 0xB4A391),
+            new Entry("lam_spar",0x303F4F, 0x566D83, 0x90BACA),
+            new Entry("lam_candy",0x654250, 0xA95E71, 0xE9A092),
+            new Entry("lam_rings",0x524737, 0x87734E, 0xC2AB78),
+            new Entry("topo_crater",0x303541, 0x596478, 0xA8C3CA),
+            new Entry("topo_peaks",0x404852, 0x687C79, 0xB1B895),
+            new Entry("topo_gully",0x3A4E48, 0x667D61, 0xB9C7A1),
+            new Entry("topo_shelf",0x4C6872, 0x829DA2, 0xD0DED6),
+            new Entry("topo_delta",0x38494C, 0x628A80, 0xB4C7A0),
+            new Entry("topo_rift",0x403A49, 0x6C596C, 0xB997A4),
+            new Entry("topo_eye",0x343C58, 0x67729C, 0xA0A9CE),
+            new Entry("topo_grid",0x594B41, 0x8F7F59, 0xD6BD73),
+            new Entry("st_harbor_hook",0x3D4F52, 0x627A76, 0xBCBE96),
+            new Entry("st_broken_span",0x44484B, 0x667780, 0xAEC2C0),
+            new Entry("st_oxygen_valve",0x344754, 0x63748C, 0xC3D6C6),
+            new Entry("st_blind_port",0x4A423B, 0x8A7761, 0xD1B99C),
+            new Entry("st_moon_stencil",0x3E3C50, 0x77718F, 0xD2C6BB),
+            new Entry("st_missing_piece",0x4E4E43, 0x838060, 0xC9BD97),
+            new Entry("st_rivet_rows",0x3C4B42, 0x6E8876, 0xB9C9A1),
+            new Entry("st_departure",0x50434B, 0x8C6270, 0xE2AD8A),
+            new Entry("in_peacock_eye",0x263E4C, 0x426C74, 0xB5A96A),
+            new Entry("in_sea_glass",0x35515B, 0x689795, 0xB2C9B2),
+            new Entry("in_brass_bough",0x323E43, 0x56645A, 0xC7A467),
+            new Entry("in_old_board",0x493E49, 0x776B7C, 0xC7A591),
+            new Entry("in_corona",0x46404B, 0x916D51, 0xE3B774),
+            new Entry("in_pearl_chain",0x3F4A52, 0x77858B, 0xD7CEBB),
+            new Entry("in_charm",0x354D46, 0x6B875F, 0xCBAE79),
+            new Entry("in_bright_window",0x363F4C, 0x69647B, 0xD7A76E),
+            new Entry("organic_permafrost",0x454E55, 0x788C97, 0xB8C4C5),
+            new Entry("organic_reed",0x343E37, 0x5F704B, 0xA0A66B),
+            new Entry("organic_tiger_tide",0x433B3A, 0x785643, 0xD58B60),
+            new Entry("organic_salt_lake",0x4B6064, 0x657F80, 0xAEBDB2),
+            new Entry("organic_scree",0x4D4544, 0x83726A, 0xC3A585),
+            new Entry("organic_shed_scale",0x3D474A, 0x6D7E77, 0xADB598),
+            new Entry("organic_canopy_shade",0x394641, 0x62735A, 0xA2A985),
+            new Entry("organic_spore",0x423C43, 0x8B6470, 0xC7A391),
+            new Entry("industrial_thermal_tile",0x403D3B, 0x7F695C, 0xAB9988),
+            new Entry("industrial_harness",0x333D46, 0x63727B, 0xBB9972),
+            new Entry("industrial_radiator",0x353B44, 0x607285, 0x92ADB7),
+            new Entry("industrial_weld_bead",0x463C3C, 0x806660, 0xBA9380),
+            new Entry("industrial_beacon_windows",0x333F48, 0x526E7D, 0xCCE0A0),
+            new Entry("industrial_folded_sail",0x394451, 0x768B94, 0xB4C4BB),
+            new Entry("industrial_orbit_rings",0x3F3D4E, 0x736889, 0xB5A5CF),
+            new Entry("industrial_honeycomb_core",0x393C40, 0x746F5B, 0xC3A76E),
+            new Entry("daily_soda",0x30545A, 0x54857D, 0xC3D6A0),
+            new Entry("daily_apron",0x40363B, 0x946C56, 0xE3B179),
+            new Entry("daily_vine",0x36463C, 0x718C57, 0xA5B677),
+            new Entry("daily_cloth",0x4D433B, 0xA47761, 0xDBC09A),
+            new Entry("daily_vinyl",0x30313F, 0x64617C, 0xC38868),
+            new Entry("daily_stitch",0x49384B, 0x765568, 0xD6A0A9),
+            new Entry("daily_pinwheel",0x414451, 0xB57160, 0xDEB46C),
+            new Entry("daily_ticket",0x494349, 0xAC9E80, 0x635157),
+            new Entry("scene_dock",0x303F55, 0x867E85, 0xE4A364),
+            new Entry("scene_eclipse",0x282831, 0x626B82, 0xD2B783),
+            new Entry("scene_night",0x252D48, 0x647B9E, 0xCECEAE),
+            new Entry("scene_whale",0x4B3540, 0x805458, 0xCD8769),
+            new Entry("scene_lighthouse",0x233C47, 0x619092, 0xDDC087),
+            new Entry("scene_bottle",0x2A3D46, 0x5C8D8A, 0xD6BE84),
+            new Entry("scene_drift",0x34314A, 0x917EA2, 0xC6ACAB),
+            new Entry("scene_train",0x333545, 0xA07C65, 0xE3B77D),
+        };
+        internal static int Motif(int index,float u,float v,uint seed,bool tiny)
+        {
+            int variant=index%8;
+            return (index/8) switch
+            {
+                0=>MotifFaceted.Sample(variant,u,v,seed,tiny),
+                1=>MotifCeramic.Sample(variant,u,v,seed,tiny),
+                2=>MotifPixel.Sample(variant,u,v,seed,tiny),
+                3=>MotifStation.Sample(variant,u,v,seed,tiny),
+                4=>MotifLaminate.Sample(variant,u,v,seed,tiny),
+                5=>MotifTopo.Sample(variant,u,v,seed,tiny),
+                6=>MotifStencil.Sample(variant,u,v,seed,tiny),
+                7=>MotifInlay.Sample(variant,u,v,seed,tiny),
+                8=>MotifOrganic.Sample(variant,u,v,seed,tiny),
+                9=>MotifIndustrial.Sample(variant,u,v,seed,tiny),
+                10=>MotifDaily.Sample(variant,u,v,seed,tiny),
+                11=>MotifScene.Sample(variant,u,v,seed,tiny),
+                _=>0
+            };
+        }
+    }
+}

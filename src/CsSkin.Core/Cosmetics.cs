@@ -18,13 +18,114 @@ namespace CsSkin.Core
     }
     public static class SkinCatalog
     {
+        // The nine individually configurable entries also define the legacy event sequence.
         public static readonly Skin[] All = {
             new Skin("rust",Pool.Melee,65,3.15m,"EB4B4B",Rarity.Covert),new Skin("fade",Pool.Melee,30,4.5m,"EB4B4B",Rarity.Covert),new Skin("sapphire",Pool.Melee,5,6.75m,"EB4B4B",Rarity.Covert),
             new Skin("mesh",Pool.Firearm,55,1.5m,"5E98D9",Rarity.Industrial),new Skin("elite",Pool.Firearm,35,1.8m,"4B69FF",Rarity.MilSpec),new Skin("redline",Pool.Firearm,10,3.2m,"D32CE6",Rarity.Classified),
             new Skin("sand",Pool.Other,60,1.25m,"B0C3D9",Rarity.Consumer),new Skin("navy",Pool.Other,30,1.8m,"4B69FF",Rarity.MilSpec),new Skin("nitro",Pool.Other,10,2.4m,"8847FF",Rarity.Restricted) };
+        public static readonly Skin[] Studio = {
+            new Skin("iron_amber", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("iron_juniper", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("iron_nacre", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("iron_rose", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("iron_ochre", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("iron_lagoon", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("iron_plum", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("iron_ice", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("cer_salt", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("cer_coral", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("cer_celadon", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("cer_cobalt", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("cer_honey", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("cer_lilac", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("cer_ink", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("cer_tea", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_cinder", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_moss", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_drift", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_fog", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_lichen", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_tide", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_brick", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("grid_ash", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_beacon", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_metro", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_sonar", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_lime", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_magenta", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_clay", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_ivory", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("sig_arctic", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("lam_onion", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("lam_tidewood", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("lam_chipboard", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("lam_vinyl", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("lam_fault", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("lam_spar", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("lam_candy", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("lam_rings", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_crater", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_peaks", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_gully", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_shelf", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_delta", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_rift", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_eye", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("topo_grid", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("st_harbor_hook", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("st_broken_span", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("st_oxygen_valve", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("st_blind_port", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("st_moon_stencil", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("st_missing_piece", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("st_rivet_rows", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("st_departure", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("in_peacock_eye", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("in_sea_glass", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("in_brass_bough", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("in_old_board", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("in_corona", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("in_pearl_chain", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("in_charm", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("in_bright_window", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("organic_permafrost", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("organic_reed", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("organic_tiger_tide", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("organic_salt_lake", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("organic_scree", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("organic_shed_scale", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("organic_canopy_shade", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("organic_spore", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("industrial_thermal_tile", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("industrial_harness", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("industrial_radiator", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("industrial_weld_bead", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("industrial_beacon_windows", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("industrial_folded_sail", Pool.Firearm, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("industrial_orbit_rings", Pool.Other, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("industrial_honeycomb_core", Pool.Melee, 1, 1.8m, "4B69FF", Rarity.MilSpec),
+            new Skin("daily_soda", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("daily_apron", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("daily_vine", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("daily_cloth", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("daily_vinyl", Pool.Other, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("daily_stitch", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("daily_pinwheel", Pool.Firearm, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("daily_ticket", Pool.Melee, 1, 1.5m, "5E98D9", Rarity.Industrial),
+            new Skin("scene_dock", Pool.Firearm, 1, 2.4m, "8847FF", Rarity.Restricted),
+            new Skin("scene_eclipse", Pool.Other, 1, 2.4m, "8847FF", Rarity.Restricted),
+            new Skin("scene_night", Pool.Melee, 1, 2.4m, "8847FF", Rarity.Restricted),
+            new Skin("scene_whale", Pool.Firearm, 1, 2.4m, "8847FF", Rarity.Restricted),
+            new Skin("scene_lighthouse", Pool.Other, 1, 2.4m, "8847FF", Rarity.Restricted),
+            new Skin("scene_bottle", Pool.Firearm, 1, 2.4m, "8847FF", Rarity.Restricted),
+            new Skin("scene_drift", Pool.Melee, 1, 2.4m, "8847FF", Rarity.Restricted),
+            new Skin("scene_train", Pool.Other, 1, 2.4m, "8847FF", Rarity.Restricted),
+        };
+        internal static readonly Skin[] Natural = All.Concat(Studio).ToArray();
+        private static readonly System.Collections.Generic.Dictionary<string,Skin> Lookup = Natural.ToDictionary(s=>s.Id, StringComparer.Ordinal);
         // Workshop swatches are obtainable by application only. Keep the loot weights and pool indices stable.
         private static readonly Skin Teal = new Skin(BoxCutterTreatment.Finish, Pool.Melee, 0, 1.25m, "B0C3D9", Rarity.Consumer);
-        public static Skin? Find(string id) => id == Teal.Id ? Teal : All.FirstOrDefault(s => s.Id == id);
+        public static Skin? Find(string id) => id == Teal.Id ? Teal : id!=null && Lookup.TryGetValue(id,out var found) ? found : null;
     }
     public sealed class ItemSkinState
     {
@@ -105,12 +206,15 @@ namespace CsSkin.Core
     }
     public static class SkinAllocator
     {
-        public static ItemSkinState Allocate(Pool pool,RandomStream rng,int chancePercent=40, HeatEventState? heat=null, bool customerSupply=false, BalanceProfile? profile=null)
+        public static ItemSkinState Allocate(Pool pool,RandomStream rng,int chancePercent=40, HeatEventState? heat=null, bool customerSupply=false, BalanceProfile? profile=null, string? spriteName=null)
         {
             if(chancePercent<0 || chancePercent>100) throw new ArgumentOutOfRangeException(nameof(chancePercent));
             if(rng.Below(100)>=chancePercent) return new ItemSkinState("",0,0);
             profile=profile??BalanceProfile.Default;
-            var skins=SkinCatalog.All.Where(s=>s.Pool==pool).ToArray(); int pick=rng.Below(skins.Sum(s=>profile.SkinWeight(s)*(heat?.SupplyMultiplier(s.Id,customerSupply)??1))); var chosen=skins[0];
+            // Surface-less simulations retain the original sequence. New rolls require a known host.
+            var poolEntries=string.IsNullOrEmpty(spriteName) ? SkinCatalog.All : SkinCatalog.Natural;
+            var skins=poolEntries.Where(s=>s.Pool==pool && (spriteName==null || StudioPortrait.IsAllowed(s.Id,spriteName))).ToArray();
+            int pick=rng.Below(skins.Sum(s=>profile.SkinWeight(s)*(heat?.SupplyMultiplier(s.Id,customerSupply)??1))); var chosen=skins[0];
             foreach(var s in skins) { int weight=profile.SkinWeight(s)*(heat?.SupplyMultiplier(s.Id,customerSupply)??1); if(pick<weight) { chosen=s; break; } pick-=weight; }
             int total=0; for(int i=0;i<5;i++) total+=profile.WearWeight(i);
             int tier=0,roll=rng.Below(total);

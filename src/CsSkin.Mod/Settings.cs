@@ -9,7 +9,7 @@ namespace CsSkin.Mod
         private static readonly ConfigEntry<int>[] rarityMultipliers=new ConfigEntry<int>[6];
         private static readonly ConfigEntry<int>[] wearWeights=new ConfigEntry<int>[5];
         private static readonly ConfigEntry<int>[] wearDiscounts=new ConfigEntry<int>[4];
-        private static ConfigEntry<int>? cycleDays,broadChance,positiveChance;
+        private static ConfigEntry<int>? studioWeight,cycleDays,broadChance,positiveChance;
         internal static BalanceProfile Balance { get; private set; }=BalanceProfile.Default;
         internal static int CycleDays { get; private set; }=3;
         internal static int BroadChance { get; private set; }=60;
@@ -29,7 +29,7 @@ namespace CsSkin.Mod
                 for(int i=0;i<6;i++) rarities[i]=rarityMultipliers[i].Value/100m;
                 for(int i=0;i<5;i++) wear[i]=wearWeights[i].Value;
                 for(int i=1;i<5;i++) discounts[i]=wearDiscounts[i-1].Value/100m;
-                var next=new BalanceProfile(skins,rarities,wear,discounts);
+                var next=new BalanceProfile(skins,rarities,wear,discounts,studioWeight!.Value);
                 int days=cycleDays!.Value,broad=broadChance!.Value,positive=positiveChance!.Value;
                 if(days<1 || days>365 || broad<0 || broad>100 || positive<0 || positive>100 || chance!.Value<0 || chance.Value>100 || baseShare!.Value<0 || baseShare.Value>100) throw new ArgumentException("Invalid probability, cycle duration or price share.");
                 Balance=next; CycleDays=days; BroadChance=broad; PositiveChance=positive;
@@ -72,6 +72,7 @@ namespace CsSkin.Mod
                 var skin=SkinCatalog.All[i];
                 skinWeights[i]=config.Define("weight_"+skin.Id,skin.Weight,"Finish weights",()=>ModHelper.GetLocalized(ModEntry.Id,"cfg_weight",L("skin_"+skin.Id)),0,1000000,()=>L(Invalid?"cfg_invalid":"cfg_weights_help"),false);
             }
+            studioWeight=config.Define("weight_studio",1,"Finish weights",()=>L("cfg_studio_weight"),0,1000000,()=>L("cfg_weights_help"),false);
             int[] multipliers={125,150,180,240,320,450};
             for(int i=0;i<6;i++)
             {

@@ -781,3 +781,112 @@ paint_phone_full,Zrób miejsce na tylnej ladzie i zadzwoń ponownie. Bez opłat.
 paint_phone_cash,Potrzebujesz 12 na zamówienie. Bez opłat.
 paint_phone_locked,Najpierw kup u Wilda licencję Camo Crafter.
 paint_phone_retry,Zadzwoń ponownie. Bez opłat.
+skin_iron_amber,Okno pieca
+skin_iron_juniper,Dym jałowca
+skin_iron_nacre,Zimna masa perłowa
+skin_iron_rose,Różowy brąz
+skin_iron_ochre,Folia ochrowa
+skin_iron_lagoon,Głęboka laguna
+skin_iron_plum,Śliwkowe żelazo
+skin_iron_ice,Mroźny tytan
+skin_cer_salt,Szkliwo solne
+skin_cer_coral,Szkliwo koralowe
+skin_cer_celadon,Spękany seledyn
+skin_cer_cobalt,Porcelana kobaltowa
+skin_cer_honey,Szkliwo miodowe
+skin_cer_lilac,Szkliwo liliowe
+skin_cer_ink,Szkliwo atramentowe
+skin_cer_tea,Czarka do herbaty
+skin_grid_cinder,Siatka żaru
+skin_grid_moss,Siatka mchu
+skin_grid_drift,Dryf wydm
+skin_grid_fog,Kod mgły
+skin_grid_lichen,Skalny porost
+skin_grid_tide,Cień przypływu
+skin_grid_brick,Kod cegły
+skin_grid_ash,Kredowy popiół
+skin_sig_beacon,Czerwień sygnałowa
+skin_sig_metro,Żółć serwisowa
+skin_sig_sonar,Błękit sonaru
+skin_sig_lime,Zieleń śluzy
+skin_sig_magenta,Fiolet przesiadkowy
+skin_sig_clay,Pomarańcz stacji
+skin_sig_ivory,Nocny drogowskaz
+skin_sig_arctic,Zimna zatoka
+skin_lam_onion,Cebulowy rdzeń
+skin_lam_tidewood,Drewno pływowe
+skin_lam_chipboard,Wióry
+skin_lam_vinyl,Winylowe warstwy
+skin_lam_fault,Uskok
+skin_lam_spar,Dźwigar
+skin_lam_candy,Cukrowe warstwy
+skin_lam_rings,Słoje
+skin_topo_crater,Krater
+skin_topo_peaks,Dwa szczyty
+skin_topo_gully,Jar
+skin_topo_shelf,Szelf lodowy
+skin_topo_delta,Delta
+skin_topo_rift,Rozpadlina
+skin_topo_eye,Oko wiatru
+skin_topo_grid,Strefa zamknięta
+skin_st_harbor_hook,Hak ładunkowy
+skin_st_broken_span,Zerwany most
+skin_st_oxygen_valve,Zawór tlenu
+skin_st_blind_port,Ślepy iluminator
+skin_st_moon_stencil,Fazy księżyca
+skin_st_missing_piece,Brakujący element
+skin_st_rivet_rows,Rzędy nitów
+skin_st_departure,Ewakuacja
+skin_in_peacock_eye,Pawie oko
+skin_in_sea_glass,Szkło morskie
+skin_in_brass_bough,Mosiężna gałąź
+skin_in_old_board,Stara szachownica
+skin_in_corona,Korona słoneczna
+skin_in_pearl_chain,Sznur pereł
+skin_in_charm,Amulet
+skin_in_bright_window,Witraż
+skin_organic_permafrost,Zmarzlina
+skin_organic_reed,Trzcina
+skin_organic_tiger_tide,Tygrysi przypływ
+skin_organic_salt_lake,Słone jezioro
+skin_organic_scree,Piarg
+skin_organic_shed_scale,Wylinka
+skin_organic_canopy_shade,Cień pod koroną
+skin_organic_spore,Zarodniki
+skin_industrial_thermal_tile,Płytki termiczne
+skin_industrial_harness,Wiązka przewodów
+skin_industrial_radiator,Żebra chłodzące
+skin_industrial_weld_bead,Spoina
+skin_industrial_beacon_windows,Światła nawigacyjne
+skin_industrial_folded_sail,Złożony żagiel
+skin_industrial_orbit_rings,Pierścienie orbitalne
+skin_industrial_honeycomb_core,Rdzeń plastra
+skin_daily_soda,Bąbelki sody
+skin_daily_apron,Fartuch roboczy
+skin_daily_vine,Pnącze szklarniowe
+skin_daily_cloth,Obrus stołówki
+skin_daily_vinyl,Stara płyta
+skin_daily_stitch,Ścieg przerywany
+skin_daily_pinwheel,Papierowy wiatraczek
+skin_daily_ticket,Rolka biletów
+skin_scene_dock,Powrót do portu
+skin_scene_eclipse,Zaćmienie Księżyca
+skin_scene_night,Długa noc
+skin_scene_whale,Wieloryb czerwonych piasków
+skin_scene_lighthouse,Latarnia morska
+skin_scene_bottle,Butelka na fali
+skin_scene_drift,Nieważkość
+skin_scene_train,Ostatni kurs
+studio_family_faceted,Fasety
+studio_family_ceramic,Szkliwo ceramiczne
+studio_family_pixel,Nadruk pikselowy
+studio_family_station,Oznaczenia stacji
+studio_family_laminate,Laminaty
+studio_family_topo,Topografia
+studio_family_stencil,Szablony
+studio_family_inlay,Emaliowane inkrustacje
+studio_family_organic,Nadruk organiczny
+studio_family_industrial,Przemysł orbitalny
+studio_family_daily,Wzory codzienne
+studio_family_scene,Sceny kolekcjonerskie
+cfg_studio_weight,Waga każdego wykończenia z kolekcji Studio

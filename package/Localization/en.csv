@@ -782,3 +782,112 @@ paint_phone_full,Make room on the back counter and call again. No charge.
 paint_phone_cash,You need 12 to order. No charge.
 paint_phone_locked,Buy a Camo Crafter licence from Wilde first.
 paint_phone_retry,Please call again. No charge.
+skin_iron_amber,Kiln Window
+skin_iron_juniper,Juniper Smoke
+skin_iron_nacre,Cold Nacre
+skin_iron_rose,Rose Bronze
+skin_iron_ochre,Ochre Foil
+skin_iron_lagoon,Deep Lagoon
+skin_iron_plum,Plum Iron
+skin_iron_ice,Frost Titanium
+skin_cer_salt,Salt Glaze
+skin_cer_coral,Coral Glaze
+skin_cer_celadon,Crackle Celadon
+skin_cer_cobalt,Cobalt Porcelain
+skin_cer_honey,Honey Glaze
+skin_cer_lilac,Lilac Glaze
+skin_cer_ink,Ink Glaze
+skin_cer_tea,Tea Bowl
+skin_grid_cinder,Cinder Grid
+skin_grid_moss,Moss Grid
+skin_grid_drift,Dune Drift
+skin_grid_fog,Fog Code
+skin_grid_lichen,Stone Lichen
+skin_grid_tide,Tide Shadow
+skin_grid_brick,Brick Code
+skin_grid_ash,Chalk Ash
+skin_sig_beacon,Beacon Red
+skin_sig_metro,Service Yellow
+skin_sig_sonar,Sonar Blue
+skin_sig_lime,Airlock Green
+skin_sig_magenta,Transfer Violet
+skin_sig_clay,Station Orange
+skin_sig_ivory,Night Guide
+skin_sig_arctic,Cold Bay
+skin_lam_onion,Onion Core
+skin_lam_tidewood,Tidewood
+skin_lam_chipboard,Chipboard
+skin_lam_vinyl,Vinyl Ply
+skin_lam_fault,Cliff Offset
+skin_lam_spar,Fan Spar
+skin_lam_candy,Candy Ply
+skin_lam_rings,Growth Rings
+skin_topo_crater,Crater
+skin_topo_peaks,Twin Peaks
+skin_topo_gully,Gully
+skin_topo_shelf,Ice Shelf
+skin_topo_delta,Delta
+skin_topo_rift,Rift
+skin_topo_eye,Storm Eye
+skin_topo_grid,Survey Cut
+skin_st_harbor_hook,Cargo Hook
+skin_st_broken_span,Broken Span
+skin_st_oxygen_valve,Oxygen Valve
+skin_st_blind_port,Blind Port
+skin_st_moon_stencil,Moon Sequence
+skin_st_missing_piece,Missing Piece
+skin_st_rivet_rows,Rivet Rows
+skin_st_departure,Departure
+skin_in_peacock_eye,Peacock Eye
+skin_in_sea_glass,Sea Glass
+skin_in_brass_bough,Brass Bough
+skin_in_old_board,Old Board
+skin_in_corona,Corona
+skin_in_pearl_chain,Pearl Chain
+skin_in_charm,Charm
+skin_in_bright_window,Bright Window
+skin_organic_permafrost,Permafrost
+skin_organic_reed,Reed
+skin_organic_tiger_tide,Tiger Tide
+skin_organic_salt_lake,Salt Lake
+skin_organic_scree,Scree
+skin_organic_shed_scale,Shed Scale
+skin_organic_canopy_shade,Canopy Shade
+skin_organic_spore,Spore
+skin_industrial_thermal_tile,Thermal Tile
+skin_industrial_harness,Harness
+skin_industrial_radiator,Radiator
+skin_industrial_weld_bead,Weld Bead
+skin_industrial_beacon_windows,Beacon Windows
+skin_industrial_folded_sail,Folded Sail
+skin_industrial_orbit_rings,Orbit Rings
+skin_industrial_honeycomb_core,Honeycomb Core
+skin_daily_soda,Soda Bubbles
+skin_daily_apron,Mended Apron
+skin_daily_vine,Greenhouse Vine
+skin_daily_cloth,Canteen Cloth
+skin_daily_vinyl,Old Vinyl
+skin_daily_stitch,Jump Stitch
+skin_daily_pinwheel,Paper Pinwheel
+skin_daily_ticket,Waste Ticket
+skin_scene_dock,Dockside Sunset
+skin_scene_eclipse,Eclipse
+skin_scene_night,Long Night
+skin_scene_whale,Red Sand Whale
+skin_scene_lighthouse,Light Across the Bay
+skin_scene_bottle,Drift Bottle
+skin_scene_drift,Zero Gravity
+skin_scene_train,Last Train
+studio_family_faceted,Faceted
+studio_family_ceramic,Ceramic glaze
+studio_family_pixel,Pixel print
+studio_family_station,Station marks
+studio_family_laminate,Laminate
+studio_family_topo,Topographic
+studio_family_stencil,Stencil
+studio_family_inlay,Enamel inlay
+studio_family_organic,Organic print
+studio_family_industrial,Station industry
+studio_family_daily,Everyday prints
+studio_family_scene,Collectible scenes
+cfg_studio_weight,Studio collection weight per finish

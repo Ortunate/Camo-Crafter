@@ -54,9 +54,9 @@ namespace CsSkin.Mod
             uint seed;
             if(!uint.TryParse(saved,NumberStyles.None,CultureInfo.InvariantCulture,out seed)) seed=0x6D2B79F5;
             var rng=new RandomStream(seed);
-            var allocated=SkinAllocator.Allocate(pool,rng,Settings.Chance,HeatRuntime.Current,AcquisitionContext.CustomerDepth>0,Settings.Balance);
+            var allocated=SkinAllocator.Allocate(pool,rng,Settings.Chance,HeatRuntime.Current,AcquisitionContext.CustomerDepth>0,Settings.Balance,item.spritePath);
             var forced=SkinCatalog.Find(Settings.FixedSkin);
-            if(allocated.SkinId!="" && forced!=null && forced.Pool==pool) allocated=new ItemSkinState(forced.Id,allocated.WearUnits,allocated.Seed);
+            if(allocated.SkinId!="" && forced!=null && forced.Pool==pool && StudioPortrait.IsAllowed(forced.Id,item.spritePath)) allocated=new ItemSkinState(forced.Id,allocated.WearUnits,allocated.Seed);
             if(Settings.FixedSeed && allocated.SkinId!="") allocated=new ItemSkinState(allocated.SkinId,allocated.WearUnits,Settings.Seed);
             if(Settings.FixedWear && allocated.SkinId!="") allocated=new ItemSkinState(allocated.SkinId,Settings.Wear,allocated.Seed);
             Write(item,allocated.Encode());

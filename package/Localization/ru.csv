@@ -781,3 +781,112 @@ paint_phone_full,Освободите место на задней стойке 
 paint_phone_cash,Для заказа нужно 12. Плату не взяли.
 paint_phone_locked,Сначала купите лицензию Camo Crafter у Уайлда.
 paint_phone_retry,"Перезвоните, пожалуйста. Плату не взяли."
+skin_iron_amber,Окно печи
+skin_iron_juniper,Можжевеловый дым
+skin_iron_nacre,Холодный перламутр
+skin_iron_rose,Розовая бронза
+skin_iron_ochre,Охристая фольга
+skin_iron_lagoon,Глубокая лагуна
+skin_iron_plum,Сливовое железо
+skin_iron_ice,Морозный титан
+skin_cer_salt,Соляная глазурь
+skin_cer_coral,Коралловая глазурь
+skin_cer_celadon,Селадон с кракле
+skin_cer_cobalt,Кобальтовый фарфор
+skin_cer_honey,Медовая глазурь
+skin_cer_lilac,Сиреневая глазурь
+skin_cer_ink,Чернильная глазурь
+skin_cer_tea,Чайная чаша
+skin_grid_cinder,Угольная сетка
+skin_grid_moss,Мшистая сетка
+skin_grid_drift,Дрейф дюн
+skin_grid_fog,Код тумана
+skin_grid_lichen,Каменный лишайник
+skin_grid_tide,Тень прилива
+skin_grid_brick,Кирпичный код
+skin_grid_ash,Меловой пепел
+skin_sig_beacon,Красный маяк
+skin_sig_metro,Служебный жёлтый
+skin_sig_sonar,Синий сонар
+skin_sig_lime,Зелёный шлюз
+skin_sig_magenta,Фиолетовая пересадка
+skin_sig_clay,Оранжевый станции
+skin_sig_ivory,Ночной указатель
+skin_sig_arctic,Холодный отсек
+skin_lam_onion,Луковый сердечник
+skin_lam_tidewood,Древесина прилива
+skin_lam_chipboard,Стружка
+skin_lam_vinyl,Виниловые слои
+skin_lam_fault,Обрыв
+skin_lam_spar,Лонжерон
+skin_lam_candy,Слоёная карамель
+skin_lam_rings,Годичные кольца
+skin_topo_crater,Кратер
+skin_topo_peaks,Две вершины
+skin_topo_gully,Лощина
+skin_topo_shelf,Ледяной шельф
+skin_topo_delta,Дельта
+skin_topo_rift,Разлом
+skin_topo_eye,Глаз бури
+skin_topo_grid,Закрытая зона
+skin_st_harbor_hook,Грузовой крюк
+skin_st_broken_span,Разрыв моста
+skin_st_oxygen_valve,Кислородный клапан
+skin_st_blind_port,Глухой иллюминатор
+skin_st_moon_stencil,Фазы Луны
+skin_st_missing_piece,Пропавшая деталь
+skin_st_rivet_rows,Ряды заклёпок
+skin_st_departure,Эвакуация
+skin_in_peacock_eye,Павлиний глаз
+skin_in_sea_glass,Морское стекло
+skin_in_brass_bough,Латунная ветвь
+skin_in_old_board,Старая шахматная доска
+skin_in_corona,Солнечная корона
+skin_in_pearl_chain,Нить жемчуга
+skin_in_charm,Талисман
+skin_in_bright_window,Витраж
+skin_organic_permafrost,Мёрзлый грунт
+skin_organic_reed,Камыш
+skin_organic_tiger_tide,Тигриный прилив
+skin_organic_salt_lake,Солёное озеро
+skin_organic_scree,Каменная осыпь
+skin_organic_shed_scale,Змеиная шкурка
+skin_organic_canopy_shade,Тень кроны
+skin_organic_spore,Споры
+skin_industrial_thermal_tile,Термоплитка
+skin_industrial_harness,Жгут проводов
+skin_industrial_radiator,Рёбра радиатора
+skin_industrial_weld_bead,Сварной шов
+skin_industrial_beacon_windows,Сигнальные огни
+skin_industrial_folded_sail,Складной парус
+skin_industrial_orbit_rings,Орбитальные кольца
+skin_industrial_honeycomb_core,Сотовый сердечник
+skin_daily_soda,Пузырьки содовой
+skin_daily_apron,Рабочий фартук
+skin_daily_vine,Тепличная лоза
+skin_daily_cloth,Скатерть столовой
+skin_daily_vinyl,Старая пластинка
+skin_daily_stitch,Пунктирный шов
+skin_daily_pinwheel,Бумажная вертушка
+skin_daily_ticket,Рулон билетов
+skin_scene_dock,Возвращение в порт
+skin_scene_eclipse,Лунное затмение
+skin_scene_night,Долгая ночь
+skin_scene_whale,Кит красных песков
+skin_scene_lighthouse,Маяк
+skin_scene_bottle,Бутылка на волнах
+skin_scene_drift,Невесомость
+skin_scene_train,Последний рейс
+studio_family_faceted,Грани
+studio_family_ceramic,Керамическая глазурь
+studio_family_pixel,Пиксельный рисунок
+studio_family_station,Станционная разметка
+studio_family_laminate,Ламинаты
+studio_family_topo,Топография
+studio_family_stencil,Трафареты
+studio_family_inlay,Эмалевые вставки
+studio_family_organic,Органический рисунок
+studio_family_industrial,Орбитальная промышленность
+studio_family_daily,Бытовые узоры
+studio_family_scene,Коллекционные сцены
+cfg_studio_weight,Вес каждой окраски серии «Студия»

@@ -781,3 +781,112 @@ paint_phone_full,Haz sitio en el mostrador del fondo y vuelve a llamar. Sin carg
 paint_phone_cash,Necesitas 12 para el pedido. No se ha cobrado nada.
 paint_phone_locked,Compra primero la licencia de Camo Crafter a Wild.
 paint_phone_retry,"Vuelve a llamar, por favor. No se ha cobrado nada."
+skin_iron_amber,Ventana del horno
+skin_iron_juniper,Humo de enebro
+skin_iron_nacre,Nácar frío
+skin_iron_rose,Bronce rosado
+skin_iron_ochre,Lámina ocre
+skin_iron_lagoon,Laguna profunda
+skin_iron_plum,Hierro ciruela
+skin_iron_ice,Titanio helado
+skin_cer_salt,Esmalte de sal
+skin_cer_coral,Esmalte coral
+skin_cer_celadon,Celadón craquelado
+skin_cer_cobalt,Porcelana cobalto
+skin_cer_honey,Esmalte miel
+skin_cer_lilac,Esmalte lila
+skin_cer_ink,Esmalte tinta
+skin_cer_tea,Cuenco de té
+skin_grid_cinder,Cuadrícula de brasas
+skin_grid_moss,Cuadrícula de musgo
+skin_grid_drift,Deriva de dunas
+skin_grid_fog,Código de niebla
+skin_grid_lichen,Liquen de roca
+skin_grid_tide,Sombra de marea
+skin_grid_brick,Código ladrillo
+skin_grid_ash,Ceniza de tiza
+skin_sig_beacon,Rojo baliza
+skin_sig_metro,Amarillo de servicio
+skin_sig_sonar,Azul sonar
+skin_sig_lime,Verde esclusa
+skin_sig_magenta,Violeta de enlace
+skin_sig_clay,Naranja estación
+skin_sig_ivory,Guía nocturna
+skin_sig_arctic,Bahía fría
+skin_lam_onion,Corazón de cebolla
+skin_lam_tidewood,Madera de marea
+skin_lam_chipboard,Virutas
+skin_lam_vinyl,Láminas de vinilo
+skin_lam_fault,Escarpe
+skin_lam_spar,Larguero
+skin_lam_candy,Caramelo relleno
+skin_lam_rings,Anillos de madera
+skin_topo_crater,Cráter
+skin_topo_peaks,Picos gemelos
+skin_topo_gully,Barranco
+skin_topo_shelf,Plataforma de hielo
+skin_topo_delta,Delta
+skin_topo_rift,Valle de rift
+skin_topo_eye,Ojo de tormenta
+skin_topo_grid,Zona restringida
+skin_st_harbor_hook,Gancho de carga
+skin_st_broken_span,Puente roto
+skin_st_oxygen_valve,Válvula de oxígeno
+skin_st_blind_port,Ojo de buey ciego
+skin_st_moon_stencil,Fases lunares
+skin_st_missing_piece,Pieza perdida
+skin_st_rivet_rows,Filas de remaches
+skin_st_departure,Evacuación
+skin_in_peacock_eye,Ojo de pavo real
+skin_in_sea_glass,Vidrio marino
+skin_in_brass_bough,Rama de latón
+skin_in_old_board,Tablero antiguo
+skin_in_corona,Corona solar
+skin_in_pearl_chain,Sarta de perlas
+skin_in_charm,Amuleto
+skin_in_bright_window,Vidriera
+skin_organic_permafrost,Permafrost
+skin_organic_reed,Juncos
+skin_organic_tiger_tide,Marea tigre
+skin_organic_salt_lake,Lago salado
+skin_organic_scree,Pedregal
+skin_organic_shed_scale,Muda de serpiente
+skin_organic_canopy_shade,Sombra del dosel
+skin_organic_spore,Esporas
+skin_industrial_thermal_tile,Loseta térmica
+skin_industrial_harness,Mazo de cables
+skin_industrial_radiator,Aletas disipadoras
+skin_industrial_weld_bead,Cordón de soldadura
+skin_industrial_beacon_windows,Luces de baliza
+skin_industrial_folded_sail,Vela plegada
+skin_industrial_orbit_rings,Anillos orbitales
+skin_industrial_honeycomb_core,Núcleo de panal
+skin_daily_soda,Burbujas de soda
+skin_daily_apron,Delantal de taller
+skin_daily_vine,Enredadera de invernadero
+skin_daily_cloth,Mantel de comedor
+skin_daily_vinyl,Disco antiguo
+skin_daily_stitch,Costurero
+skin_daily_pinwheel,Molinillo de papel
+skin_daily_ticket,Rollo de billetes
+skin_scene_dock,Regreso a puerto
+skin_scene_eclipse,Eclipse lunar
+skin_scene_night,Noche larga
+skin_scene_whale,Ballena de arena roja
+skin_scene_lighthouse,Faro
+skin_scene_bottle,Botella a la deriva
+skin_scene_drift,Gravedad cero
+skin_scene_train,Último tren
+studio_family_faceted,Facetas
+studio_family_ceramic,Esmalte cerámico
+studio_family_pixel,Estampado pixelado
+studio_family_station,Marcas de estación
+studio_family_laminate,Laminados
+studio_family_topo,Topografía
+studio_family_stencil,Plantillas
+studio_family_inlay,Incrustaciones esmaltadas
+studio_family_organic,Motivos orgánicos
+studio_family_industrial,Industria orbital
+studio_family_daily,Estampados cotidianos
+studio_family_scene,Escenas de colección
+cfg_studio_weight,Peso por acabado de la colección Studio

@@ -782,3 +782,112 @@ paint_phone_full,Mach hinten am Tresen Platz und ruf wieder an. Nichts berechnet
 paint_phone_cash,Du brauchst 12 für die Bestellung. Nichts berechnet.
 paint_phone_locked,Kauf zuerst bei Wild die Lizenz für Camo Crafter.
 paint_phone_retry,Ruf bitte noch mal an. Nichts berechnet.
+skin_iron_amber,Ofenfenster
+skin_iron_juniper,Wacholderrauch
+skin_iron_nacre,Kaltes Perlmutt
+skin_iron_rose,Rosenbronze
+skin_iron_ochre,Ockerfolie
+skin_iron_lagoon,Tiefe Lagune
+skin_iron_plum,Pflaumeneisen
+skin_iron_ice,Frosttitan
+skin_cer_salt,Salzglasur
+skin_cer_coral,Korallenglasur
+skin_cer_celadon,Craquelé-Celadon
+skin_cer_cobalt,Kobaltporzellan
+skin_cer_honey,Honigglasur
+skin_cer_lilac,Fliederglasur
+skin_cer_ink,Tuscheglasur
+skin_cer_tea,Teeschale
+skin_grid_cinder,Glutraster
+skin_grid_moss,Moosraster
+skin_grid_drift,Dünendrift
+skin_grid_fog,Nebelcode
+skin_grid_lichen,Steinflechte
+skin_grid_tide,Gezeitenschatten
+skin_grid_brick,Ziegelcode
+skin_grid_ash,Kreideasche
+skin_sig_beacon,Leuchtfeuerrot
+skin_sig_metro,Wartungsgelb
+skin_sig_sonar,Sonarblau
+skin_sig_lime,Schleusengrün
+skin_sig_magenta,Umsteigeviolett
+skin_sig_clay,Stationsorange
+skin_sig_ivory,Nachtwegweiser
+skin_sig_arctic,Kaltbucht
+skin_lam_onion,Zwiebelkern
+skin_lam_tidewood,Gezeitenholz
+skin_lam_chipboard,Spanplatte
+skin_lam_vinyl,Vinylschicht
+skin_lam_fault,Klippenversatz
+skin_lam_spar,Fächerholm
+skin_lam_candy,Bonbonschicht
+skin_lam_rings,Jahresringe
+skin_topo_crater,Krater
+skin_topo_peaks,Doppelgipfel
+skin_topo_gully,Schlucht
+skin_topo_shelf,Schelfeis
+skin_topo_delta,Delta
+skin_topo_rift,Grabenbruch
+skin_topo_eye,Sturmauge
+skin_topo_grid,Kartenschnitt
+skin_st_harbor_hook,Lasthaken
+skin_st_broken_span,Brückenbruch
+skin_st_oxygen_valve,Sauerstoffventil
+skin_st_blind_port,Blindes Bullauge
+skin_st_moon_stencil,Mondphasen
+skin_st_missing_piece,Fehlendes Teil
+skin_st_rivet_rows,Nietreihen
+skin_st_departure,Aufbruch
+skin_in_peacock_eye,Pfauenauge
+skin_in_sea_glass,Meerglas
+skin_in_brass_bough,Messingzweig
+skin_in_old_board,Altes Spielbrett
+skin_in_corona,Sonnenkorona
+skin_in_pearl_chain,Perlenkette
+skin_in_charm,Amulett
+skin_in_bright_window,Lichtfenster
+skin_organic_permafrost,Permafrost
+skin_organic_reed,Schilf
+skin_organic_tiger_tide,Tigerflut
+skin_organic_salt_lake,Salzsee
+skin_organic_scree,Geröll
+skin_organic_shed_scale,Natternhemd
+skin_organic_canopy_shade,Laubschatten
+skin_organic_spore,Spore
+skin_industrial_thermal_tile,Hitzeschutzkachel
+skin_industrial_harness,Kabelbaum
+skin_industrial_radiator,Kühlrippen
+skin_industrial_weld_bead,Schweißnaht
+skin_industrial_beacon_windows,Signalfenster
+skin_industrial_folded_sail,Faltsegel
+skin_industrial_orbit_rings,Orbitalringe
+skin_industrial_honeycomb_core,Wabenkern
+skin_daily_soda,Sprudelblasen
+skin_daily_apron,Flickschürze
+skin_daily_vine,Gewächshausranke
+skin_daily_cloth,Kantinentuch
+skin_daily_vinyl,Alte Schallplatte
+skin_daily_stitch,Sprungstich
+skin_daily_pinwheel,Papierwindrad
+skin_daily_ticket,Ausschussticket
+skin_scene_dock,Hafenabendrot
+skin_scene_eclipse,Mondfinsternis
+skin_scene_night,Lange Nacht
+skin_scene_whale,Rotsandwal
+skin_scene_lighthouse,Licht über der Bucht
+skin_scene_bottle,Flaschenpost
+skin_scene_drift,Schwerelosigkeit
+skin_scene_train,Letzter Zug
+studio_family_faceted,Facetten
+studio_family_ceramic,Keramikglasur
+studio_family_pixel,Pixelmuster
+studio_family_station,Stationszeichen
+studio_family_laminate,Laminat
+studio_family_topo,Topografie
+studio_family_stencil,Schablonen
+studio_family_inlay,Emailleintarsien
+studio_family_organic,Organikdruck
+studio_family_industrial,Stationstechnik
+studio_family_daily,Alltagsdrucke
+studio_family_scene,Sammelbilder
+cfg_studio_weight,Gewicht je Studio-Lackierung

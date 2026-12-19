@@ -781,3 +781,112 @@ paint_phone_full,Faites de la place au comptoir du fond et rappelez. Aucun frais
 paint_phone_cash,Il vous faut 12 pour commander. Aucun frais.
 paint_phone_locked,Achetez d’abord la licence de Camo Crafter auprès de Wild.
 paint_phone_retry,Merci de rappeler. Aucun frais.
+skin_iron_amber,Fenêtre du four
+skin_iron_juniper,Fumée de genévrier
+skin_iron_nacre,Nacre froide
+skin_iron_rose,Bronze rosé
+skin_iron_ochre,Feuille ocre
+skin_iron_lagoon,Lagon profond
+skin_iron_plum,Fer prune
+skin_iron_ice,Titane givré
+skin_cer_salt,Émail au sel
+skin_cer_coral,Émail corail
+skin_cer_celadon,Céladon craquelé
+skin_cer_cobalt,Porcelaine cobalt
+skin_cer_honey,Émail miel
+skin_cer_lilac,Émail lilas
+skin_cer_ink,Émail encre
+skin_cer_tea,Bol à thé
+skin_grid_cinder,Grille de braise
+skin_grid_moss,Grille de mousse
+skin_grid_drift,Dérive des dunes
+skin_grid_fog,Code de brume
+skin_grid_lichen,Lichen de pierre
+skin_grid_tide,Ombre des marées
+skin_grid_brick,Code brique
+skin_grid_ash,Cendre de craie
+skin_sig_beacon,Rouge balise
+skin_sig_metro,Jaune maintenance
+skin_sig_sonar,Bleu sonar
+skin_sig_lime,Vert sas
+skin_sig_magenta,Violet correspondance
+skin_sig_clay,Orange station
+skin_sig_ivory,Guide nocturne
+skin_sig_arctic,Baie froide
+skin_lam_onion,Cœur d’oignon
+skin_lam_tidewood,Bois de marée
+skin_lam_chipboard,Bois aggloméré
+skin_lam_vinyl,Couche de vinyle
+skin_lam_fault,Falaise décalée
+skin_lam_spar,Longeron en éventail
+skin_lam_candy,Bonbon feuilleté
+skin_lam_rings,Cernes du bois
+skin_topo_crater,Cratère
+skin_topo_peaks,Pics jumeaux
+skin_topo_gully,Ravin
+skin_topo_shelf,Plateforme de glace
+skin_topo_delta,Delta
+skin_topo_rift,Rift
+skin_topo_eye,Œil du cyclone
+skin_topo_grid,Coupe de relevé
+skin_st_harbor_hook,Crochet de fret
+skin_st_broken_span,Travée brisée
+skin_st_oxygen_valve,Vanne à oxygène
+skin_st_blind_port,Hublot aveugle
+skin_st_moon_stencil,Phases lunaires
+skin_st_missing_piece,Pièce manquante
+skin_st_rivet_rows,Rangées de rivets
+skin_st_departure,Départ
+skin_in_peacock_eye,Œil de paon
+skin_in_sea_glass,Verre de mer
+skin_in_brass_bough,Branche de laiton
+skin_in_old_board,Vieux damier
+skin_in_corona,Couronne solaire
+skin_in_pearl_chain,Chaîne de perles
+skin_in_charm,Talisman
+skin_in_bright_window,Fenêtre lumineuse
+skin_organic_permafrost,Pergélisol
+skin_organic_reed,Roseau
+skin_organic_tiger_tide,Marée tigrée
+skin_organic_salt_lake,Lac salé
+skin_organic_scree,Éboulis
+skin_organic_shed_scale,Mue de serpent
+skin_organic_canopy_shade,Ombre des frondaisons
+skin_organic_spore,Spore
+skin_industrial_thermal_tile,Tuile thermique
+skin_industrial_harness,Faisceau de câbles
+skin_industrial_radiator,Ailettes de radiateur
+skin_industrial_weld_bead,Cordon de soudure
+skin_industrial_beacon_windows,Feux de balise
+skin_industrial_folded_sail,Voile pliée
+skin_industrial_orbit_rings,Anneaux orbitaux
+skin_industrial_honeycomb_core,Âme en nid d’abeille
+skin_daily_soda,Bulles de soda
+skin_daily_apron,Tablier rapiécé
+skin_daily_vine,Liane de serre
+skin_daily_cloth,Nappe de cantine
+skin_daily_vinyl,Vieux vinyle
+skin_daily_stitch,Point sauté
+skin_daily_pinwheel,Moulinet en papier
+skin_daily_ticket,Ticket de rebut
+skin_scene_dock,Couchant au port
+skin_scene_eclipse,Éclipse lunaire
+skin_scene_night,Longue nuit
+skin_scene_whale,Baleine des sables rouges
+skin_scene_lighthouse,Lueur sur la baie
+skin_scene_bottle,Bouteille à la mer
+skin_scene_drift,Apesanteur
+skin_scene_train,Dernier train
+studio_family_faceted,Facettes
+studio_family_ceramic,Émail céramique
+studio_family_pixel,Motifs pixel
+studio_family_station,Marques de station
+studio_family_laminate,Stratifiés
+studio_family_topo,Topographie
+studio_family_stencil,Pochoirs
+studio_family_inlay,Incrustations émaillées
+studio_family_organic,Motifs organiques
+studio_family_industrial,Industrie orbitale
+studio_family_daily,Motifs du quotidien
+studio_family_scene,Scènes de collection
+cfg_studio_weight,Poids de chaque finition de la série Studio
